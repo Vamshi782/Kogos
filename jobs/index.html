@@ -169,7 +169,11 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
 .hot.just{background:var(--gold)}
 .loadmore{display:block;margin:18px auto 0;background:var(--s2);color:var(--white);border:1px solid var(--ring2);border-radius:10px;padding:13px 22px;min-height:48px;cursor:pointer;font-weight:500}
 .loadmore:hover{border-color:var(--gold)}
-@media(min-width:720px){.bar-in{grid-template-columns:repeat(4,1fr)}.field.wide{grid-column:1/-1}}
+@media(min-width:720px){.bar-in{grid-template-columns:repeat(3,1fr)}.field.wide{grid-column:1/-1}}
+.field[hidden]{display:none}
+.kw{display:flex;flex-wrap:wrap;gap:5px;margin:-6px 0 14px}
+.kw span{font-family:var(--mono);font-size:11px;color:var(--teal);background:rgba(24,170,200,.07);border-radius:4px;padding:3px 7px}
+.via{font-family:var(--sans);text-transform:none;letter-spacing:0;color:var(--muted);font-size:11.5px}
 @media(prefers-reduced-motion:reduce){.trust{opacity:1}}
 </style>
 </head>
@@ -205,9 +209,12 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
       <div class="field sel"><label for="fFrom">You live in</label><select id="fFrom"></select></div>
       <div class="field sel"><label for="fPosted">Posted</label>
         <select id="fPosted"><option value="any">Any time</option><option value="1">Last 24 hours</option><option value="3">Last 3 days</option><option value="7">Last 7 days</option></select></div>
+      <div class="field sel"><label for="fYears">Experience</label>
+        <select id="fYears"><option value="any">Any experience</option><option value="0">No experience (0–1 yr)</option><option value="2">2–4 years</option><option value="5">5–7 years</option><option value="8">8+ years</option></select></div>
+      <div class="field sel" id="visaWrap" hidden><label for="fVisa">Visa type</label><select id="fVisa"></select></div>
       <div class="field sel"><label for="fSort">Sort by</label>
         <select id="fSort"><option value="new">Newest first</option><option value="pay">Highest pay</option></select></div>
-      <div class="field wide"><label for="fQ">Search</label><input id="fQ" type="search" placeholder="Role, company or language" autocomplete="off"/></div>
+      <div class="field wide"><label for="fQ">Search</label><input id="fQ" type="search" placeholder="Skill, tool, role or company (e.g. SQL, GMP, Telugu)" autocomplete="off"/></div>
     </div>
   </div>
 
@@ -238,7 +245,7 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
             "at","be","bg","hr","cy","cz","dk","ee","fi","fr","de","gr","hu","ie","it","lv","lt","lu","mt","nl","pl","pt","ro","sk","si","es","se","no","ch","gb","is"];
   var PER={hour:"hr",month:"month",year:"year",task:"task"};
   var PAGE=24;
-  var state={cat:"all",type:"all",from:"any",posted:"any",sort:"new",q:""},jobs=[],shown=[],limit=PAGE,updated="";
+  var state={cat:"all",type:"all",from:"any",posted:"any",years:"any",visa:"any",sort:"new",q:""},jobs=[],shown=[],limit=PAGE,updated="";
   var $=function(id){return document.getElementById(id)};
 
   function track(name,data){
@@ -270,12 +277,12 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
   function readHash(){
     location.hash.replace("#","").split("&").forEach(function(p){
       if(CATS.some(function(c){return c[0]===p}))state.cat=p;
-      var m=p.match(/^(from|type|posted)=(\w+)/);if(m)state[m[1]]=m[2];
+      var m=p.match(/^(from|type|posted|years)=(\w+)/);if(m)state[m[1]]=m[2];
     });
   }
   function writeHash(){
     var parts=[];if(state.cat!=="all")parts.push(state.cat);
-    ["type","from","posted"].forEach(function(k){if(state[k]!=="all"&&state[k]!=="any")parts.push(k+"="+state[k])});
+    ["type","from","posted","years"].forEach(function(k){if(state[k]!=="all"&&state[k]!=="any")parts.push(k+"="+state[k])});
     history.replaceState(null,"",parts.length?"#"+parts.join("&"):location.pathname);
   }
   function fill(sel,items,val,counts){
@@ -288,7 +295,11 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
     if(state.type!=="all"&&(j.type||"job")!==state.type)return false;
     if(!canApply(j,state.from))return false;
     if(state.posted!=="any"&&ageDays(j)>Number(state.posted))return false;
-    if(state.q&&(j.company+" "+j.role+" "+(j.needs||"")).toLowerCase().indexOf(state.q)<0)return false;
+    if(state.years!=="any"){var y=Number(j.years);if(isNaN(y)||j.years===""||j.years==null)return false;
+      var lo=Number(state.years),hi={0:1,2:4,5:7,8:99}[lo];if(y<lo&&!(lo===0)||y>hi)return false}
+    if(state.visa!=="any"&&(j.visaTypes||[]).indexOf(state.visa)<0)return false;
+    if(state.q){var hay=(j.company+" "+(j.employer||"")+" "+j.role+" "+(j.needs||"")+" "+(j.keywords||[]).join(" ")).toLowerCase();
+      if(!state.q.split(/\s+/).every(function(w){return hay.indexOf(w)>-1}))return false}
     return true;
   }
   function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
@@ -297,7 +308,8 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
   function card(j,i){
     var d=el("article","job");d.style.transitionDelay=Math.min(i%PAGE,6)*60+"ms";
     var top=el("div","job-top"),left=el("div");
-    var co=el("div","co");co.appendChild(el("span","mono",String(j.company).charAt(0).toUpperCase()));co.appendChild(el("span",null,j.company));
+    var co=el("div","co");co.appendChild(el("span","mono",String(j.employer||j.company).charAt(0).toUpperCase()));var who0=j.employer&&j.employer!==j.company?j.employer:j.company;co.appendChild(el("span",null,who0));
+    if(j.employer&&j.employer!==j.company)co.appendChild(el("span","via","via "+j.company));
     var age=ageDays(j);if(age<1)co.appendChild(el("span","hot just","JUST POSTED"));else if(age<=3)co.appendChild(el("span","hot","NEW"));
     left.appendChild(co);left.appendChild(el("div","role",j.role));
     var pay=el("div","pay");pay.appendChild(el("b",null,j.pay||"See listing"));
@@ -307,11 +319,14 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
     var tags=el("div","tags");
     if(j.where)tags.appendChild(el("span","tag",j.where));
     var wt=whoText(j);tags.appendChild(el("span","tag "+wt[1],wt[0]));
+    if(j.years===0)tags.appendChild(el("span","tag ok","No experience needed"));else if(j.years>0)tags.appendChild(el("span","tag",j.years+"+ years"));
     if(j.commitment)tags.appendChild(el("span","tag",j.commitment.charAt(0).toUpperCase()+j.commitment.slice(1)));
-    if(j.visa==="sponsors"||j.type==="visa")tags.appendChild(el("span","tag ok","Visa sponsorship"));
+    if(j.visaTypes&&j.visaTypes.length)tags.appendChild(el("span","tag ok","Sponsors "+j.visaTypes.join(" / ")));
+    else if(j.visa==="sponsors"||j.type==="visa")tags.appendChild(el("span","tag ok","Visa sponsorship"));
     else if(j.visa==="no")tags.appendChild(el("span","tag","No visa sponsorship"));
     if(j.perk)tags.appendChild(el("span","tag ok",j.perk));
     d.appendChild(tags);
+    if(j.keywords&&j.keywords.length){var kw=el("div","kw");j.keywords.slice(0,6).forEach(function(k){kw.appendChild(el("span",null,k))});d.appendChild(kw)}
     if(j.needs){var nd=el("p","needs");nd.appendChild(el("b",null,"You need: "));nd.appendChild(document.createTextNode(j.needs));d.appendChild(nd)}
 
     var benefits=(j.benefits&&j.benefits.length?j.benefits:[j.perk,"Paid in "+(j.currency==="EUR"?"euros":"US dollars"),"Free to apply, takes a few minutes"]).filter(Boolean);
@@ -388,7 +403,12 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
   function wire(){
     var counts=function(k){return jobs.filter(function(j){return k==="all"||j.category===k}).length};
     fill($("fCat"),CATS,state.cat,counts);fill($("fFrom"),FROMS,state.from);
-    $("fPosted").value=state.posted;$("fSort").value=state.sort;
+    $("fPosted").value=state.posted;$("fSort").value=state.sort;$("fYears").value=state.years;
+    var vt={};jobs.forEach(function(j){(j.visaTypes||[]).forEach(function(v){vt[v]=(vt[v]||0)+1})});
+    var vk=Object.keys(vt).sort();if(vk.length){$("visaWrap").hidden=false;
+      fill($("fVisa"),[["any","Any visa"]].concat(vk.map(function(v){return [v,v]})),state.visa,function(k){return k==="any"?jobs.filter(function(j){return (j.visaTypes||[]).length}).length:vt[k]})}
+    $("fYears").onchange=function(){state.years=this.value;writeHash();render()};
+    $("fVisa").onchange=function(){state.visa=this.value;render()};
     $("fCat").onchange=function(){state.cat=this.value;writeHash();render()};
     $("fFrom").onchange=function(){state.from=this.value;writeHash();render()};
     $("fPosted").onchange=function(){state.posted=this.value;writeHash();render()};
