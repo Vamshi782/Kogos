@@ -155,6 +155,22 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 @media(max-width:480px){.role{font-size:17px}.pay b{font-size:28px}.apply{max-width:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}h1 .line>span,.shimmer{transform:none}.sub,.stats,.job{opacity:1;transform:none}}
+.trust{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.55;color:var(--white);background:rgba(14,184,122,.07);border:1px solid rgba(14,184,122,.28);border-radius:12px;padding:12px 14px;margin:0 0 24px;opacity:0;animation:fade .8s ease .6s forwards}
+.trust i{font-style:normal;color:var(--green);font-weight:700}
+.trust small{display:block;color:var(--text);font-size:12.5px;margin-top:2px}
+.types{display:flex;gap:8px;overflow-x:auto;padding:2px 0 14px;scrollbar-width:none}
+.types::-webkit-scrollbar{display:none}
+.tchip{flex-shrink:0;display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;cursor:pointer;color:var(--text);background:var(--s2);border:1px solid var(--ring2);border-radius:12px;padding:10px 14px;min-height:48px;transition:border-color .25s,background .25s,transform .2s}
+.tchip b{font-size:14.5px;font-weight:600;color:var(--white)}
+.tchip span{font-size:11.5px}
+.tchip[aria-pressed="true"]{background:rgba(232,176,64,.12);border-color:var(--gold)}
+.tchip[aria-pressed="true"] b{color:var(--gold)}
+.tchip:active{transform:scale(.97)}
+.hot.just{background:var(--gold)}
+.loadmore{display:block;margin:18px auto 0;background:var(--s2);color:var(--white);border:1px solid var(--ring2);border-radius:10px;padding:13px 22px;min-height:48px;cursor:pointer;font-weight:500}
+.loadmore:hover{border-color:var(--gold)}
+@media(min-width:720px){.bar-in{grid-template-columns:repeat(4,1fr)}.field.wide{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){.trust{opacity:1}}
 </style>
 </head>
 <body>
@@ -167,9 +183,11 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
     <a class="ig" href="https://instagram.com/vamshi.indianabroad" target="_blank" rel="noopener">@vamshi.indianabroad</a>
   </div>
 
-  <div class="live"><span class="dot"></span><span id="liveText">Jobs board · updated weekly</span></div>
+  <div class="live"><span class="dot"></span><span id="liveText">Jobs board · updated every 2 hours</span></div>
   <h1><span class="line"><span>Jobs that pay</span></span><span class="line"><span>in <span class="shimmer">dollars</span></span></span><span class="line"><span class="shimmer">&amp; euros</span></span></h1>
-  <p class="sub">Pick your field and where you live. Every job is checked before it goes up. Tap Apply and you go straight to the company.</p>
+  <p class="sub">Gigs, remote jobs and visa-sponsored roles. Pick your field and where you live, then tap Apply. You go straight to the company.</p>
+
+  <div class="trust"><i>✓</i><div>100% free for job seekers. We never charge you anything. Apply free, get hired free.<small>Some employers and platforms pay KOGOS a small referral fee.</small></div></div>
 
   <div class="stats">
     <div class="stat"><b id="sJobs">0</b><small>Open jobs</small></div>
@@ -179,28 +197,32 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
 
   <div class="ticker" aria-hidden="true"><div class="track" id="track"></div></div>
 
+  <div class="types" id="types" role="group" aria-label="Kind of work"></div>
+
   <div class="bar">
     <div class="bar-in">
       <div class="field sel"><label for="fCat">Your field</label><select id="fCat"></select></div>
       <div class="field sel"><label for="fFrom">You live in</label><select id="fFrom"></select></div>
+      <div class="field sel"><label for="fPosted">Posted</label>
+        <select id="fPosted"><option value="any">Any time</option><option value="1">Last 24 hours</option><option value="3">Last 3 days</option><option value="7">Last 7 days</option></select></div>
       <div class="field sel"><label for="fSort">Sort by</label>
-        <select id="fSort"><option value="pay">Highest pay</option><option value="new">Newest</option></select></div>
-      <div class="field wide"><label for="fQ">Search</label><input id="fQ" type="search" placeholder="Role or company" autocomplete="off"/></div>
+        <select id="fSort"><option value="new">Newest first</option><option value="pay">Highest pay</option></select></div>
+      <div class="field wide"><label for="fQ">Search</label><input id="fQ" type="search" placeholder="Role, company or language" autocomplete="off"/></div>
     </div>
   </div>
 
   <p class="count" id="count"></p>
   <div class="list" id="list" aria-live="polite"></div>
+  <button class="loadmore" id="more" type="button" hidden>Show more jobs</button>
 
   <div class="cta">
     <h2>Get new jobs first</h2>
-    <p>New roles go out on Instagram every week, in the USA updates and India update channels.</p>
+    <p>New roles go out on Instagram, in the USA updates and India update broadcast channels.</p>
     <a href="https://instagram.com/vamshi.indianabroad" target="_blank" rel="noopener">Follow @vamshi.indianabroad</a>
   </div>
 
   <div class="foot">
     "Visa sponsorship" is shown only when the company's own job post says so. Always read the full listing before you apply.<br/>
-    Some Apply links are referral links: KOGOS may earn a bonus if you're hired. It costs you nothing and doesn't change your pay.<br/>
     <a href="/">← Back to KOGOS</a>
   </div>
 </div>
@@ -208,11 +230,15 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
 
 <script>
 (function(){
-  var CATS=[["all","All fields"],["pharma","Pharma QA/QC & Pharmacist"],["data","Data & Tech"],["health","Healthcare"],["hr","HR & Business"],["general","Remote side income"]];
+  var CATS=[["all","All fields"],["pharma","Pharma QA/QC & Pharmacist"],["data","Data & Tech"],["engineering","Engineering"],["health","Healthcare"],["creative","Creative: video, photo, audio, language"],["hr","HR & Business"],["general","Other"]];
+  var TYPES=[["all","All work","Everything"],["gig","Gigs","Talk to AI, photos, videos"],["job","Jobs","Full-time & contract"],["visa","Visa-sponsored","Company says it sponsors"],["bounty","Big startup jobs","Top startups hiring"]];
   var FROMS=[["any","Anywhere"],["india","India"],["usa","USA"],["europe","Europe"]];
   var WHO={india:"Open to people in India",usa:"For people in the USA",europe:"For people in Europe",anywhere:"Open worldwide",check:"See who can apply on the listing"};
-  var PER={hour:"hr",month:"month",year:"year"};
-  var state={cat:"all",from:"any",sort:"pay",q:""},jobs=[],updated="";
+  var EU=["austria","belgium","bulgaria","croatia","cyprus","czechia","czech republic","denmark","estonia","finland","france","germany","greece","hungary","ireland","italy","latvia","lithuania","luxembourg","malta","netherlands","poland","portugal","romania","slovakia","slovenia","spain","sweden","norway","switzerland","united kingdom","uk","iceland",
+            "at","be","bg","hr","cy","cz","dk","ee","fi","fr","de","gr","hu","ie","it","lv","lt","lu","mt","nl","pl","pt","ro","sk","si","es","se","no","ch","gb","is"];
+  var PER={hour:"hr",month:"month",year:"year",task:"task"};
+  var PAGE=24;
+  var state={cat:"all",type:"all",from:"any",posted:"any",sort:"new",q:""},jobs=[],shown=[],limit=PAGE,updated="";
   var $=function(id){return document.getElementById(id)};
 
   function track(name,data){
@@ -220,57 +246,80 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
     try{if(window.gtag)gtag("event","job_apply",data||{})}catch(e){}
   }
   function slug(s){return String(s).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}
-  function topPay(j){var m=String(j.pay).match(/[\d,.]+/g);if(!m)return 0;var n=parseFloat(m[m.length-1].replace(/,/g,""));
-    return j.payPeriod==="year"?n/2080:j.payPeriod==="month"?n/173:n}
-  function daysAgo(d){var t=Date.parse(d);return isNaN(t)?999:(Date.now()-t)/864e5}
+  function topPay(j){var m=String(j.pay||"").match(/[\d,.]+/g);if(!m)return 0;var n=parseFloat(m[m.length-1].replace(/,/g,""));
+    return j.payPeriod==="year"?n/2080:j.payPeriod==="month"?n/173:j.payPeriod==="task"?0:n}
+  function when(j){var t=Date.parse(j.posted||j.checked);return isNaN(t)?0:t}
+  function ageDays(j){var t=when(j);return t?(Date.now()-t)/864e5:999}
+  function low(a){return (a||[]).map(function(x){return String(x).toLowerCase().trim()})}
+  function canApply(j,from){
+    if(from==="any")return true;var w=j.whoCanApply;
+    if(Array.isArray(w)){var l=low(w);if(l.indexOf("anywhere")>-1||l.indexOf("worldwide")>-1)return true;
+      if(from==="india")return l.indexOf("india")>-1||l.indexOf("in")>-1;
+      if(from==="usa")return l.indexOf("united states")>-1||l.indexOf("us")>-1||l.indexOf("usa")>-1;
+      if(from==="europe")return l.some(function(c){return EU.indexOf(c)>-1});return false}
+    return w===from||w==="anywhere"||w==="check"||!w;
+  }
+  function whoText(j){var w=j.whoCanApply;
+    if(Array.isArray(w)){var l=low(w);if(l.indexOf("anywhere")>-1||l.indexOf("worldwide")>-1)return [WHO.anywhere,"ok"];
+      var india=l.indexOf("india")>-1||l.indexOf("in")>-1;
+      if(w.length<=3)return [(india?"Open to India":"Open in")+(india&&w.length===1?"":(india?" + ":" ")+w.filter(function(c){return !/^(india|in)$/i.test(c)}).join(", ")),"ok"];
+      return [(india?"Open to India + ":"Open in ")+(india?w.length-1:w.length)+" countries","ok"]}
+    return [WHO[w]||WHO.check,w==="check"||!w?"warn":"ok"];
+  }
 
   function readHash(){
     location.hash.replace("#","").split("&").forEach(function(p){
       if(CATS.some(function(c){return c[0]===p}))state.cat=p;
-      var m=p.match(/^from=(\w+)/);if(m&&FROMS.some(function(f){return f[0]===m[1]}))state.from=m[1];
+      var m=p.match(/^(from|type|posted)=(\w+)/);if(m)state[m[1]]=m[2];
     });
   }
   function writeHash(){
-    var parts=[];if(state.cat!=="all")parts.push(state.cat);if(state.from!=="any")parts.push("from="+state.from);
+    var parts=[];if(state.cat!=="all")parts.push(state.cat);
+    ["type","from","posted"].forEach(function(k){if(state[k]!=="all"&&state[k]!=="any")parts.push(k+"="+state[k])});
     history.replaceState(null,"",parts.length?"#"+parts.join("&"):location.pathname);
   }
   function fill(sel,items,val,counts){
-    sel.innerHTML="";items.forEach(function(it){var o=document.createElement("option");o.value=it[0];
+    sel.innerHTML="";items.forEach(function(it){if(counts&&it[0]!=="all"&&!counts(it[0]))return;var o=document.createElement("option");o.value=it[0];
       o.textContent=it[1]+(counts?" ("+counts(it[0])+")":"");if(it[0]===val)o.selected=true;sel.appendChild(o)});
+    if(!sel.value){sel.selectedIndex=0}
   }
   function fits(j){
-    var c=state.cat==="all"||j.category===state.cat;
-    var f=state.from==="any"||j.whoCanApply===state.from||j.whoCanApply==="anywhere"||j.whoCanApply==="check";
-    var q=!state.q||(j.company+" "+j.role).toLowerCase().indexOf(state.q)>-1;
-    return c&&f&&q;
+    if(state.cat!=="all"&&j.category!==state.cat)return false;
+    if(state.type!=="all"&&(j.type||"job")!==state.type)return false;
+    if(!canApply(j,state.from))return false;
+    if(state.posted!=="any"&&ageDays(j)>Number(state.posted))return false;
+    if(state.q&&(j.company+" "+j.role+" "+(j.needs||"")).toLowerCase().indexOf(state.q)<0)return false;
+    return true;
   }
   function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
   function toast(t){var x=$("toast");x.textContent=t;x.classList.add("show");clearTimeout(x._t);x._t=setTimeout(function(){x.classList.remove("show")},1800)}
 
   function card(j,i){
-    var d=el("article","job");d.style.transitionDelay=Math.min(i,6)*70+"ms";
+    var d=el("article","job");d.style.transitionDelay=Math.min(i%PAGE,6)*60+"ms";
     var top=el("div","job-top"),left=el("div");
-    var co=el("div","co");co.appendChild(el("span","mono",j.company.charAt(0).toUpperCase()));co.appendChild(el("span",null,j.company));
-    if(daysAgo(j.checked)<=3)co.appendChild(el("span","hot","NEW"));
+    var co=el("div","co");co.appendChild(el("span","mono",String(j.company).charAt(0).toUpperCase()));co.appendChild(el("span",null,j.company));
+    var age=ageDays(j);if(age<1)co.appendChild(el("span","hot just","JUST POSTED"));else if(age<=3)co.appendChild(el("span","hot","NEW"));
     left.appendChild(co);left.appendChild(el("div","role",j.role));
-    var pay=el("div","pay");pay.appendChild(el("b",null,j.pay));pay.appendChild(el("small",null,"USD / "+(PER[j.payPeriod]||j.payPeriod)));
+    var pay=el("div","pay");pay.appendChild(el("b",null,j.pay||"See listing"));
+    if(j.pay)pay.appendChild(el("small",null,(j.currency||"USD")+" / "+(PER[j.payPeriod]||j.payPeriod||"hr")));
     top.appendChild(left);top.appendChild(pay);d.appendChild(top);
 
     var tags=el("div","tags");
-    tags.appendChild(el("span","tag",j.where));
-    tags.appendChild(el("span","tag"+(j.whoCanApply==="check"?" warn":" ok"),WHO[j.whoCanApply]||WHO.check));
-    if(j.visa==="sponsors")tags.appendChild(el("span","tag ok","Visa sponsorship"));
+    if(j.where)tags.appendChild(el("span","tag",j.where));
+    var wt=whoText(j);tags.appendChild(el("span","tag "+wt[1],wt[0]));
+    if(j.commitment)tags.appendChild(el("span","tag",j.commitment.charAt(0).toUpperCase()+j.commitment.slice(1)));
+    if(j.visa==="sponsors"||j.type==="visa")tags.appendChild(el("span","tag ok","Visa sponsorship"));
     else if(j.visa==="no")tags.appendChild(el("span","tag","No visa sponsorship"));
     if(j.perk)tags.appendChild(el("span","tag ok",j.perk));
     d.appendChild(tags);
     if(j.needs){var nd=el("p","needs");nd.appendChild(el("b",null,"You need: "));nd.appendChild(document.createTextNode(j.needs));d.appendChild(nd)}
 
-    var benefits=(j.benefits&&j.benefits.length?j.benefits:[j.perk,"Paid in "+(j.currency||"US dollars"),"Apply online in a few minutes"]).filter(Boolean);
+    var benefits=(j.benefits&&j.benefits.length?j.benefits:[j.perk,"Paid in "+(j.currency==="EUR"?"euros":"US dollars"),"Free to apply, takes a few minutes"]).filter(Boolean);
     var more=el("div","more"),ul=el("ul");benefits.forEach(function(b){ul.appendChild(el("li",null,b))});more.appendChild(ul);d.appendChild(more);
 
     var act=el("div","actions");
     var a=el("a","apply");a.href=j.link;a.target="_blank";a.rel="noopener sponsored";
-    a.appendChild(document.createTextNode("Apply now "));a.appendChild(el("span","arr","→"));
+    a.appendChild(document.createTextNode("Apply free "));a.appendChild(el("span","arr","→"));
     a.addEventListener("click",function(){track("apply/"+slug(j.company)+"/"+slug(j.role),{title:j.company+" · "+j.role,company:j.company,role:j.role})});
     act.appendChild(a);
     var why=el("button","ghost","Why apply ▾");why.type="button";why.setAttribute("aria-expanded","false");
@@ -280,28 +329,45 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
     var s=el("button","ghost","Send to a friend");s.type="button";
     s.onclick=function(){
       var url="https://kogos.co/jobs/"+(j.category?"#"+j.category:"");
-      var text=j.company+" is hiring: "+j.role+", "+j.pay+"/"+(PER[j.payPeriod]||j.payPeriod)+". "+url;
+      var text=j.company+" is hiring: "+j.role+(j.pay?", "+j.pay+"/"+(PER[j.payPeriod]||j.payPeriod||"hr"):"")+". Free to apply: "+url;
       track("share/"+slug(j.company)+"/"+slug(j.role),{title:"share "+j.company});
       if(navigator.share){navigator.share({title:"KOGOS jobs",text:text,url:url}).catch(function(){})}
       else if(navigator.clipboard){navigator.clipboard.writeText(text).then(function(){toast("Link copied ✓")},function(){})}
     };
     act.appendChild(s);d.appendChild(act);
-    d.appendChild(el("p","fine","Checked "+j.checked+(j.visaSource?" · visa source: "+j.visaSource:"")));
+    d.appendChild(el("p","fine",(j.posted?"Posted "+j.posted+" · ":"")+"Checked "+j.checked+(j.visaSource?" · visa source: "+j.visaSource:"")));
     d.addEventListener("pointermove",function(e){var r=d.getBoundingClientRect();d.style.setProperty("--mx",e.clientX-r.left+"px");d.style.setProperty("--my",e.clientY-r.top+"px")});
     return d;
   }
 
-  var io="IntersectionObserver" in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.08}):null;
+  var io="IntersectionObserver" in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.06}):null;
+  var autoMore="IntersectionObserver" in window?new IntersectionObserver(function(es){if(es[0].isIntersecting&&!$("more").hidden)page()},{rootMargin:"600px"}):null;
 
+  function page(){
+    var list=$("list"),from=list.querySelectorAll(".job").length,to=Math.min(limit,shown.length);
+    for(var i=from;i<to;i++){var c=card(shown[i],i);list.appendChild(c);if(io)io.observe(c);else c.classList.add("in")}
+    $("more").hidden=to>=shown.length;
+    limit+=PAGE;
+  }
   function render(){
-    var shown=jobs.filter(fits).sort(function(a,b){return state.sort==="new"?Date.parse(b.checked)-Date.parse(a.checked):topPay(b)-topPay(a)});
-    $("count").innerHTML="";var b=el("b",null,String(shown.length));$("count").appendChild(b);
-    $("count").appendChild(document.createTextNode(shown.length===1?" job":" jobs"));
-    var list=$("list");list.innerHTML="";
+    shown=jobs.filter(fits).sort(function(a,b){return state.sort==="pay"?topPay(b)-topPay(a):when(b)-when(a)});
+    var c=$("count");c.innerHTML="";c.appendChild(el("b",null,String(shown.length)));c.appendChild(document.createTextNode(shown.length===1?" job":" jobs"));
+    var list=$("list");list.innerHTML="";limit=PAGE;
     if(!shown.length){var e=el("div","empty");
-      e.innerHTML='No checked jobs here yet. New ones go up every week.<br/>Follow <a href="https://instagram.com/vamshi.indianabroad" target="_blank" rel="noopener">@vamshi.indianabroad</a> to get them first.';
-      list.appendChild(e);return}
-    shown.forEach(function(j,i){var c=card(j,i);list.appendChild(c);if(io)io.observe(c);else c.classList.add("in")});
+      e.innerHTML='No jobs match yet. Try another filter. New ones go up every 2 hours.<br/>Follow <a href="https://instagram.com/vamshi.indianabroad" target="_blank" rel="noopener">@vamshi.indianabroad</a> to get them first.';
+      list.appendChild(e);$("more").hidden=true;return}
+    page();
+  }
+  function renderTypes(){
+    var box=$("types");box.innerHTML="";
+    TYPES.forEach(function(t){
+      var n=jobs.filter(function(j){return t[0]==="all"||(j.type||"job")===t[0]}).length;
+      if(t[0]!=="all"&&!n)return;
+      var b=el("button","tchip");b.type="button";b.setAttribute("aria-pressed",String(state.type===t[0]));
+      b.appendChild(el("b",null,t[1]+" · "+n));b.appendChild(el("span",null,t[2]));
+      b.onclick=function(){state.type=t[0];writeHash();renderTypes();render()};
+      box.appendChild(b);
+    });
   }
   function countUp(node,to,prefix){
     var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -313,22 +379,26 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
     countUp($("sJobs"),jobs.length,"");
     countUp($("sPay"),Math.round(Math.max.apply(null,jobs.map(topPay).concat(0))),"$");
     var cos={};jobs.forEach(function(j){cos[j.company]=1});countUp($("sCos"),Object.keys(cos).length,"");
-    $("liveText").textContent="Updated "+updated;
-    var items=jobs.map(function(j){return j.company+" · "+j.role.split(",")[0]+" · <b>"+j.pay+"/"+(PER[j.payPeriod]||j.payPeriod)+"</b>"});
-    var html=items.concat(items).map(function(t){return "<span>"+t.replace(/[<>&]/g,function(c){return {"<":"&lt;",">":"&gt;","&":"&amp;"}[c]}).replace(/&lt;b&gt;/g,"<b>").replace(/&lt;\/b&gt;/g,"</b>")+"</span>"}).join("");
-    $("track").innerHTML=html;
+    $("liveText").textContent="Updated "+updated+" · every 2 hours";
+    var esc=function(s){return String(s).replace(/[<>&"]/g,function(c){return {"<":"&lt;",">":"&gt;","&":"&amp;",'"':"&quot;"}[c]})};
+    var picks=jobs.slice().sort(function(a,b){return when(b)-when(a)}).slice(0,20);
+    var items=picks.map(function(j){return "<span>"+esc(j.company)+" · "+esc(String(j.role).split(/[,(]/)[0].trim())+(j.pay?" · <b>"+esc(j.pay)+"/"+esc(PER[j.payPeriod]||j.payPeriod||"hr")+"</b>":"")+"</span>"});
+    $("track").innerHTML=items.concat(items).join("");
   }
   function wire(){
     var counts=function(k){return jobs.filter(function(j){return k==="all"||j.category===k}).length};
     fill($("fCat"),CATS,state.cat,counts);fill($("fFrom"),FROMS,state.from);
+    $("fPosted").value=state.posted;$("fSort").value=state.sort;
     $("fCat").onchange=function(){state.cat=this.value;writeHash();render()};
     $("fFrom").onchange=function(){state.from=this.value;writeHash();render()};
+    $("fPosted").onchange=function(){state.posted=this.value;writeHash();render()};
     $("fSort").onchange=function(){state.sort=this.value;render()};
     var t;$("fQ").oninput=function(){var v=this.value;clearTimeout(t);t=setTimeout(function(){state.q=v.trim().toLowerCase();render()},150)};
+    $("more").onclick=page;if(autoMore)autoMore.observe($("more"));
   }
   readHash();
   fetch("jobs.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){
-    jobs=(d.jobs||[]).slice();updated=d.updated||"";wire();hero();render();
+    jobs=(d.jobs||[]).filter(function(j){return j&&j.link&&j.role});updated=d.updated||"";wire();renderTypes();hero();render();
   }).catch(function(){$("list").innerHTML='<div class="empty">Jobs could not load. Please refresh.</div>'});
 })();
 </script>
