@@ -15,7 +15,8 @@
    "bounty": true,
    "checked": "2026-12-07",
    "needs": "Must be based in the US · US work authorization",
-   "perk": "Work from home · flexible hours"
+   "perk": "Work from home · flexible hours",
+   "posted": "2026-12-07"
   },
   {
    "company": "micro1",
@@ -31,7 +32,8 @@
    "bounty": true,
    "checked": "2026-12-07",
    "needs": "US JD + active US bar license, 3–15 years · US work authorization",
-   "perk": "Work from home · flexible hours"
+   "perk": "Work from home · flexible hours",
+   "posted": "2026-12-07"
   },
   {
    "company": "micro1",
@@ -47,7 +49,8 @@
    "bounty": true,
    "checked": "2026-12-07",
    "needs": "US legal research + Bluebook citation skills · US work authorization",
-   "perk": "Work from home · flexible hours"
+   "perk": "Work from home · flexible hours",
+   "posted": "2026-12-07"
   },
   {
    "company": "trivago",
@@ -119,7 +122,7 @@
    "visaTypes": [
     "UK Skilled Worker"
    ],
-   "needs": "GPhC registration required (Indian pharmacists: OSPAP + foundation year first). Newly qualified welcome.",
+   "needs": "UK GPhC registration (India-trained pharmacists: OSPAP route first). Newly qualified welcome.",
    "perk": "NHS pension · rotational training · closes Dec 21",
    "link": "https://www.jobs.nhs.uk/candidate/jobadvert/C9323-26-00032",
    "bounty": false,
@@ -149,7 +152,7 @@
    "visaTypes": [
     "UK Skilled Worker"
    ],
-   "needs": "GPhC registration + postgraduate clinical diploma or equivalent (Band 7)",
+   "needs": "UK GPhC registration (India-trained pharmacists: OSPAP route first). Postgraduate clinical diploma or equivalent (Band 7).",
    "perk": "NHS pension · teaching role · closes Dec 16",
    "link": "https://www.jobs.nhs.uk/candidate/jobadvert/C9164-26-00065",
    "bounty": false,
