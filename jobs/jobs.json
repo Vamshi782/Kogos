@@ -260,6 +260,88 @@
    "checked": "2026-12-07"
   },
   {
+   "company": "micro1",
+   "role": "PhysioNet Competitor (Biomedical Signal Processing & ML)",
+   "category": "health",
+   "type": "gig",
+   "pay": "$60–120",
+   "payPeriod": "hour",
+   "where": "Global, fully remote",
+   "whoCanApply": "anywhere",
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "Past PhysioNet/CinC or similar biomedical signal/ML competition entry; ECG, EEG, PPG or EMG signal experience",
+   "perk": "Remote · flexible hours",
+   "link": "https://jobs.micro1.ai/post/539bd8bc-374f-4c75-bf03-0648c3b9c47d?referralCode=e832404b-b75e-4777-bbef-0a684d90b5d8&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+   "bounty": true,
+   "checked": "2026-12-07",
+   "posted": "2026-12-07",
+   "commitment": "flexible",
+   "years": null,
+   "keywords": [
+    "ECG",
+    "EEG",
+    "signal processing",
+    "machine learning",
+    "biomedical"
+   ]
+  },
+  {
+   "company": "micro1",
+   "role": "Contract Attorney",
+   "category": "hr",
+   "type": "gig",
+   "pay": "$80–130",
+   "payPeriod": "hour",
+   "where": "Remote",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "JD (ABA-accredited) + active US bar + 3 yrs tech contracts (MSAs, NDAs, DPAs)",
+   "perk": "Remote · flexible hours",
+   "link": "https://jobs.micro1.ai/post/d866e9e9-6de8-41f1-8d33-77616b95b099?referralCode=e832404b-b75e-4777-bbef-0a684d90b5d8&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+   "bounty": true,
+   "checked": "2026-12-07",
+   "posted": "2026-12-07",
+   "commitment": "flexible",
+   "years": 3,
+   "keywords": [
+    "contracts",
+    "MSA",
+    "NDA",
+    "legal"
+   ]
+  },
+  {
+   "company": "micro1",
+   "role": "Graphic Designer (AI image evaluation)",
+   "category": "general",
+   "type": "gig",
+   "pay": "$21–45",
+   "payPeriod": "hour",
+   "where": "United States (Remote)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "Background in graphic design, photography or photo editing; strong written English",
+   "perk": "Remote · pick your own hours",
+   "link": "https://jobs.micro1.ai/post/ab1ebb4a-5a7a-44c3-81e2-226bbcf2ff74?referralCode=e832404b-b75e-4777-bbef-0a684d90b5d8&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+   "bounty": true,
+   "checked": "2026-12-07",
+   "posted": "2026-12-07",
+   "commitment": "flexible",
+   "years": null,
+   "keywords": [
+    "graphic design",
+    "photo editing",
+    "image evaluation"
+   ]
+  },
+  {
    "company": "Mercor",
    "role": "(US Only) iPhone Users: Earn Money for Sharing Your Fitness Data",
    "category": "data",
@@ -1249,6 +1331,30 @@
   },
   {
    "company": "Mercor",
+   "role": "Otolaryngologist (ENT)",
+   "category": "health",
+   "type": "gig",
+   "pay": "$150",
+   "payPeriod": "hour",
+   "where": "Remote",
+   "whoCanApply": "anywhere",
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "MD or DO from an accredited medical school · Board certified in ABOto Otolaryngology – Head and Neck Surgery through an ABMS member board or the AOA · Active, unrestricte",
+   "perk": "Paid weekly · flexible hours · remote",
+   "link": "https://work.mercor.com/jobs/list_AAABoWtv9pI6MJtsV35ELp_E?referralCode=15e25548-a246-4057-b5cc-5ff04347962c&utm_campaign=job&utm_content=list_AAABoWtv9pI6MJtsV35ELp_E&utm_medium=direct&utm_source=referral",
+   "bounty": true,
+   "checked": "2026-12-07",
+   "posted": "2026-10-24",
+   "commitment": "flexible",
+   "years": null,
+   "keywords": [
+    "Otolaryngologist",
+    "ENT"
+   ]
+  },
+  {
+   "company": "Mercor",
    "role": "Professional Video Editor",
    "category": "creative",
    "type": "gig",
@@ -1270,30 +1376,6 @@
     "Professional",
     "Video",
     "Editor"
-   ]
-  },
-  {
-   "company": "Mercor",
-   "role": "Otolaryngologist (ENT)",
-   "category": "health",
-   "type": "gig",
-   "pay": "$150",
-   "payPeriod": "hour",
-   "where": "Remote",
-   "whoCanApply": "anywhere",
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "MD or DO from an accredited medical school · Board certified in ABOto Otolaryngology – Head and Neck Surgery through an ABMS member board or the AOA · Active, unrestricte",
-   "perk": "Paid weekly · flexible hours · remote",
-   "link": "https://work.mercor.com/jobs/list_AAABoWtv9pI6MJtsV35ELp_E?referralCode=15e25548-a246-4057-b5cc-5ff04347962c&utm_campaign=job&utm_content=list_AAABoWtv9pI6MJtsV35ELp_E&utm_medium=direct&utm_source=referral",
-   "bounty": true,
-   "checked": "2026-12-07",
-   "posted": "2026-10-24",
-   "commitment": "flexible",
-   "years": null,
-   "keywords": [
-    "Otolaryngologist",
-    "ENT"
    ]
   },
   {
@@ -2938,55 +3020,6 @@
   },
   {
    "company": "Mercor",
-   "role": "Rubrics Expert - Financial Services",
-   "category": "general",
-   "type": "gig",
-   "pay": "$90–120",
-   "payPeriod": "hour",
-   "where": "Remote",
-   "whoCanApply": "anywhere",
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "",
-   "perk": "Paid weekly · flexible hours · remote",
-   "link": "https://work.mercor.com/jobs/list_AAABoh_4fP6K-S6bZ1lJTrc3?referralCode=15e25548-a246-4057-b5cc-5ff04347962c&utm_campaign=job&utm_content=list_AAABoh_4fP6K-S6bZ1lJTrc3&utm_medium=direct&utm_source=referral",
-   "bounty": true,
-   "checked": "2026-12-07",
-   "posted": "2026-11-28",
-   "commitment": "flexible",
-   "years": null,
-   "keywords": [
-    "Rubrics",
-    "Financial",
-    "Services"
-   ]
-  },
-  {
-   "company": "Mercor",
-   "role": "Rubrics Expert - Healthcare",
-   "category": "health",
-   "type": "gig",
-   "pay": "$115–180",
-   "payPeriod": "hour",
-   "where": "Remote",
-   "whoCanApply": "anywhere",
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "",
-   "perk": "Paid weekly · flexible hours · remote",
-   "link": "https://work.mercor.com/jobs/list_AAABoh_4WjDD4dn2ePFCorY-?referralCode=15e25548-a246-4057-b5cc-5ff04347962c&utm_campaign=job&utm_content=list_AAABoh_4WjDD4dn2ePFCorY-&utm_medium=direct&utm_source=referral",
-   "bounty": true,
-   "checked": "2026-12-07",
-   "posted": "2026-11-28",
-   "commitment": "flexible",
-   "years": null,
-   "keywords": [
-    "Rubrics",
-    "Healthcare"
-   ]
-  },
-  {
-   "company": "Mercor",
    "role": "Lifestyle & Travel Concierge Expert",
    "category": "general",
    "type": "gig",
@@ -3068,29 +3101,6 @@
     "Clinical",
     "Documentation",
     "Evaluation"
-   ]
-  },
-  {
-   "company": "Mercor",
-   "role": "Finance Expert",
-   "category": "hr",
-   "type": "gig",
-   "pay": "$120–150",
-   "payPeriod": "hour",
-   "where": "Remote",
-   "whoCanApply": "anywhere",
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "",
-   "perk": "Paid weekly · flexible hours · remote",
-   "link": "https://work.mercor.com/jobs/list_AAABojhWMEiZElrt4-lAIqvV?referralCode=15e25548-a246-4057-b5cc-5ff04347962c&utm_campaign=job&utm_content=list_AAABojhWMEiZElrt4-lAIqvV&utm_medium=direct&utm_source=referral",
-   "bounty": true,
-   "checked": "2026-12-07",
-   "posted": "2026-12-02",
-   "commitment": "flexible",
-   "years": null,
-   "keywords": [
-    "Finance"
    ]
   },
   {
@@ -4574,6 +4584,29 @@
   },
   {
    "company": "Mercor",
+   "role": "Finance Expert",
+   "category": "hr",
+   "type": "gig",
+   "pay": "$120–150",
+   "payPeriod": "hour",
+   "where": "Remote",
+   "whoCanApply": "anywhere",
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "",
+   "perk": "Paid weekly · flexible hours · remote",
+   "link": "https://work.mercor.com/jobs/list_AAABojhWMEiZElrt4-lAIqvV?referralCode=15e25548-a246-4057-b5cc-5ff04347962c&utm_campaign=job&utm_content=list_AAABojhWMEiZElrt4-lAIqvV&utm_medium=direct&utm_source=referral",
+   "bounty": true,
+   "checked": "2026-12-07",
+   "posted": "2026-12-02",
+   "commitment": "flexible",
+   "years": null,
+   "keywords": [
+    "Finance"
+   ]
+  },
+  {
+   "company": "Mercor",
    "role": "Pediatric Inpatient Nurses (RN)",
    "category": "health",
    "type": "gig",
@@ -4684,31 +4717,6 @@
     "Layer",
     "Deposition",
     "ALD"
-   ]
-  },
-  {
-   "company": "Mercor",
-   "role": "Rubrics Expert - Technology & Software",
-   "category": "engineering",
-   "type": "gig",
-   "pay": "$80–120",
-   "payPeriod": "hour",
-   "where": "Remote",
-   "whoCanApply": "anywhere",
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "",
-   "perk": "Paid weekly · flexible hours · remote",
-   "link": "https://work.mercor.com/jobs/list_AAABoh_5Qv09iivLH2lAzYaF?referralCode=15e25548-a246-4057-b5cc-5ff04347962c&utm_campaign=job&utm_content=list_AAABoh_5Qv09iivLH2lAzYaF&utm_medium=direct&utm_source=referral",
-   "bounty": true,
-   "checked": "2026-12-07",
-   "posted": "2026-11-28",
-   "commitment": "flexible",
-   "years": null,
-   "keywords": [
-    "Rubrics",
-    "Technology",
-    "Software"
    ]
   },
   {
@@ -4855,30 +4863,6 @@
     "Support",
     "Success",
     "Domain"
-   ]
-  },
-  {
-   "company": "Mercor",
-   "role": "Rubrics Expert - Legal",
-   "category": "hr",
-   "type": "gig",
-   "pay": "$100–140",
-   "payPeriod": "hour",
-   "where": "Remote",
-   "whoCanApply": "anywhere",
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "",
-   "perk": "Paid weekly · flexible hours · remote",
-   "link": "https://work.mercor.com/jobs/list_AAABoh_4zcXSVbrFJSFOmKTv?referralCode=15e25548-a246-4057-b5cc-5ff04347962c&utm_campaign=job&utm_content=list_AAABoh_4zcXSVbrFJSFOmKTv&utm_medium=direct&utm_source=referral",
-   "bounty": true,
-   "checked": "2026-12-07",
-   "posted": "2026-11-28",
-   "commitment": "flexible",
-   "years": null,
-   "keywords": [
-    "Rubrics",
-    "Legal"
    ]
   },
   {
@@ -5748,61 +5732,6 @@
   },
   {
    "company": "Mercor",
-   "role": "Business Strategy & Decision-Making Expert",
-   "category": "hr",
-   "type": "gig",
-   "pay": "$200",
-   "payPeriod": "hour",
-   "where": "Remote",
-   "whoCanApply": "anywhere",
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "Experience in one or more of the following roles: · Chief Executive Officer (CEO) or Chief Strategy Officer (CSO) at a small or mid-sized company. · Product Manager, Seni",
-   "perk": "Paid weekly · flexible hours · remote",
-   "link": "https://work.mercor.com/jobs/list_AAABojppG4DCG0TepDZCYpVk?referralCode=15e25548-a246-4057-b5cc-5ff04347962c&utm_campaign=job&utm_content=list_AAABojppG4DCG0TepDZCYpVk&utm_medium=direct&utm_source=referral",
-   "bounty": true,
-   "checked": "2026-12-07",
-   "posted": "2026-12-03",
-   "commitment": "part-time",
-   "years": null,
-   "keywords": [
-    "Business",
-    "Strategy",
-    "Decision-Making"
-   ]
-  },
-  {
-   "company": "Mercor",
-   "role": "Consultant – Business Report Quality & Strategic Insights Expert",
-   "category": "hr",
-   "type": "gig",
-   "pay": "$175",
-   "payPeriod": "hour",
-   "where": "Remote",
-   "whoCanApply": [
-    "US"
-   ],
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "Must Have · 3+ years at McKinsey, Bain, BCG, LEK, Oliver Wyman, Strategy&, Kearney, EY-Parthenon, Roland Berger, or a comparable strategy consulting firm · Experience pro",
-   "perk": "Paid weekly · flexible hours · remote",
-   "link": "https://work.mercor.com/jobs/list_AAABojpLin3KBk-as1NEso1c?referralCode=15e25548-a246-4057-b5cc-5ff04347962c&utm_campaign=job&utm_content=list_AAABojpLin3KBk-as1NEso1c&utm_medium=direct&utm_source=referral",
-   "bounty": true,
-   "checked": "2026-12-07",
-   "posted": "2026-12-03",
-   "commitment": "part-time",
-   "years": 3,
-   "keywords": [
-    "Consultant",
-    "Business",
-    "Report",
-    "Quality",
-    "Strategic",
-    "Insights"
-   ]
-  },
-  {
-   "company": "Mercor",
    "role": "Enterprise Marketing Domain Expert",
    "category": "hr",
    "type": "gig",
@@ -6017,6 +5946,36 @@
     "Mineral",
     "Exploration",
     "Geophysicist"
+   ]
+  },
+  {
+   "company": "Mercor",
+   "role": "Consultant – Business Report Quality & Strategic Insights Expert",
+   "category": "hr",
+   "type": "gig",
+   "pay": "$175",
+   "payPeriod": "hour",
+   "where": "Remote",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "Must Have · 3+ years at McKinsey, Bain, BCG, LEK, Oliver Wyman, Strategy&, Kearney, EY-Parthenon, Roland Berger, or a comparable strategy consulting firm · Experience pro",
+   "perk": "Paid weekly · flexible hours · remote",
+   "link": "https://work.mercor.com/jobs/list_AAABojpLin3KBk-as1NEso1c?referralCode=15e25548-a246-4057-b5cc-5ff04347962c&utm_campaign=job&utm_content=list_AAABojpLin3KBk-as1NEso1c&utm_medium=direct&utm_source=referral",
+   "bounty": true,
+   "checked": "2026-12-07",
+   "posted": "2026-12-03",
+   "commitment": "part-time",
+   "years": 3,
+   "keywords": [
+    "Consultant",
+    "Business",
+    "Report",
+    "Quality",
+    "Strategic",
+    "Insights"
    ]
   },
   {
@@ -6507,6 +6466,31 @@
   },
   {
    "company": "Mercor",
+   "role": "Business Strategy & Decision-Making Expert",
+   "category": "hr",
+   "type": "gig",
+   "pay": "$200",
+   "payPeriod": "hour",
+   "where": "Remote",
+   "whoCanApply": "anywhere",
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "Experience in one or more of the following roles: · Chief Executive Officer (CEO) or Chief Strategy Officer (CSO) at a small or mid-sized company. · Product Manager, Seni",
+   "perk": "Paid weekly · flexible hours · remote",
+   "link": "https://work.mercor.com/jobs/list_AAABojppG4DCG0TepDZCYpVk?referralCode=15e25548-a246-4057-b5cc-5ff04347962c&utm_campaign=job&utm_content=list_AAABojppG4DCG0TepDZCYpVk&utm_medium=direct&utm_source=referral",
+   "bounty": true,
+   "checked": "2026-12-07",
+   "posted": "2026-12-03",
+   "commitment": "part-time",
+   "years": null,
+   "keywords": [
+    "Business",
+    "Strategy",
+    "Decision-Making"
+   ]
+  },
+  {
+   "company": "Mercor",
    "role": "Individual Tax Professional (CPA / EA)",
    "category": "hr",
    "type": "gig",
@@ -6946,6 +6930,32 @@
    "keywords": [
     "Bilingual",
     "Spanish",
+    "Generalist",
+    "Safety"
+   ]
+  },
+  {
+   "company": "Mercor",
+   "role": "Bilingual German Generalist Expert — AI Safety",
+   "category": "creative",
+   "type": "gig",
+   "pay": "$48–52",
+   "payPeriod": "hour",
+   "where": "Remote — Western Europe preferred",
+   "whoCanApply": "anywhere",
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "Native or near-native fluency in German, plus business-level written English. · A bachelor's degree, completed or in progress. · Strong written reasoning and a high level",
+   "perk": "Paid weekly · flexible hours · remote",
+   "link": "https://work.mercor.com/jobs/list_AAABoGoj_ailAMkwhyxJFbC3?referralCode=15e25548-a246-4057-b5cc-5ff04347962c&utm_campaign=job&utm_content=list_AAABoGoj_ailAMkwhyxJFbC3&utm_medium=direct&utm_source=referral",
+   "bounty": true,
+   "checked": "2026-12-07",
+   "posted": "2026-09-04",
+   "commitment": "part-time",
+   "years": null,
+   "keywords": [
+    "Bilingual",
+    "German",
     "Generalist",
     "Safety"
    ]
