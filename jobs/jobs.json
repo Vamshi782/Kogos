@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:56-06:00",
+ "updated": "2026-12-08T09:30-06:00",
  "jobs": [
   {
    "company": "micro1",
@@ -500,6 +500,62 @@
     "mathlib",
     "mathematics",
     "theorem proving"
+   ]
+  },
+  {
+   "company": "micro1",
+   "role": "Pathologist (AI medical training)",
+   "category": "health",
+   "type": "gig",
+   "pay": "$80–100",
+   "payPeriod": "hour",
+   "currency": "USD",
+   "where": "Remote (country not stated in posting)",
+   "whoCanApply": "check",
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "Board-certified pathologist with active credentials; digital pathology platforms a plus",
+   "perk": "Remote · part-time, flexible hours",
+   "link": "https://jobs.micro1.ai/post/7fe94441-482e-4f42-96f7-daf1b1957b54?referralCode=e832404b-b75e-4777-bbef-0a684d90b5d8&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-08",
+   "commitment": "part-time",
+   "years": null,
+   "keywords": [
+    "pathology",
+    "pathologist",
+    "medical annotation",
+    "physician"
+   ]
+  },
+  {
+   "company": "micro1",
+   "role": "Hospitalist Physician (Locum Tenens, AI medical review)",
+   "category": "health",
+   "type": "gig",
+   "pay": "$100–120",
+   "payPeriod": "hour",
+   "currency": "USD",
+   "where": "Remote, United States",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "Board-certified in Internal Medicine or Family Medicine; hospitalist experience; based in the US",
+   "perk": "Remote · part-time, flexible hours",
+   "link": "https://jobs.micro1.ai/post/214bb4e7-e5e4-40a6-b1fa-857ca9ecc4cc?referralCode=e832404b-b75e-4777-bbef-0a684d90b5d8&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-08",
+   "commitment": "part-time",
+   "years": null,
+   "keywords": [
+    "hospitalist",
+    "physician",
+    "internal medicine",
+    "locum tenens"
    ]
   },
   {
