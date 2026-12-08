@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:55-06:00",
+ "updated": "2026-12-08T11:49-06:00",
  "jobs": [
   {
    "company": "micro1",
@@ -10356,6 +10356,32 @@
    ]
   },
   {
+   "company": "micro1",
+   "role": "AI/ML Engineer, Internal Platforms",
+   "category": "engineering",
+   "type": "gig",
+   "pay": "$220K–300K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (country not stated in posting)",
+   "whoCanApply": "check",
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "Strong Python software engineering skills. Experience building applications with LLMs and AI APIs. Familiarity with agent frameworks such as LangChain, LangGraph, or LlamaIndex. Experience…",
+   "perk": "Remote · flexible hours",
+   "link": "https://jobs.micro1.ai/post/7d556c61-7697-4457-8448-a48872a73b1f?referralCode=e832404b-b75e-4777-bbef-0a684d90b5d8&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-18",
+   "commitment": "flexible",
+   "years": null,
+   "keywords": [
+    "engineer",
+    "internal",
+    "platforms"
+   ]
+  },
+  {
    "company": "Mercor",
    "role": "(US Only) iPhone Users: Earn Money for Sharing Your Fitness Data",
    "category": "data",
@@ -10970,6 +10996,29 @@
   },
   {
    "company": "Mercor",
+   "role": "HR & Staffing Experts",
+   "category": "hr",
+   "type": "gig",
+   "pay": "$100",
+   "payPeriod": "hour",
+   "where": "Remote",
+   "whoCanApply": "anywhere",
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "Must be physically located in the US for the whole project, including onboarding and both study sessions · 3+ years of hands-on HR generalist experience (e.g., HR General",
+   "perk": "Paid weekly · flexible hours · remote",
+   "link": "https://work.mercor.com/jobs/list_AAABohql8UZlhtNdgRhBuI4Z?referralCode=15e25548-a246-4057-b5cc-5ff04347962c&utm_campaign=job&utm_content=list_AAABohql8UZlhtNdgRhBuI4Z&utm_medium=direct&utm_source=referral",
+   "bounty": true,
+   "checked": "2026-12-07",
+   "posted": "2026-11-27",
+   "commitment": "flexible",
+   "years": 3,
+   "keywords": [
+    "Staffing"
+   ]
+  },
+  {
+   "company": "Mercor",
    "role": "Audio & Music Production (Must own MacBook)",
    "category": "creative",
    "type": "gig",
@@ -10994,29 +11043,6 @@
     "Must",
     "own",
     "MacBook"
-   ]
-  },
-  {
-   "company": "Mercor",
-   "role": "HR & Staffing Experts",
-   "category": "hr",
-   "type": "gig",
-   "pay": "$100",
-   "payPeriod": "hour",
-   "where": "Remote",
-   "whoCanApply": "anywhere",
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "Must be physically located in the US for the whole project, including onboarding and both study sessions · 3+ years of hands-on HR generalist experience (e.g., HR General",
-   "perk": "Paid weekly · flexible hours · remote",
-   "link": "https://work.mercor.com/jobs/list_AAABohql8UZlhtNdgRhBuI4Z?referralCode=15e25548-a246-4057-b5cc-5ff04347962c&utm_campaign=job&utm_content=list_AAABohql8UZlhtNdgRhBuI4Z&utm_medium=direct&utm_source=referral",
-   "bounty": true,
-   "checked": "2026-12-07",
-   "posted": "2026-11-27",
-   "commitment": "flexible",
-   "years": 3,
-   "keywords": [
-    "Staffing"
    ]
   },
   {
@@ -12436,30 +12462,6 @@
   },
   {
    "company": "Mercor",
-   "role": "Sales and Marketing Expert",
-   "category": "hr",
-   "type": "gig",
-   "pay": "$60–70",
-   "payPeriod": "hour",
-   "where": "Remote",
-   "whoCanApply": "anywhere",
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "5+ years selling, marketing, or running RevOps at a Fortune 500 enterprise software vendor (Salesforce, Oracle, ServiceNow, SAP, Workday, Microsoft, AWS) or inside an F50",
-   "perk": "Paid weekly · flexible hours · remote",
-   "link": "https://work.mercor.com/jobs/list_AAABn4KNStkBMy2K25lN2ati?referralCode=15e25548-a246-4057-b5cc-5ff04347962c&utm_campaign=job&utm_content=list_AAABn4KNStkBMy2K25lN2ati&utm_medium=direct&utm_source=referral",
-   "bounty": true,
-   "checked": "2026-12-07",
-   "posted": "2026-07-21",
-   "commitment": "flexible",
-   "years": 5,
-   "keywords": [
-    "Sales",
-    "Marketing"
-   ]
-  },
-  {
-   "company": "Mercor",
    "role": "Staff Oracle Fusion Procure-to-Pay & Fixed Assets Lead",
    "category": "engineering",
    "type": "gig",
@@ -12952,35 +12954,6 @@
   },
   {
    "company": "Mercor",
-   "role": "Senior Product Evaluation Panelist – Enterprise/B2B Software (Pilot)",
-   "category": "engineering",
-   "type": "gig",
-   "pay": "$75–100",
-   "payPeriod": "hour",
-   "where": "Remote",
-   "whoCanApply": "anywhere",
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "At least 6-8 years of relevant experience building, designing, researching, or leading complex enterprise or B2B products · Evidence of shipped work · Strong judgment abo",
-   "perk": "Paid weekly · flexible hours · remote",
-   "link": "https://work.mercor.com/jobs/list_AAABojhC4wmMY7LH4qBA9JFT?referralCode=15e25548-a246-4057-b5cc-5ff04347962c&utm_campaign=job&utm_content=list_AAABojhC4wmMY7LH4qBA9JFT&utm_medium=direct&utm_source=referral",
-   "bounty": true,
-   "checked": "2026-12-07",
-   "posted": "2026-12-02",
-   "commitment": "flexible",
-   "years": 6,
-   "keywords": [
-    "Senior",
-    "Product",
-    "Evaluation",
-    "Panelist",
-    "Enterprise/B",
-    "Software",
-    "Pilot"
-   ]
-  },
-  {
-   "company": "Mercor",
    "role": "Embedded Systems / Kernel Engineer",
    "category": "engineering",
    "type": "gig",
@@ -13409,6 +13382,30 @@
   },
   {
    "company": "Mercor",
+   "role": "Sales and Marketing Expert",
+   "category": "hr",
+   "type": "gig",
+   "pay": "$60–70",
+   "payPeriod": "hour",
+   "where": "Remote",
+   "whoCanApply": "anywhere",
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "5+ years selling, marketing, or running RevOps at a Fortune 500 enterprise software vendor (Salesforce, Oracle, ServiceNow, SAP, Workday, Microsoft, AWS) or inside an F50",
+   "perk": "Paid weekly · flexible hours · remote",
+   "link": "https://work.mercor.com/jobs/list_AAABn4KNStkBMy2K25lN2ati?referralCode=15e25548-a246-4057-b5cc-5ff04347962c&utm_campaign=job&utm_content=list_AAABn4KNStkBMy2K25lN2ati&utm_medium=direct&utm_source=referral",
+   "bounty": true,
+   "checked": "2026-12-07",
+   "posted": "2026-07-21",
+   "commitment": "flexible",
+   "years": 5,
+   "keywords": [
+    "Sales",
+    "Marketing"
+   ]
+  },
+  {
+   "company": "Mercor",
    "role": "Lifestyle & Travel Concierge Expert",
    "category": "general",
    "type": "gig",
@@ -13432,6 +13429,35 @@
     "Lifestyle",
     "Travel",
     "Concierge"
+   ]
+  },
+  {
+   "company": "Mercor",
+   "role": "Senior Product Evaluation Panelist – Enterprise/B2B Software (Pilot)",
+   "category": "engineering",
+   "type": "gig",
+   "pay": "$75–100",
+   "payPeriod": "hour",
+   "where": "Remote",
+   "whoCanApply": "anywhere",
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "At least 6-8 years of relevant experience building, designing, researching, or leading complex enterprise or B2B products · Evidence of shipped work · Strong judgment abo",
+   "perk": "Paid weekly · flexible hours · remote",
+   "link": "https://work.mercor.com/jobs/list_AAABojhC4wmMY7LH4qBA9JFT?referralCode=15e25548-a246-4057-b5cc-5ff04347962c&utm_campaign=job&utm_content=list_AAABojhC4wmMY7LH4qBA9JFT&utm_medium=direct&utm_source=referral",
+   "bounty": true,
+   "checked": "2026-12-07",
+   "posted": "2026-12-02",
+   "commitment": "flexible",
+   "years": 6,
+   "keywords": [
+    "Senior",
+    "Product",
+    "Evaluation",
+    "Panelist",
+    "Enterprise/B",
+    "Software",
+    "Pilot"
    ]
   },
   {
@@ -16090,37 +16116,6 @@
   },
   {
    "company": "Mercor",
-   "role": "Market Research Methodologist – Report Quality & Insights Evaluation Expert",
-   "category": "health",
-   "type": "gig",
-   "pay": "$158",
-   "payPeriod": "hour",
-   "where": "Remote",
-   "whoCanApply": [
-    "US"
-   ],
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "Must Have · 3+ years of experience in market research, consumer insights, or customer research · Experience at Kantar, NielsenIQ, GfK, Gartner, Forrester, Circana (IRI), ",
-   "perk": "Paid weekly · flexible hours · remote",
-   "link": "https://work.mercor.com/jobs/list_AAABojpFe6G80y4H_-lPTrhv?referralCode=15e25548-a246-4057-b5cc-5ff04347962c&utm_campaign=job&utm_content=list_AAABojpFe6G80y4H_-lPTrhv&utm_medium=direct&utm_source=referral",
-   "bounty": true,
-   "checked": "2026-12-07",
-   "posted": "2026-12-03",
-   "commitment": "part-time",
-   "years": 3,
-   "keywords": [
-    "Market",
-    "Research",
-    "Methodologist",
-    "Report",
-    "Quality",
-    "Insights",
-    "Evaluation"
-   ]
-  },
-  {
-   "company": "Mercor",
    "role": "Enterprise Marketing Domain Expert",
    "category": "hr",
    "type": "gig",
@@ -16308,6 +16303,37 @@
     "Quality",
     "Strategic",
     "Insights"
+   ]
+  },
+  {
+   "company": "Mercor",
+   "role": "Market Research Methodologist – Report Quality & Insights Evaluation Expert",
+   "category": "health",
+   "type": "gig",
+   "pay": "$158",
+   "payPeriod": "hour",
+   "where": "Remote",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "Must Have · 3+ years of experience in market research, consumer insights, or customer research · Experience at Kantar, NielsenIQ, GfK, Gartner, Forrester, Circana (IRI), ",
+   "perk": "Paid weekly · flexible hours · remote",
+   "link": "https://work.mercor.com/jobs/list_AAABojpFe6G80y4H_-lPTrhv?referralCode=15e25548-a246-4057-b5cc-5ff04347962c&utm_campaign=job&utm_content=list_AAABojpFe6G80y4H_-lPTrhv&utm_medium=direct&utm_source=referral",
+   "bounty": true,
+   "checked": "2026-12-07",
+   "posted": "2026-12-03",
+   "commitment": "part-time",
+   "years": 3,
+   "keywords": [
+    "Market",
+    "Research",
+    "Methodologist",
+    "Report",
+    "Quality",
+    "Insights",
+    "Evaluation"
    ]
   },
   {
@@ -16985,35 +17011,6 @@
   },
   {
    "company": "Mercor",
-   "role": "Audio Engineer (Speech / TTS Audio Specialist) – Brazilian Portuguese",
-   "category": "creative",
-   "type": "gig",
-   "pay": "$20–30",
-   "payPeriod": "hour",
-   "where": "Remote",
-   "whoCanApply": "anywhere",
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "Native or near-native Brazilian Portuguese speaker with strong listening intuition for Brazilian Portuguese speech nuances · Experience editing speech or voice recordings",
-   "perk": "Paid weekly · flexible hours · remote",
-   "link": "https://work.mercor.com/jobs/list_AAABoTSnXon2NKOaCWVFA6I-?referralCode=15e25548-a246-4057-b5cc-5ff04347962c&utm_campaign=job&utm_content=list_AAABoTSnXon2NKOaCWVFA6I-&utm_medium=direct&utm_source=referral",
-   "bounty": true,
-   "checked": "2026-12-07",
-   "posted": "2026-10-13",
-   "commitment": "flexible",
-   "years": null,
-   "keywords": [
-    "Audio",
-    "Engineer",
-    "Speech",
-    "TTS",
-    "Audio",
-    "Brazilian",
-    "Portuguese"
-   ]
-  },
-  {
-   "company": "Mercor",
    "role": "Bilingual Hindi Generalist Expert — AI Safety",
    "category": "creative",
    "type": "gig",
@@ -17061,37 +17058,6 @@
    "years": null,
    "keywords": [
     "Interviewer"
-   ]
-  },
-  {
-   "company": "Mercor",
-   "role": "Net Lease & Sale-Leaseback Investment Professional (Senior Associate / VP)",
-   "category": "general",
-   "type": "gig",
-   "pay": "$150",
-   "payPeriod": "hour",
-   "where": "Remote",
-   "whoCanApply": [
-    "US"
-   ],
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "Experience with build-to-suit, triple-net or master-lease structures · Background in corporate finance, leveraged finance or investment banking before moving to the buy s",
-   "perk": "Paid weekly · flexible hours · remote",
-   "link": "https://work.mercor.com/jobs/list_AAABoke9JTRBGLMNp4dHn4wj?referralCode=15e25548-a246-4057-b5cc-5ff04347962c&utm_campaign=job&utm_content=list_AAABoke9JTRBGLMNp4dHn4wj&utm_medium=direct&utm_source=referral",
-   "bounty": true,
-   "checked": "2026-12-07",
-   "posted": "2026-12-05",
-   "commitment": "flexible",
-   "years": null,
-   "keywords": [
-    "Net",
-    "Lease",
-    "Sale-Leaseback",
-    "Investment",
-    "Professional",
-    "Senior",
-    "Associate"
    ]
   },
   {
