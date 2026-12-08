@@ -756,7 +756,8 @@
     "Music",
     "Production",
     "Slovak"
-   ]
+   ],
+   "languageReq": "Slovak"
   },
   {
    "company": "Mercor",
@@ -781,7 +782,8 @@
     "Music",
     "Production",
     "Norwegian"
-   ]
+   ],
+   "languageReq": "Norwegian"
   },
   {
    "company": "Mercor",
@@ -806,7 +808,8 @@
     "Music",
     "Production",
     "Urdu"
-   ]
+   ],
+   "languageReq": "Urdu"
   },
   {
    "company": "Mercor",
@@ -831,7 +834,8 @@
     "Music",
     "Production",
     "Hungarian"
-   ]
+   ],
+   "languageReq": "Hungarian"
   },
   {
    "company": "Mercor",
@@ -856,7 +860,8 @@
     "Music",
     "Production",
     "Telugu"
-   ]
+   ],
+   "languageReq": "Telugu"
   },
   {
    "company": "Mercor",
@@ -881,7 +886,8 @@
     "Music",
     "Production",
     "Punjabi"
-   ]
+   ],
+   "languageReq": "Punjabi"
   },
   {
    "company": "Mercor",
@@ -906,7 +912,8 @@
     "Music",
     "Production",
     "Hebrew"
-   ]
+   ],
+   "languageReq": "Hebrew"
   },
   {
    "company": "Mercor",
@@ -970,7 +977,8 @@
     "Voice",
     "Cloning",
     "Dutch"
-   ]
+   ],
+   "languageReq": "Dutch"
   },
   {
    "company": "Mercor",
@@ -1024,7 +1032,8 @@
     "Music",
     "Production",
     "Thai"
-   ]
+   ],
+   "languageReq": "Thai"
   },
   {
    "company": "Mercor",
@@ -1049,7 +1058,8 @@
     "Music",
     "Production",
     "Greek"
-   ]
+   ],
+   "languageReq": "Greek"
   },
   {
    "company": "Mercor",
@@ -1103,7 +1113,8 @@
     "Music",
     "Production",
     "Russian"
-   ]
+   ],
+   "languageReq": "Russian"
   },
   {
    "company": "Mercor",
@@ -1129,7 +1140,8 @@
     "Production",
     "Mandarin",
     "Chinese"
-   ]
+   ],
+   "languageReq": "Mandarin Chinese"
   },
   {
    "company": "Mercor",
@@ -1154,7 +1166,8 @@
     "Music",
     "Production",
     "Vietnamese"
-   ]
+   ],
+   "languageReq": "Vietnamese"
   },
   {
    "company": "Mercor",
@@ -3508,7 +3521,8 @@
    "keywords": [
     "Audiobook",
     "Italian"
-   ]
+   ],
+   "languageReq": "Italian"
   },
   {
    "company": "Mercor",
@@ -3532,7 +3546,8 @@
    "keywords": [
     "Audiobook",
     "Dutch"
-   ]
+   ],
+   "languageReq": "Dutch"
   },
   {
    "company": "Mercor",
@@ -3557,7 +3572,8 @@
     "Audiobook",
     "Portuguese",
     "Portugal"
-   ]
+   ],
+   "languageReq": "Portugal"
   },
   {
    "company": "Mercor",
@@ -3582,7 +3598,8 @@
     "Audiobook",
     "Portuguese",
     "Brazil"
-   ]
+   ],
+   "languageReq": "Brazil"
   },
   {
    "company": "Mercor",
@@ -3606,7 +3623,8 @@
    "keywords": [
     "Audiobook",
     "German"
-   ]
+   ],
+   "languageReq": "German"
   },
   {
    "company": "Mercor",
@@ -3630,7 +3648,8 @@
    "keywords": [
     "Audiobook",
     "French"
-   ]
+   ],
+   "languageReq": "French"
   },
   {
    "company": "Mercor",
@@ -4636,7 +4655,8 @@
     "Voice",
     "Cloning",
     "English"
-   ]
+   ],
+   "languageReq": "UK English"
   },
   {
    "company": "Mercor",
@@ -4986,7 +5006,8 @@
     "Music",
     "Production",
     "German"
-   ]
+   ],
+   "languageReq": "German"
   },
   {
    "company": "Mercor",
@@ -5016,7 +5037,8 @@
     "Fiji",
     "English",
     "Accent"
-   ]
+   ],
+   "languageReq": "Fiji English Accent"
   },
   {
    "company": "Mercor",
@@ -5387,7 +5409,8 @@
     "South",
     "African",
     "English"
-   ]
+   ],
+   "languageReq": "South African English"
   },
   {
    "company": "Mercor",
@@ -7027,7 +7050,8 @@
    "keywords": [
     "Swahili",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Swahili"
   },
   {
    "company": "Mercor",
@@ -7051,7 +7075,8 @@
    "keywords": [
     "Greek",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Greek"
   },
   {
    "company": "Mercor",
@@ -7075,7 +7100,8 @@
    "keywords": [
     "Hebrew",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Hebrew"
   },
   {
    "company": "Mercor",
@@ -7099,7 +7125,8 @@
    "keywords": [
     "Thai",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Thai"
   },
   {
    "company": "Mercor",
@@ -7123,7 +7150,8 @@
    "keywords": [
     "Indonesian",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Indonesian"
   },
   {
    "company": "Mercor",
@@ -7147,7 +7175,8 @@
    "keywords": [
     "Bangla",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Bangla"
   },
   {
    "company": "Mercor",
@@ -7171,7 +7200,8 @@
    "keywords": [
     "Hindi",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Hindi"
   },
   {
    "company": "Mercor",
@@ -7195,7 +7225,8 @@
    "keywords": [
     "Arabic",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Arabic"
   },
   {
    "company": "Mercor",
@@ -7220,7 +7251,8 @@
     "Traditional",
     "Chinese",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Traditional Chinese"
   },
   {
    "company": "Mercor",
@@ -7245,7 +7277,8 @@
     "Simplified",
     "Chinese",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Simplified Chinese"
   },
   {
    "company": "Mercor",
@@ -7269,7 +7302,8 @@
    "keywords": [
     "Korean",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Korean"
   },
   {
    "company": "Mercor",
@@ -7295,7 +7329,8 @@
     "American",
     "Spanish",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "American Spanish"
   },
   {
    "company": "Mercor",
@@ -7319,7 +7354,8 @@
    "keywords": [
     "Spanish",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Spanish"
   },
   {
    "company": "Mercor",
@@ -7343,7 +7379,8 @@
    "keywords": [
     "Polish",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Polish"
   },
   {
    "company": "Mercor",
@@ -7368,7 +7405,8 @@
     "Brazilian",
     "Portuguese",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Brazilian Portuguese"
   },
   {
    "company": "Mercor",
@@ -7393,7 +7431,8 @@
     "European",
     "Portuguese",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "European Portuguese"
   },
   {
    "company": "Mercor",
@@ -7494,7 +7533,8 @@
     "Mexican",
     "Spanish",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Mexican Spanish"
   },
   {
    "company": "Mercor",
@@ -7696,7 +7736,8 @@
    "keywords": [
     "German",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "German"
   },
   {
    "company": "Mercor",
@@ -7747,7 +7788,8 @@
     "Canadian",
     "English",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Canadian English"
   },
   {
    "company": "Mercor",
@@ -7772,7 +7814,8 @@
     "Australian",
     "English",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Australian English"
   },
   {
    "company": "Mercor",
@@ -7797,7 +7840,8 @@
     "British",
     "English",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "British English"
   },
   {
    "company": "Mercor",
@@ -7821,7 +7865,8 @@
    "keywords": [
     "Ukrainian",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Ukrainian"
   },
   {
    "company": "Mercor",
@@ -7845,7 +7890,8 @@
    "keywords": [
     "Turkish",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Turkish"
   },
   {
    "company": "Mercor",
@@ -7869,7 +7915,8 @@
    "keywords": [
     "Vietnamese",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Vietnamese"
   },
   {
    "company": "Mercor",
@@ -7893,7 +7940,8 @@
    "keywords": [
     "Russian",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Russian"
   },
   {
    "company": "Mercor",
@@ -7917,7 +7965,8 @@
    "keywords": [
     "Romanian",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Romanian"
   },
   {
    "company": "Mercor",
@@ -7941,7 +7990,8 @@
    "keywords": [
     "Finnish",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Finnish"
   },
   {
    "company": "Mercor",
@@ -7965,7 +8015,8 @@
    "keywords": [
     "Dutch",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Dutch"
   },
   {
    "company": "Mercor",
@@ -7989,7 +8040,8 @@
    "keywords": [
     "Danish",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Danish"
   },
   {
    "company": "Mercor",
@@ -8013,7 +8065,8 @@
    "keywords": [
     "Czech",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Czech"
   },
   {
    "company": "Mercor",
@@ -8037,7 +8090,8 @@
    "keywords": [
     "Armenian",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Armenian"
   },
   {
    "company": "Mercor",
@@ -8061,7 +8115,8 @@
    "keywords": [
     "Japanese",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Japanese"
   },
   {
    "company": "Mercor",
@@ -8085,7 +8140,8 @@
    "keywords": [
     "Italian",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Italian"
   },
   {
    "company": "Mercor",
@@ -8109,7 +8165,8 @@
    "keywords": [
     "French",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "French"
   },
   {
    "company": "Mercor",
@@ -8237,7 +8294,8 @@
    "keywords": [
     "Vietnamese",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Vietnamese"
   },
   {
    "company": "Mercor",
@@ -8261,7 +8319,8 @@
    "keywords": [
     "Indonesian",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Indonesian"
   },
   {
    "company": "Mercor",
@@ -8285,7 +8344,8 @@
    "keywords": [
     "Malay",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Malay"
   },
   {
    "company": "Mercor",
@@ -8309,7 +8369,8 @@
    "keywords": [
     "Japanese",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Japanese"
   },
   {
    "company": "Mercor",
@@ -8333,7 +8394,8 @@
    "keywords": [
     "Chinese",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Chinese"
   },
   {
    "company": "Mercor",
@@ -8357,7 +8419,8 @@
    "keywords": [
     "Telugu",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Telugu"
   },
   {
    "company": "Mercor",
@@ -8381,7 +8444,8 @@
    "keywords": [
     "Hindi",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Hindi"
   },
   {
    "company": "Mercor",
@@ -8405,7 +8469,8 @@
    "keywords": [
     "Arabic",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Arabic"
   },
   {
    "company": "Mercor",
@@ -8429,7 +8494,8 @@
    "keywords": [
     "Turkish",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Turkish"
   },
   {
    "company": "Mercor",
@@ -8453,7 +8519,8 @@
    "keywords": [
     "Russian",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Russian"
   },
   {
    "company": "Mercor",
@@ -8477,7 +8544,8 @@
    "keywords": [
     "German",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "German"
   },
   {
    "company": "Mercor",
@@ -8501,7 +8569,8 @@
    "keywords": [
     "Portuguese",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Portuguese"
   },
   {
    "company": "Mercor",
@@ -8525,7 +8594,8 @@
    "keywords": [
     "Spanish",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "Spanish"
   },
   {
    "company": "Mercor",
@@ -8549,7 +8619,8 @@
    "keywords": [
     "French",
     "Linguistic"
-   ]
+   ],
+   "languageReq": "French"
   },
   {
    "company": "Mercor",
