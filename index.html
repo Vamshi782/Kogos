@@ -18,12 +18,12 @@
 <meta name="theme-color" content="#05060a">
 
 <!-- =========================================================
-     ANALYTICS INTEGRATION POINT  (measurement — ready to switch on)
+     ANALYTICS INTEGRATION POINT  (measurement, ready to switch on)
      Paste ONE snippet here when ready:
        • GA4:      your gtag.js snippet (G-XXXXXXXX), or
        • Plausible:<script defer data-domain="kogos.co" src="https://plausible.io/js/script.js"></script>
      Events already fire via window.bkvTrack(): booking_started, affiliate_click,
-     youtube_clicked, region_selected, plan_viewed — they flow automatically
+     youtube_clicked, region_selected, plan_viewed, they flow automatically
      the moment gtag/dataLayer exists. No other change needed.
      ========================================================= -->
 <script>
@@ -52,35 +52,35 @@
 <meta name="twitter:description" content="Free country guides, courses and real answers about moving abroad.">
 <meta name="twitter:image" content="https://kogos.co/og-kogos.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Hanken+Grotesk:wght@300;400;500;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
 <style>
 
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 :root{
-  --bg:#05060a;--s1:#0a0c14;--s2:#0e1120;
-  --ring:#18213a;--ring2:#222e4a;
-  --gold:#d49a10;--gold2:#e8b040;--gold-d:rgba(212,154,16,.1);
-  --teal:#18aac8;--teal-d:rgba(24,170,200,.08);
-  --green:#0eb87a;--rose:#e84560;
-  --white:#ede8dc;--text:#6a7d9a;--muted:#333d55;
-  --serif:'Cormorant Garamond',Georgia,serif;
-  --sans:'Outfit',system-ui,sans-serif;
+  --bg:#0b0907;--s1:#141009;--s2:#1e1810;
+  --ring:#2c2416;--ring2:#3d3220;
+  --gold:#c99a34;--gold2:#edba54;--gold-d:rgba(237,186,84,.1);
+  --teal:#e08a33;--teal-d:rgba(224,138,51,.09);
+  --green:#3bb98a;--rose:#e06a4a;
+  --white:#f3ece0;--text:#a99d88;--muted:#443a2a;
+  --serif:'Fraunces','Cormorant Garamond',Georgia,serif;
+  --sans:'Hanken Grotesk','Outfit',system-ui,sans-serif;
   --mono:'DM Mono','Courier New',monospace;
 }
 
 /* ============================================================
-   KOGS DESIGN SYSTEM — tokens (Phase C · sub-step 1)
+   KOGS DESIGN SYSTEM, tokens (Phase C · sub-step 1)
    The single source of truth for colour, space, radius, shadow,
    motion and layering. Components in later sub-steps consume these.
    ============================================================ */
 :root{
   /* brand */
-  --k-navy:#05060a; --k-navy-2:#0a0c14; --k-navy-3:#0e1120;
-  --k-gold:#e8b040; --k-gold-deep:#c8900a;
-  --k-teal:#18aac8; --k-green:#0eb87a; --k-rose:#e84a5f; --k-indigo:#4f46e5;
+  --k-navy:#0b0907; --k-navy-2:#141009; --k-navy-3:#1e1810;
+  --k-gold:#edba54; --k-gold-deep:#c8900a;
+  --k-teal:#e08a33; --k-green:#3bb98a; --k-rose:#e06a4a; --k-indigo:#8a7bf0;
   /* semantic surfaces / text (dark theme; .lightsec flips these locally) */
   --k-bg:var(--bg); --k-surface:var(--s1); --k-surface-2:var(--s2);
-  --k-text:#ede8dc; --k-text-2:#9fb0c8; --k-text-muted:#6a7d9a;
+  --k-text:#f3ece0; --k-text-2:#c9bca6; --k-text-muted:#a99d88;
   --k-border:var(--ring); --k-border-2:var(--ring2);
   /* focus */
   --k-focus:#7cc4ff;
@@ -102,7 +102,7 @@
   --k-z-nav:900; --k-z-overlay:1000; --k-z-modal:1500; --k-z-toast:2000;
 }
 
-/* Accessible keyboard focus — visible ring for keyboard users only */
+/* Accessible keyboard focus, visible ring for keyboard users only */
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,
 textarea:focus-visible,[tabindex]:focus-visible,[role="button"]:focus-visible{
   outline:2px solid var(--k-focus); outline-offset:2px;
@@ -158,6 +158,10 @@ nav.dark{background:rgba(5,6,10,.97)}
 .hero{position:relative;height:100vh;min-height:600px;
   display:flex;align-items:center;justify-content:center;overflow:hidden}
 #gc{position:absolute;inset:0;z-index:0;width:100%!important;height:100%!important}
+.hero-vid{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover}
+.hero-scrim{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(11,9,7,.5),rgba(11,9,7,.28) 36%,rgba(11,9,7,.84))}
+.hero-plane{position:absolute;inset:0;z-index:1;width:100%;height:100%;pointer-events:none;opacity:.9}
+@media(prefers-reduced-motion:reduce){.hero-plane .pmove{display:none}}
 .vig{position:absolute;inset:0;z-index:1;
   background:radial-gradient(ellipse 65% 65% at 50% 50%,transparent 20%,rgba(5,6,10,.88) 100%)}
 .vig2{position:absolute;bottom:0;left:0;right:0;height:220px;z-index:1;
@@ -522,7 +526,7 @@ textarea.ff{resize:vertical;min-height:120px}
 .kf-done h3{font-family:var(--serif);font-size:28px;color:var(--white);margin-bottom:8px;font-weight:600}
 .kf-done p{font-size:14px;color:var(--text);line-height:1.72;margin-bottom:24px}
 
-/* ===== SIGNUP POPUP — light & distinct from the dark site (overrides above) ===== */
+/* ===== SIGNUP POPUP, light & distinct from the dark site (overrides above) ===== */
 .kov-overlay{background:rgba(15,23,42,.5)}
 .kov-modal{background:linear-gradient(160deg,#ffffff,#eef4ff);border:1px solid #e2e8f0;box-shadow:0 40px 90px -28px rgba(15,23,42,.55);overflow:hidden}
 .kov-modal::before{content:'';position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,#4f46e5,#14b8a6,#f59e0b)}
@@ -552,7 +556,7 @@ textarea.ff{resize:vertical;min-height:120px}
 .kf-done p{color:#51617a}
 
 /* =================================================================
-   POLISH LAYER  — color, depth & readability (overrides above)
+   POLISH LAYER, color, depth & readability (overrides above)
    ================================================================= */
 html{scroll-behavior:smooth}
 
@@ -566,7 +570,7 @@ nav{background:linear-gradient(180deg,rgba(5,6,10,.94) 0%,rgba(5,6,10,.55) 100%)
 #mob a{color:rgba(237,232,220,.9)}
 
 /* --- HERO: soften the darkness, add a color aurora --- */
-.vig{background:radial-gradient(ellipse 68% 68% at 50% 50%,transparent 24%,rgba(5,6,10,.82) 100%)}
+.vig{background:radial-gradient(ellipse 72% 72% at 50% 46%,transparent 20%,rgba(11,9,7,.85) 100%)}
 .hero::after{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;
   background:radial-gradient(55% 45% at 14% 22%,rgba(24,170,200,.14),transparent 62%),
              radial-gradient(50% 45% at 86% 78%,rgba(232,176,64,.13),transparent 62%),
@@ -648,7 +652,7 @@ nav{background:linear-gradient(180deg,rgba(5,6,10,.94) 0%,rgba(5,6,10,.55) 100%)
 .cc{transition:background .2s,box-shadow .2s}
 .cc:hover{box-shadow:inset 0 0 0 1px var(--ring2)}
 
-/* ===== COUNTRIES GRID — compact (≈6 per row, much shorter section;
+/* ===== COUNTRIES GRID, compact (≈6 per row, much shorter section;
    full details still open in the modal on click) ===== */
 .cg{grid-template-columns:repeat(auto-fill,minmax(156px,1fr))!important}
 .cc{padding:16px 15px!important}
@@ -660,7 +664,7 @@ nav{background:linear-gradient(180deg,rgba(5,6,10,.94) 0%,rgba(5,6,10,.55) 100%)
 .csp{padding:4px 8px!important;font-size:9px!important}
 @media(max-width:520px){.cg{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))!important}}
 
-/* ===== PHASE A — alternating LIGHT sections (redefine theme tokens locally,
+/* ===== PHASE A, alternating LIGHT sections (redefine theme tokens locally,
    so var-based text/surfaces flip automatically; hard-coded off-whites overridden) ===== */
 .lightsec{--bg:#f4f7fc;--white:#111a2c;--text:#49576e;--muted:#76839a;
   --s1:#ffffff;--s2:#eef3fa;--ring:#e6ebf3;--ring2:#dae1ec;
@@ -699,7 +703,7 @@ nav{background:linear-gradient(180deg,rgba(5,6,10,.94) 0%,rgba(5,6,10,.55) 100%)
 .bgh:hover{transform:translateY(-1px)}
 /* disabled / loading */
 .btn[disabled],.btn.is-loading{opacity:.6;cursor:not-allowed;transform:none!important;box-shadow:none!important;filter:none!important}
-/* Signature CTA — an aviation route line + dot glides toward the destination
+/* Signature CTA, an aviation route line + dot glides toward the destination
    on hover. Reserve for one or two major CTAs per view. */
 .btn-sig{position:relative;padding-right:36px}
 .btn-sig::after{content:'';position:absolute;right:16px;top:50%;width:10px;height:1.5px;
@@ -732,7 +736,7 @@ nav{background:linear-gradient(180deg,rgba(5,6,10,.94) 0%,rgba(5,6,10,.55) 100%)
 /* mobile menu active state */
 #mob a.active{color:var(--k-gold)}
 #mob a.mc.active{color:var(--bg)}
-/* refined text links (footer) — animated underline, never button-like */
+/* refined text links (footer), animated underline, never button-like */
 .fc a{position:relative;text-decoration:none}
 .fc a::after{content:'';position:absolute;left:0;bottom:-2px;width:100%;height:1px;background:var(--k-gold);
   transform:scaleX(0);transform-origin:left;transition:transform var(--k-dur) var(--k-ease)}
@@ -741,7 +745,7 @@ nav{background:linear-gradient(180deg,rgba(5,6,10,.94) 0%,rgba(5,6,10,.55) 100%)
 /* ============================================================
    KOGS CARDS  (Phase C · sub-step 4)
    Guide cards become premium "boarding-pass" cards: individual
-   rounded surfaces, a route accent, and a hover CTA — instead of a
+   rounded surfaces, a route accent, and a hover CTA, instead of a
    flat table of identical panels. Separation via border, not heavy shadow.
    ============================================================ */
 .rg{background:none!important;border:none!important;border-radius:0!important;overflow:visible!important;
@@ -781,7 +785,7 @@ select.ff{cursor:pointer}
   z-index:var(--k-z-overlay);pointer-events:none;will-change:transform}
 
 /* ============================================================
-   KOGS CARD POLISH — problem + compare cards onto the system
+   KOGS CARD POLISH, problem + compare cards onto the system
    ============================================================ */
 /* Problem cards → individual cards, route accent, gradient numerals */
 .pg{background:none!important;border:none!important;border-radius:0!important;overflow:visible!important;gap:16px!important}
@@ -967,7 +971,7 @@ select.ff{cursor:pointer}
 .jp-cta{font-size:14px}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org","@type": "Organization","name": "KOGOS","url": "https://kogos.co/","logo": "https://kogos.co/apple-touch-icon.png","image": "https://kogos.co/og-kogos.jpg","description": "Free country guides, courses and honest guidance for Indians moving abroad — visas, jobs, salaries and the skills that get you hired.","email": "vamshi.indianabroad@gmail.com","founder": {"@type": "Person","name": "Vamshi"},"sameAs": ["https://instagram.com/vamshi.indianabroad","https://www.youtube.com/@Vamshiindianabroad"]}
+{"@context": "https://schema.org","@type": "Organization","name": "KOGOS","url": "https://kogos.co/","logo": "https://kogos.co/apple-touch-icon.png","image": "https://kogos.co/og-kogos.jpg","description": "Free country guides, courses and honest guidance for Indians moving abroad, visas, jobs, salaries and the skills that get you hired.","email": "vamshi.indianabroad@gmail.com","founder": {"@type": "Person","name": "Vamshi"},"sameAs": ["https://instagram.com/vamshi.indianabroad","https://www.youtube.com/@Vamshiindianabroad"]}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org","@type": "WebSite","name": "KOGOS","url": "https://kogos.co/","publisher": {"@type": "Organization","name": "KOGOS"}}
@@ -1014,6 +1018,13 @@ select.ff{cursor:pointer}
     <canvas id="gc"></canvas>
     <div class="vig"></div>
     <div class="vig2"></div>
+    <svg class="hero-plane" viewBox="0 0 1000 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path d="M90,400 Q500,70 910,320" fill="none" stroke="rgba(237,186,84,.28)" stroke-width="1.5" stroke-dasharray="4 10" stroke-linecap="round"/>
+      <g class="pmove">
+        <path d="M-11,-6 L13,0 L-11,6 L-5,0 Z" fill="#edba54"/>
+        <animateMotion dur="17s" repeatCount="indefinite" rotate="auto" calcMode="linear" path="M90,400 Q500,70 910,320"/>
+      </g>
+    </svg>
     <div class="hb">
       <div class="hey">Your Guide to Living Abroad</div>
       <h1 class="h1">Find Your<br/>Country.<em>Build Your Life.</em></h1>
@@ -1117,11 +1128,11 @@ select.ff{cursor:pointer}
   <!-- ============ PARTNERS & AFFILIATE HUB (home) ============ -->
   <section class="part" id="partners">
     <style>
-    .part{position:relative;overflow:hidden;padding:70px 0 84px;background:linear-gradient(180deg,#0a0d16,#0b0c14)}
-    .part::before{content:'';position:absolute;top:-140px;right:-120px;width:520px;height:520px;border-radius:50%;
-      pointer-events:none;background:radial-gradient(circle,rgba(168,85,247,.10),transparent 70%)}
-    .part::after{content:'';position:absolute;bottom:-160px;left:-120px;width:520px;height:520px;border-radius:50%;
-      pointer-events:none;background:radial-gradient(circle,rgba(20,184,166,.09),transparent 70%)}
+    .part{position:relative;overflow:hidden;padding:88px 0 96px;background:linear-gradient(180deg,#0d0b08,#0a0806)}
+    .part::before{content:'';position:absolute;top:-160px;right:-140px;width:560px;height:560px;border-radius:50%;
+      pointer-events:none;background:radial-gradient(circle,rgba(237,186,84,.05),transparent 70%)}
+    .part::after{content:'';position:absolute;bottom:-180px;left:-140px;width:560px;height:560px;border-radius:50%;
+      pointer-events:none;background:radial-gradient(circle,rgba(237,186,84,.035),transparent 70%)}
     .part .w{position:relative;z-index:2}
     .pt-head{text-align:center;max-width:680px;margin:0 auto 40px}
     .pt-ey{font-family:var(--mono);font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
@@ -1132,39 +1143,41 @@ select.ff{cursor:pointer}
     .pt-card{position:relative;display:flex;flex-direction:column;background:linear-gradient(180deg,var(--s2),var(--s1));
       border:1px solid var(--ring2);border-radius:18px;padding:26px 24px 24px;overflow:hidden;
       transition:transform .3s cubic-bezier(.16,1,.3,1),box-shadow .3s,border-color .3s}
-    .pt-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--acc)}
-    .pt-card:hover{transform:translateY(-6px);border-color:transparent;
-      box-shadow:0 28px 50px -26px color-mix(in srgb,var(--acc) 55%,transparent),0 0 0 1px var(--acc)}
+    .pt-card::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;opacity:0;transition:opacity .3s;
+      background:linear-gradient(90deg,transparent,rgba(237,186,84,.4),transparent)}
+    .pt-card:hover::before{opacity:1}
+    .pt-card:hover{transform:translateY(-5px);border-color:rgba(237,186,84,.3);
+      box-shadow:0 24px 44px -28px rgba(0,0,0,.7)}
     .pt-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;gap:10px}
-    .pt-ico{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;font-size:26px;flex-shrink:0;
-      background:color-mix(in srgb,var(--acc) 16%,transparent);border:1px solid color-mix(in srgb,var(--acc) 35%,transparent)}
+    .pt-ico{width:50px;height:50px;border-radius:14px;display:grid;place-items:center;font-size:25px;flex-shrink:0;
+      background:rgba(237,186,84,.08);border:1px solid rgba(237,186,84,.18)}
     .pt-badge{font-family:var(--mono);font-size:9px;letter-spacing:1px;text-transform:uppercase;font-weight:600;text-align:right;
-      color:var(--acc);background:color-mix(in srgb,var(--acc) 14%,transparent);
-      border:1px solid color-mix(in srgb,var(--acc) 30%,transparent);border-radius:100px;padding:5px 11px;white-space:nowrap}
+      color:var(--gold2);background:rgba(237,186,84,.1);
+      border:1px solid rgba(237,186,84,.26);border-radius:100px;padding:5px 11px;white-space:nowrap}
     .pt-title{font-family:var(--serif);font-size:20px;font-weight:600;color:var(--white);line-height:1.2}
     .pt-tag{font-size:13px;color:rgba(237,232,220,.72);line-height:1.55;margin:8px 0 16px}
     .pt-perks{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:9px}
     .pt-perks li{display:flex;gap:10px;font-size:13.5px;color:var(--text);line-height:1.45}
     .pt-ck{flex-shrink:0;width:18px;height:18px;border-radius:50%;display:grid;place-items:center;font-size:10px;font-weight:800;
-      color:#06120c;background:var(--acc);margin-top:1px}
+      color:#0a0806;background:var(--gold2);margin-top:1px}
     .pt-cta-wrap{margin-top:auto}
     .pt-cta{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;text-align:center;
       font-family:var(--sans);font-weight:700;font-size:14px;padding:13px 18px;border-radius:11px;cursor:pointer;
-      color:#0a0d16;background:var(--acc);border:none;text-decoration:none;transition:transform .2s,box-shadow .25s,filter .2s}
-    .pt-cta:hover{transform:translateY(-2px);filter:brightness(1.06);box-shadow:0 12px 26px -12px var(--acc)}
-    .pt-soon{background:transparent;color:var(--acc);border:1px dashed color-mix(in srgb,var(--acc) 55%,transparent)}
+      color:#0a0806;background:linear-gradient(120deg,var(--gold),var(--gold2));border:none;text-decoration:none;transition:transform .2s,box-shadow .25s,filter .2s}
+    .pt-cta:hover{transform:translateY(-2px);filter:brightness(1.05);box-shadow:0 12px 26px -14px rgba(237,186,84,.6)}
+    .pt-soon{background:transparent;color:var(--gold2);border:1px dashed rgba(237,186,84,.5)}
     .pt-soon:hover{filter:none;transform:none}
     .pt-disc{max-width:780px;margin:34px auto 0;text-align:center;font-size:12px;line-height:1.7;color:var(--muted)}
     .pt-disc b{color:var(--text)}
     </style>
     <div class="w">
       <div class="pt-head">
-        <div class="pt-ey">Start Here — Free Tools &amp; Partner Perks</div>
+        <div class="pt-ey">Tools &amp; resources we recommend</div>
         <h2>Everything You Need to <em>Go Global</em></h2>
-        <p class="lead">The exact tools and partners we use and trust — scholarships, resume help, English-test prep, and real paid remote work. Tap in, sign up, and get moving.</p>
+        <p class="lead">The tools and resources we actually use and recommend: scholarships, resume help, English-test prep, and real paid remote work. Free to explore, sign up, and get moving.</p>
       </div>
       <div class="pt-grid" id="partGrid"></div>
-      <p class="pt-disc"><b>Honest note:</b> some links here are partner/affiliate links — if you sign up through them, KOGOS may earn a small commission at <b>no extra cost to you</b>. We only ever recommend tools and partners we genuinely rate.</p>
+      <p class="pt-disc"><b>100% free for you.</b> Some employers and platforms pay KOGOS a small referral fee at no extra cost to you. We only ever recommend things we genuinely rate.</p>
     </div>
   </section>
 
@@ -1178,23 +1191,23 @@ select.ff{cursor:pointer}
 
     const PARTNERS=[
       { key:'study', icon:'🎓', acc:'#a855f7', badge:'₹1.4 Cr+ in scholarships awarded',
-        title:'Study Abroad — Fully Supported',
-        tag:'Everything you need to study abroad, handled with you — from the right university to landing there. Zero guesswork.',
+        title:'Study Abroad, Fully Supported',
+        tag:'Everything you need to study abroad, handled with you, from the right university to landing there. Zero guesswork.',
         perks:[
           'We curate the best-fit universities for you',
           'Admissions &amp; applications, done together',
-          'Scholarship help — Origo has awarded ₹1.4 Cr+',
+          'Scholarship help, Origo has awarded ₹1.4 Cr+',
           'Visa-interview prep with expert coaches',
           'Language training included',
           'Accommodation sorted after you land',
-          'Financial-need support — even a laptop if you truly need one'
+          'Financial-need support, even a laptop if you truly need one'
         ],
         cta:'Start your study-abroad journey',
         link:'https://www.origoabroad.com/register?creator=vamshi-usa' },
 
       { key:'work', icon:'🌍', acc:'#4f46e5', badge:'Gold-pass support',
-        title:'Work Abroad — Done With You',
-        tag:'A hands-on partner for landing a real job abroad — from your profile all the way to your visa.',
+        title:'Work Abroad, Done With You',
+        tag:'A hands-on partner for landing a real job abroad, from your profile all the way to your visa.',
         perks:[
           'We curate &amp; sharpen your profile',
           'A 1-on-1 sit-down to understand your strengths',
@@ -1207,51 +1220,51 @@ select.ff{cursor:pointer}
         link:'https://www.origoabroad.com/register?creator=vamshi-usa' },
 
       { key:'educative', icon:'💻', acc:'#4f46e5', badge:'Interview prep · CS',
-        title:'Crack the Coding Interview — Educative',
+        title:'Crack the Coding Interview with Educative',
         tag:'Text-based, hands-on courses for coding interviews, system design and the tech skills employers actually test. Learn by doing, right in your browser.',
-        perks:['500+ courses: DSA, system design, cloud','No videos — you code as you learn','Interview-prep paths for big-tech rounds','One Unlimited plan unlocks everything'],
+        perks:['500+ courses: DSA, system design, cloud','No videos, you code as you learn','Interview-prep paths for big-tech rounds','One Unlimited plan unlocks everything'],
         cta:'Start learning on Educative',
         link:'https://www.educative.io/unlimited?aff=x5kO' },
 
       { key:'loopcv', icon:'🔁', acc:'#0ea5e9', badge:'Auto-apply · job hunt',
-        title:'Automate Your Job Search — LoopCV',
+        title:'Automate Your Job Search with LoopCV',
         tag:'Set your target roles once and LoopCV finds matching jobs and applies for you on autopilot, so you stop redoing the same application a hundred times.',
         perks:['Auto-applies to matching jobs daily','Target by title, location &amp; keywords','All your responses tracked in one place','Frees you up to focus on interviews'],
         cta:'Put your job search on autopilot',
         link:'https://loopcv.pro/?via=vamshi' },
 
       { key:'langtown', icon:'🗣️', acc:'#f59e0b', badge:'15% off · code KOGOS',
-        title:'Learn the Language — LangTown',
+        title:'Learn the Language with LangTown',
         tag:'Moving to Germany or Europe? Pick up real, everyday language fast with short gamified lessons. A little German before you land makes work, life and visas far easier.',
         perks:['Short gamified daily lessons','Built for basic German before Europe','Practical phrases for work &amp; daily life','15% off for learners with code KOGOS'],
-        cta:'Start learning — 15% off',
+        cta:'Start learning, 15% off',
         link:'https://langtown.app/?code=KOGOS' },
 
       { key:'det', icon:'🦉', acc:'#22c55e', badge:'DET Practice · prep portal',
         title:'Ace the Duolingo English Test',
-        tag:'The DET is the cheaper, faster, take-from-home alternative to IELTS — accepted by 5,000+ universities. Walk in ready.',
+        tag:'The DET is the cheaper, faster, take-from-home alternative to IELTS, accepted by 5,000+ universities. Walk in ready.',
         perks:['18,000+ real practice questions','Full mock exams with AI scoring','Speaking &amp; writing feedback','Exclusive 10% test discount'],
         cta:'Start practising free',
         link:'https://www.detpractice.com?code=184' },
 
       { key:'handshake', icon:'💼', acc:'#e8b040', badge:'Paid · Remote · US',
         title:'Get Paid to Train AI',
-        tag:'In the US on F-1 / OPT? Do flexible, remote, paid AI-research work through Handshake — on your own schedule.',
+        tag:'In the US on F-1 / OPT? Do flexible, remote, paid AI-research work through Handshake, on your own schedule.',
         perks:['Paid remote work training AI models','Flexible 5–20 hrs / week','Great for OPT &amp; grad students','Work from anywhere in the US'],
         cta:'Join the Handshake AI program',
         link:'https://joinhandshake.com/move-program/referral?referralCode=C37FB7&utm_source=referral' },
 
       { key:'mercor', icon:'⚡', acc:'#6366f1', badge:'Weekly pay · no fees',
-        title:'Land Remote AI Jobs — Mercor',
-        tag:'One 20-minute AI interview, then get matched to well-paid remote gigs. Apply once — it’s reused across roles.',
+        title:'Land Remote AI Jobs with Mercor',
+        tag:'One 20-minute AI interview, then get matched to well-paid remote gigs. Apply once, it’s reused across roles.',
         perks:['One AI interview → many job matches','Review &amp; grade AI in your subject','15–20 hrs / week, fully remote','Weekly pay via Stripe, no fees'],
         cta:'Get matched on Mercor',
         link:'https://t.mercor.com/oKe8W' },
 
       { key:'paraform', icon:'🎯', acc:'#0ea5e9', badge:'Recruiters come to you',
-        title:'Get Matched by Recruiters — Paraform',
-        tag:'Upload your profile once. When a role fits, recruiters reach out to you directly — no cold applying, no endless forms.',
-        perks:['Build your profile in minutes','Recruiters match you to relevant roles','They reach out to you directly — skip the queue','Great for tech, startup &amp; high-growth roles'],
+        title:'Get Matched by Recruiters on Paraform',
+        tag:'Upload your profile once. When a role fits, recruiters reach out to you directly, no cold applying, no endless forms.',
+        perks:['Build your profile in minutes','Recruiters match you to relevant roles','They reach out to you directly, skip the queue','Great for tech, startup &amp; high-growth roles'],
         cta:'Put your profile in front of recruiters',
         link:'https://www.paraform.com/connectors/refer/cmtvqsnfo00060cl6046e0mnz' }
     ];
@@ -1284,7 +1297,7 @@ select.ff{cursor:pointer}
       <div class="tw-head">
         <div class="ey" style="color:var(--k-gold)">Real people, real clarity</div>
         <h2>What the community says</h2>
-        <p class="lead">Honest, researched guidance — not recycled advice. Here's what people take away after talking with Vamshi.</p>
+        <p class="lead">Honest, researched guidance, not recycled advice. Here's what people take away after talking with Vamshi.</p>
       </div>
     </div>
     <div class="tw-wrap" id="twWrap">
@@ -1328,17 +1341,17 @@ select.ff{cursor:pointer}
     (function(){
       var track=document.getElementById('twTrack'); if(!track) return;
       var REVIEWS=[
-        { q:"I was confused about which country made sense for my profile — too much information, no clarity. Vamshi broke it down by my background, budget and long-term plans, and by the end I knew which countries to focus on and which to skip. Practical and realistic — not someone selling a dream.",
+        { q:"I was confused about which country made sense for my profile, too much information, no clarity. Vamshi broke it down by my background, budget and long-term plans, and by the end I knew which countries to focus on and which to skip. Practical and realistic, not someone selling a dream.",
           name:"Priya Mehta", meta:"Country selection & career clarity", stars:5, tag:"1:1 call" },
-        { q:"With around 15 years' experience in India, my worry was starting over abroad without wasting it. Vamshi organized Australia into smaller steps — positioning, skills, job-market research and networking. I came in with 20 questions and left with a much clearer roadmap.",
+        { q:"With around 15 years' experience in India, my worry was starting over abroad without wasting it. Vamshi organized Australia into smaller steps, positioning, skills, job-market research and networking. I came in with 20 questions and left with a much clearer roadmap.",
           name:"Harshita Kokde", meta:"~15 yrs experience · Australia pathway", stars:5, tag:"1:1 call" },
-        { q:"Most of what I found online about pharma in Europe was very generic. Vamshi showed me how to research opportunities country by country, shortlist companies and position my experience — and he didn't promise a job or visa. That clarity alone saved me a lot of time.",
+        { q:"Most of what I found online about pharma in Europe was very generic. Vamshi showed me how to research opportunities country by country, shortlist companies and position my experience, and he didn't promise a job or visa. That clarity alone saved me a lot of time.",
           name:"Sneha Rao", meta:"Pharma opportunities in Europe", stars:4, tag:"1:1 call" },
-        { q:"As a fresher I genuinely didn't know where to start — hundreds of internships and jobs, no strategy. We went through what to focus on first, how to improve my profile and how to find opportunities that match my background. Simple advice, but finally everything felt organized.",
+        { q:"As a fresher I genuinely didn't know where to start, hundreds of internships and jobs, no strategy. We went through what to focus on first, how to improve my profile and how to find opportunities that match my background. Simple advice, but finally everything felt organized.",
           name:"Abhishek Thakur", meta:"Fresher · internships & jobs abroad", stars:5, tag:"1:1 call" },
-        { q:"I started with one of Vamshi's paid guides before booking a call. I expected a generic PDF, but it gave me a structured starting point — where to search and what to research before choosing a country. It helped me prepare, and I eventually booked a call too.",
+        { q:"I started with one of Vamshi's paid guides before booking a call. I expected a generic PDF, but it gave me a structured starting point, where to search and what to research before choosing a country. It helped me prepare, and I eventually booked a call too.",
           name:"Rohan Verma", meta:"Paid guide → 1:1 call", stars:5, tag:"Paid guide" },
-        { q:"I had a great conversation with Vamshi about opportunities to work and build a career in the EU. He has excellent knowledge of different European countries and gave practical, honest guidance on where to start, how to approach the job search, and visa considerations — it gave me real clarity and a clear starting point. Highly recommended.",
+        { q:"I had a great conversation with Vamshi about opportunities to work and build a career in the EU. He has excellent knowledge of different European countries and gave practical, honest guidance on where to start, how to approach the job search, and visa considerations, it gave me real clarity and a clear starting point. Highly recommended.",
           name:"Vamshi A.", meta:"16 yrs in the US · in tech, planning an EU move", stars:5, tag:"Verified review" }
       ];
       function stars(n){ n=n||5; var s=''; for(var i=0;i<5;i++){ s+= (i<n?'<span>★</span>':'<span class="tw-star-d">★</span>'); } return '<div class="tw-stars">'+s+'</div>'; }
@@ -1501,7 +1514,7 @@ select.ff{cursor:pointer}
       <div class="wg-head">
         <div class="wg-ey">From India to the World</div>
         <h2 class="wg-h2">Your Journey, <span>Across the Globe</span></h2>
-        <p class="wg-p">Every day, Indians take off for new lives around the world. Watch the routes light up — from India to the countries actively hiring and welcoming global talent.</p>
+        <p class="wg-p">Every day, Indians take off for new lives around the world. Watch the routes light up, from India to the countries actively hiring and welcoming global talent.</p>
       </div>
       <div class="wg-row">
         <aside class="wg-side wg-side-l">
@@ -1540,7 +1553,7 @@ select.ff{cursor:pointer}
         <div class="opt-copy">
           <div class="ey" style="color:var(--k-teal)">Handpicked · Updated regularly</div>
           <h2>Real opportunities,<br/>waiting for you</h2>
-          <p class="lead">Live scholarships, fully-funded PhDs, work-visa routes and job platforms — every one linking straight to the official source. No fluff, no dead links. Just the doors that are actually open right now.</p>
+          <p class="lead">Live scholarships, fully-funded PhDs, work-visa routes and job platforms, every one linking straight to the official source. No fluff, no dead links. Just the doors that are actually open right now.</p>
           <div class="opt-pills">
             <button class="opt-pill" onclick="go('opportunities')">🎓 Scholarships</button>
             <button class="opt-pill" onclick="go('opportunities')">🔬 PhD &amp; Research</button>
@@ -1878,7 +1891,7 @@ select.ff{cursor:pointer}
   <div class="ih w">
     <div class="ey" style="color:var(--green)">Always Free</div>
     <h1>Free Career Guides</h1>
-    <p>Every guide below is completely free — company lists, visa processes, salary data, and cold-email templates. Filter by category and read each one right here, no downloads or leaving the site.</p>
+    <p>Every guide below is completely free, company lists, visa processes, salary data, and cold-email templates. Filter by category and read each one right here, no downloads or leaving the site.</p>
   </div>
   <div class="w pt72 pb72">
     <div class="gv-filter" id="guidesFilter"></div>
@@ -1926,21 +1939,21 @@ select.ff{cursor:pointer}
     </style>
 
     <script>
-    /* ===== IN-SITE GUIDES: filter + reader (Phase — guides consolidation) ===== */
+    /* ===== IN-SITE GUIDES: filter + reader (Phase, guides consolidation) ===== */
     (function(){
       const grid=document.getElementById('guidesGrid'); if(!grid) return;
       const GUIDES=[
-        {icon:'🇳🇱',title:'Netherlands — Top 30 Pharma',cat:'Pharma',badge:'Free Guide',bc:'rbf',file:'netherlands_pharma_jobs (1).html',desc:'30 pharma companies hiring Indians. HSM visa in ~2 weeks. Salary data + direct career links.'},
-        {icon:'💊',title:'Pharmacovigilance in Europe',cat:'Pharma',badge:'Free Guide',bc:'rbf',file:'pharmacovigilance_europe_guide_2026 (1).html',desc:'B.Pharm, M.Pharm, MBBS — PV is the most in-demand pharma role. 12 companies, 5 free certifications.'},
+        {icon:'🇳🇱',title:'Netherlands, Top 30 Pharma',cat:'Pharma',badge:'Free Guide',bc:'rbf',file:'netherlands_pharma_jobs (1).html',desc:'30 pharma companies hiring Indians. HSM visa in ~2 weeks. Salary data + direct career links.'},
+        {icon:'💊',title:'Pharmacovigilance in Europe',cat:'Pharma',badge:'Free Guide',bc:'rbf',file:'pharmacovigilance_europe_guide_2026 (1).html',desc:'B.Pharm, M.Pharm, MBBS, PV is the most in-demand pharma role. 12 companies, 5 free certifications.'},
         {icon:'🔬',title:'QA / QC Europe Career Guide',cat:'Pharma',badge:'Free Guide',bc:'rbf',file:'qaqc_europe_career_guide_2026 (1).html',desc:'For pharma quality pros. Salary by experience, European CV format, cold-email template.'},
-        {icon:'💊',title:'Pharma Abroad — Getting Started',cat:'Pharma',badge:'Free Guide',bc:'rbf',file:'pharma_abroad_guide_2026 (1).html',desc:'Your first steps into pharma roles abroad: routes, resume direction, and where to apply.'},
-        {icon:'📄',title:'EU Pharma & Biotech Hiring List',cat:'Pharma',badge:'PDF',bc:'rbn',file:'EU_Pharma_Biotech_Hiring_List_2026 (1).pdf',desc:'A ready list of EU pharma & biotech companies hiring — roles, locations and links.'},
-        {icon:'📄',title:'EU Pharma Hiring 2026 (India)',cat:'Pharma',badge:'PDF',bc:'rbn',file:'EU_Pharma_Hiring_2026_India.pdf',desc:'EU pharma hiring list tailored for Indian applicants — companies and how to apply.'},
-        {icon:'🇪🇺',title:'Europe Jobs — Overview',cat:'Europe',badge:'Free Guide',bc:'rbf',file:'europe-jobs.html',desc:'Where Indians are getting hired across Europe: visa routes, sectors, and how to start.'},
+        {icon:'💊',title:'Pharma Abroad, Getting Started',cat:'Pharma',badge:'Free Guide',bc:'rbf',file:'pharma_abroad_guide_2026 (1).html',desc:'Your first steps into pharma roles abroad: routes, resume direction, and where to apply.'},
+        {icon:'📄',title:'EU Pharma & Biotech Hiring List',cat:'Pharma',badge:'PDF',bc:'rbn',file:'EU_Pharma_Biotech_Hiring_List_2026 (1).pdf',desc:'A ready list of EU pharma & biotech companies hiring, roles, locations and links.'},
+        {icon:'📄',title:'EU Pharma Hiring 2026 (India)',cat:'Pharma',badge:'PDF',bc:'rbn',file:'EU_Pharma_Hiring_2026_India.pdf',desc:'EU pharma hiring list tailored for Indian applicants, companies and how to apply.'},
+        {icon:'🇪🇺',title:'Europe Jobs, Overview',cat:'Europe',badge:'Free Guide',bc:'rbf',file:'europe-jobs.html',desc:'Where Indians are getting hired across Europe: visa routes, sectors, and how to start.'},
         {icon:'🇩🇪',title:'Germany Jobs Guide',cat:'Europe',badge:'Free Guide',bc:'rbf',file:'germany-jobs.html',desc:'The German job market for Indians: EU Blue Card, top employers, and application strategy.'},
-        {icon:'🇫🇮',title:'Finland — Top 20 Companies',cat:'Europe',badge:'New 2026',bc:'rbn',file:'finland_jobs_guide_2026 (1).html',desc:'Nokia, KONE, Supercell, Wolt. Visa in 9–14 days. English everywhere.'},
-        {icon:'🪂',title:'H-1B Escape Plan — Europe',cat:'Europe',badge:'Free Guide',bc:'rbf',file:'h1b_escape_europe_guide_2026 (1).html',desc:'For engineers stuck in the H-1B lottery. 4 escape paths, no-lottery countries, salary comparison.'},
-        {icon:'💻',title:'SAP Jobs in Europe',cat:'Tech',badge:'Free Guide',bc:'rbf',file:'sap_jobs_europe (1).html',desc:'All modules — FICO, MM, SD, ABAP, S/4HANA. Best portals, salary by module, XING tip.'},
+        {icon:'🇫🇮',title:'Finland, Top 20 Companies',cat:'Europe',badge:'New 2026',bc:'rbn',file:'finland_jobs_guide_2026 (1).html',desc:'Nokia, KONE, Supercell, Wolt. Visa in 9–14 days. English everywhere.'},
+        {icon:'🪂',title:'H-1B Escape Plan, Europe',cat:'Europe',badge:'Free Guide',bc:'rbf',file:'h1b_escape_europe_guide_2026 (1).html',desc:'For engineers stuck in the H-1B lottery. 4 escape paths, no-lottery countries, salary comparison.'},
+        {icon:'💻',title:'SAP Jobs in Europe',cat:'Tech',badge:'Free Guide',bc:'rbf',file:'sap_jobs_europe (1).html',desc:'All modules, FICO, MM, SD, ABAP, S/4HANA. Best portals, salary by module, XING tip.'},
         {icon:'🇩🇪',title:'Germany PhD & Research',cat:'Study & PhD',badge:'Free Guide',bc:'rbf',file:'germany_phd_research_guide_2026 (1).html',desc:'Max Planck, Fraunhofer, Helmholtz, Leibniz. Fully funded PhDs, zero tuition, €1,500–2,800/mo.'},
         {icon:'🇦🇪',title:'Dubai Jobs for Indians',cat:'Middle East',badge:'New 2026',bc:'rbn',file:'dubai_guide.html',desc:'20 top companies, zero income tax, visa in 2–4 weeks. Tech, finance, engineering, healthcare.'},
         {icon:'🇨🇦',title:'Canada Immigration Guide',cat:'Americas',badge:'New 2026',bc:'rbn',file:'canada_guide.html',desc:'Express Entry, PNP, PGWP explained. CRS tips, top companies, best cities, full PR roadmap.'}
@@ -2002,28 +2015,28 @@ select.ff{cursor:pointer}
 </div>
 
 <!-- ============================================================
-     LIVE OPPORTUNITIES  (curated board — scholarships, PhDs, work visas, job platforms)
+     LIVE OPPORTUNITIES  (curated board, scholarships, PhDs, work visas, job platforms)
      Data-driven like the guides page. Every link points to the official source.
      ============================================================ -->
 <div id="opportunities" class="page">
   <div class="ih w">
     <div class="ey" style="color:var(--k-teal)">Updated regularly · Always free</div>
     <h1>Live Opportunities</h1>
-    <p>A hand-picked board of real scholarships, fully-funded PhDs, work-visa routes and job platforms for Indians going abroad. Every link goes straight to the official source — filter by what you're after.</p>
+    <p>A hand-picked board of real scholarships, fully-funded PhDs, work-visa routes and job platforms for Indians going abroad. Every link goes straight to the official source, filter by what you're after.</p>
   </div>
   <div class="w pt72 pb72">
     <div class="opp-filter" id="oppFilter"></div>
     <div class="opp-grid" id="oppGrid"></div>
-    <p class="opp-note">Deadlines and eligibility change every cycle — always confirm the latest details on the official page before you apply.</p>
+    <p class="opp-note">Deadlines and eligibility change every cycle, always confirm the latest details on the official page before you apply.</p>
 
     <div class="opp-cta">
       <h3>New opportunities, every week</h3>
-      <p>Scholarships open and visa rules change fast. Join the list and we'll email the ones that fit you — study or work, in your part of the world.</p>
+      <p>Scholarships open and visa rules change fast. Join the list and we'll email the ones that fit you, study or work, in your part of the world.</p>
       <form class="ef" style="justify-content:center" onsubmit="handleEmail(event,'esOpp')">
         <input class="ei ff" type="email" name="email" placeholder="your@email.com" required/>
         <button class="esb" type="submit">Notify me →</button>
       </form>
-      <div class="esucc" id="esOpp">You're on the list — check your inbox!</div>
+      <div class="esucc" id="esOpp">You're on the list, check your inbox!</div>
     </div>
 
     <style>
@@ -2074,25 +2087,25 @@ select.ff{cursor:pointer}
       /* type → badge class + label */
       const T={sch:['oc-b-sch','Scholarship'],phd:['oc-b-phd','PhD / Research'],work:['oc-b-work','Work Visa'],job:['oc-b-job','Job Platform']};
       const OPPS=[
-        {icon:'🇬🇧',t:'sch',title:'Chevening Scholarship',org:'UK Government · Fully funded',cat:'Study',region:'United Kingdom',when:'Opens ~Aug',desc:'Fully-funded one-year Master’s in the UK — tuition, stipend, flights. For future leaders with work experience.',url:'https://www.chevening.org/scholarships/'},
+        {icon:'🇬🇧',t:'sch',title:'Chevening Scholarship',org:'UK Government · Fully funded',cat:'Study',region:'United Kingdom',when:'Opens ~Aug',desc:'Fully-funded one-year Master’s in the UK, tuition, stipend, flights. For future leaders with work experience.',url:'https://www.chevening.org/scholarships/'},
         {icon:'🇬🇧',t:'sch',title:'Commonwealth Scholarships',org:'UK Government · Fully funded',cat:'Study',region:'United Kingdom',when:'Annual',desc:'Fully-funded Master’s and PhD for students from India and other Commonwealth countries. Strong development focus.',url:'https://cscuk.fcdo.gov.uk/scholarships/'},
-        {icon:'🇩🇪',t:'sch',title:'DAAD Scholarships',org:'Germany · Government',cat:'Study',region:'Germany',when:'Varies by program',desc:'Germany’s national scholarship body — Master’s, PhD and research grants with monthly stipends and low/zero tuition.',url:'https://www.daad.de/en/study-and-research-in-germany/scholarships/'},
-        {icon:'🇪🇺',t:'sch',title:'Erasmus Mundus Joint Masters',org:'European Union · Fully funded',cat:'Study',region:'Europe (multi-country)',when:'Opens ~Oct',desc:'Study in 2–3 European countries on one fully-funded Master’s — tuition, travel and a generous monthly allowance.',url:'https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters-scholarships'},
+        {icon:'🇩🇪',t:'sch',title:'DAAD Scholarships',org:'Germany · Government',cat:'Study',region:'Germany',when:'Varies by program',desc:'Germany’s national scholarship body, Master’s, PhD and research grants with monthly stipends and low/zero tuition.',url:'https://www.daad.de/en/study-and-research-in-germany/scholarships/'},
+        {icon:'🇪🇺',t:'sch',title:'Erasmus Mundus Joint Masters',org:'European Union · Fully funded',cat:'Study',region:'Europe (multi-country)',when:'Opens ~Oct',desc:'Study in 2–3 European countries on one fully-funded Master’s, tuition, travel and a generous monthly allowance.',url:'https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters-scholarships'},
         {icon:'🇺🇸',t:'sch',title:'Fulbright-Nehru Master’s',org:'USIEF · Fully funded',cat:'Study',region:'United States',when:'Deadline ~May',desc:'Prestigious fully-funded Master’s in the US for Indian citizens with leadership potential and 3+ years’ experience.',url:'https://www.usief.org.in/fulbright-nehru-masters-fellowships/'},
-        {icon:'🇫🇷',t:'sch',title:'Eiffel Excellence Scholarship',org:'France · Campus France',cat:'Study',region:'France',when:'Deadline ~Jan',desc:'French government scholarship for Master’s and PhD — monthly stipend, travel and cover for top international students.',url:'https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence'},
-        {icon:'🇸🇪',t:'sch',title:'Swedish Institute Scholarships',org:'Sweden · SISGP',cat:'Study',region:'Sweden',when:'Opens ~Feb',desc:'Fully-funded Master’s in Sweden for global professionals — tuition, living costs, insurance and a travel grant.',url:'https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/'},
+        {icon:'🇫🇷',t:'sch',title:'Eiffel Excellence Scholarship',org:'France · Campus France',cat:'Study',region:'France',when:'Deadline ~Jan',desc:'French government scholarship for Master’s and PhD, monthly stipend, travel and cover for top international students.',url:'https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence'},
+        {icon:'🇸🇪',t:'sch',title:'Swedish Institute Scholarships',org:'Sweden · SISGP',cat:'Study',region:'Sweden',when:'Opens ~Feb',desc:'Fully-funded Master’s in Sweden for global professionals, tuition, living costs, insurance and a travel grant.',url:'https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/'},
         {icon:'🇦🇺',t:'sch',title:'Australia Awards',org:'Australian Government',cat:'Study',region:'Australia',when:'Annual',desc:'Long-standing fully-funded scholarships for study and research at Australian universities and institutions.',url:'https://www.dfat.gov.au/people-to-people/australia-awards'},
-        {icon:'🔬',t:'phd',title:'Max Planck PhD (IMPRS)',org:'Germany · Fully funded',cat:'Research',region:'Germany',when:'Rolling intakes',desc:'Fully-funded, salaried PhDs at world-leading Max Planck research institutes — zero tuition, English programs.',url:'https://www.mpg.de/en/imprs'},
-        {icon:'🇪🇺',t:'phd',title:'Marie Skłodowska-Curie Actions',org:'European Union · Research',cat:'Research',region:'Europe',when:'Annual calls',desc:'The EU’s flagship research fellowships — funded doctoral networks and postdoctoral positions across Europe.',url:'https://marie-sklodowska-curie-actions.ec.europa.eu/'},
+        {icon:'🔬',t:'phd',title:'Max Planck PhD (IMPRS)',org:'Germany · Fully funded',cat:'Research',region:'Germany',when:'Rolling intakes',desc:'Fully-funded, salaried PhDs at world-leading Max Planck research institutes, zero tuition, English programs.',url:'https://www.mpg.de/en/imprs'},
+        {icon:'🇪🇺',t:'phd',title:'Marie Skłodowska-Curie Actions',org:'European Union · Research',cat:'Research',region:'Europe',when:'Annual calls',desc:'The EU’s flagship research fellowships, funded doctoral networks and postdoctoral positions across Europe.',url:'https://marie-sklodowska-curie-actions.ec.europa.eu/'},
         {icon:'🇩🇪',t:'work',title:'Germany Opportunity Card',org:'Chancenkarte · Points-based',cat:'Work',region:'Germany',when:'Open now',desc:'A points-based job-seeker visa: move to Germany to look for skilled work, no job offer needed up front.',url:'https://www.make-it-in-germany.com/en/visa-residence/types/opportunity-card'},
         {icon:'🇪🇺',t:'work',title:'EU Blue Card',org:'European Union · Skilled work',cat:'Work',region:'Europe',when:'Open now',desc:'The fast-track work-and-residence permit for university graduates with a qualifying job offer in the EU.',url:'https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card'},
-        {icon:'🇳🇱',t:'work',title:'Netherlands Highly Skilled Migrant',org:'IND · Employer-sponsored',cat:'Work',region:'Netherlands',when:'Open now',desc:'The Dutch route for skilled professionals with a recognised sponsor employer — fast processing, family included.',url:'https://ind.nl/en/residence-permits/work/highly-skilled-migrant'},
+        {icon:'🇳🇱',t:'work',title:'Netherlands Highly Skilled Migrant',org:'IND · Employer-sponsored',cat:'Work',region:'Netherlands',when:'Open now',desc:'The Dutch route for skilled professionals with a recognised sponsor employer, fast processing, family included.',url:'https://ind.nl/en/residence-permits/work/highly-skilled-migrant'},
         {icon:'🇮🇪',t:'work',title:'Ireland Critical Skills Permit',org:'Government of Ireland',cat:'Work',region:'Ireland',when:'Open now',desc:'For in-demand roles (tech, engineering, health). A direct route to living and working in Ireland with a path to residency.',url:'https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/'},
-        {icon:'🇨🇦',t:'work',title:'Canada Express Entry',org:'IRCC · Points-based PR',cat:'Work',region:'Canada',when:'Rolling draws',desc:'Canada’s points-based system for skilled workers — the main route to permanent residency for professionals.',url:'https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html'},
+        {icon:'🇨🇦',t:'work',title:'Canada Express Entry',org:'IRCC · Points-based PR',cat:'Work',region:'Canada',when:'Rolling draws',desc:'Canada’s points-based system for skilled workers, the main route to permanent residency for professionals.',url:'https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html'},
         {icon:'🇦🇺',t:'work',title:'Australia Skilled Migration',org:'SkillSelect · Points-based',cat:'Work',region:'Australia',when:'Rolling invitations',desc:'Points-tested skilled visas (189/190/491) for professionals on Australia’s in-demand occupation lists.',url:'https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect'},
-        {icon:'🇬🇧',t:'work',title:'UK Global Talent Visa',org:'UK Government',cat:'Work',region:'United Kingdom',when:'Open now',desc:'For leaders and promising talent in tech, research and the arts — no job offer required, flexible route to settlement.',url:'https://www.gov.uk/global-talent'},
-        {icon:'🌐',t:'job',title:'EURES — European Job Mobility',org:'European Commission',cat:'Work',region:'Europe',when:'Live listings',desc:'The official EU portal for jobs across member states, with tools on living and working in each country.',url:'https://eures.europa.eu/index_en'},
-        {icon:'✈️',t:'job',title:'Relocate.me',org:'Visa-sponsored tech jobs',cat:'Work',region:'Global',when:'Live listings',desc:'A platform listing tech roles that come with visa sponsorship and relocation support — filter by country and stack.',url:'https://relocate.me/'},
+        {icon:'🇬🇧',t:'work',title:'UK Global Talent Visa',org:'UK Government',cat:'Work',region:'United Kingdom',when:'Open now',desc:'For leaders and promising talent in tech, research and the arts, no job offer required, flexible route to settlement.',url:'https://www.gov.uk/global-talent'},
+        {icon:'🌐',t:'job',title:'EURES, European Job Mobility',org:'European Commission',cat:'Work',region:'Europe',when:'Live listings',desc:'The official EU portal for jobs across member states, with tools on living and working in each country.',url:'https://eures.europa.eu/index_en'},
+        {icon:'✈️',t:'job',title:'Relocate.me',org:'Visa-sponsored tech jobs',cat:'Work',region:'Global',when:'Live listings',desc:'A platform listing tech roles that come with visa sponsorship and relocation support, filter by country and stack.',url:'https://relocate.me/'},
         {icon:'💼',t:'job',title:'Landing.jobs',org:'European tech careers',cat:'Work',region:'Europe',when:'Live listings',desc:'A European tech job marketplace with many relocation- and visa-friendly roles across the continent.',url:'https://landing.jobs/'}
       ];
       const CATS=['All','Scholarships','PhD & Research','Work Visas','Job Platforms'];
@@ -2124,17 +2137,17 @@ select.ff{cursor:pointer}
     })();
     </script>
   </div>
-  <footer><div class="w"><div class="fbot"><div class="fc2">2026 KOGOS — Opportunities link to official sources. Always verify before applying.</div></div></div></footer>
+  <footer><div class="w"><div class="fbot"><div class="fc2">2026 KOGOS, Opportunities link to official sources. Always verify before applying.</div></div></div></footer>
 </div>
 
 <!-- ============================================================
-     STORE — revenue hub: 1:1 calls, guides/blueprints, courses
+     STORE, revenue hub: 1:1 calls, guides/blueprints, courses
      ============================================================ -->
 <div id="store" class="page">
   <div class="ih w">
     <div class="ey" style="color:var(--k-gold)">Work with KOGOS</div>
     <h1>Everything to get you abroad</h1>
-    <p>Free guides to start, premium blueprints to go deep, courses to build the skills that get hired, and 1:1 calls when you want a real person in your corner. Honest guidance — clarity, not false promises.</p>
+    <p>Free guides to start, premium blueprints to go deep, courses to build the skills that get hired, and 1:1 calls when you want a real person in your corner. Honest guidance, clarity, not false promises.</p>
   </div>
   <div class="w pt72 pb72">
 
@@ -2144,7 +2157,7 @@ select.ff{cursor:pointer}
         <span class="sto-ico">🎙️</span>
         <div class="sto-k">1:1 Guidance Calls</div>
         <div class="sto-price">from <b>$14</b></div>
-        <p class="sto-d">A focused call with Vamshi for your exact profile — country selection, job-search strategy, visa direction, or a full move-abroad roadmap.</p>
+        <p class="sto-d">A focused call with Vamshi for your exact profile, country selection, job-search strategy, visa direction, or a full move-abroad roadmap.</p>
         <ul class="sto-list">
           <li>Priority DM · Quick clarity · 30-min roadmap · 45-min strategy</li>
           <li>Honest, researched, no-hype guidance</li>
@@ -2159,10 +2172,10 @@ select.ff{cursor:pointer}
         <span class="sto-ico">📘</span>
         <div class="sto-k">Guides &amp; Blueprints</div>
         <div class="sto-price">Free · Premium from <b>$19</b></div>
-        <p class="sto-d">Start free with 12+ country &amp; career guides. Go deep with premium Blueprints — step-by-step playbooks for a specific route abroad.</p>
+        <p class="sto-d">Start free with 12+ country &amp; career guides. Go deep with premium Blueprints, step-by-step playbooks for a specific route abroad.</p>
         <ul class="sto-list">
           <li>Free: company lists, visa breakdowns, salary data</li>
-          <li>Premium: EU Pharma Career Blueprint — 50+ companies, visa map, EU CV rules, cold-email templates</li>
+          <li>Premium: EU Pharma Career Blueprint, 50+ companies, visa map, EU CV rules, cold-email templates</li>
           <li>Instant download · lifetime access</li>
         </ul>
         <div class="sto-ctas">
@@ -2176,7 +2189,7 @@ select.ff{cursor:pointer}
         <span class="sto-ico">🎓</span>
         <div class="sto-k">Courses</div>
         <div class="sto-price">Self-paced</div>
-        <p class="sto-d">Job-ready skills that actually get you hired abroad — hands-on, practical, and built for the global market. Starting with SQL, more on the way.</p>
+        <p class="sto-d">Job-ready skills that actually get you hired abroad, hands-on, practical, and built for the global market. Starting with SQL, more on the way.</p>
         <ul class="sto-list">
           <li>Practical projects, real datasets</li>
           <li>Learn at your own pace</li>
@@ -2186,13 +2199,13 @@ select.ff{cursor:pointer}
       </div>
     </div>
 
-    <!-- ALL-ACCESS VAULT (bundle — best value) -->
+    <!-- ALL-ACCESS VAULT (bundle, best value) -->
     <div class="sto-vault">
       <div class="sto-vault-in">
         <div class="sto-vault-l">
           <div class="sto-vault-tag">★ Best value · Founding offer</div>
           <h2 class="sto-vault-h">The All-Access Vault</h2>
-          <p class="sto-vault-p">One price for <b>every KOGOS Blueprint we release</b> — plus the templates and guides that go with them. Buy once, keep everything, including future drops.</p>
+          <p class="sto-vault-p">One price for <b>every KOGOS Blueprint we release</b>, plus the templates and guides that go with them. Buy once, keep everything, including future drops.</p>
           <ul class="sto-vault-list">
             <li>All 3 Blueprints: IT &amp; SAP, Pharma, Nursing <span>available now</span></li>
             <li>Every future Blueprint (Data, Study Abroad &amp; more) <span>added free</span></li>
@@ -2262,11 +2275,11 @@ select.ff{cursor:pointer}
     <!-- PROOF -->
     <div class="sto-proof">
       <div class="sto-proof-stars">★★★★★</div>
-      <p>“Practical and realistic — not someone selling a dream.” Trusted by a <b>43,700-strong</b> community across Instagram &amp; YouTube.</p>
+      <p>“Practical and realistic, not someone selling a dream.” Trusted by a <b>43,700-strong</b> community across Instagram &amp; YouTube.</p>
     </div>
 
     <!-- HONESTY NOTE -->
-    <p class="sto-honest">Straight talk: KOGOS gives you information, strategy and direction. We don't sell guaranteed jobs, visas or admissions — anyone who does is lying. What you get is clarity and a real plan.</p>
+    <p class="sto-honest">Straight talk: KOGOS gives you information, strategy and direction. We don't sell guaranteed jobs, visas or admissions, anyone who does is lying. What you get is clarity and a real plan.</p>
 
     <style>
     .sto-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
@@ -2339,12 +2352,12 @@ select.ff{cursor:pointer}
     .sto-honest{margin-top:22px;text-align:center;font-size:12px;color:var(--k-text-muted);font-style:italic;max-width:660px;margin-left:auto;margin-right:auto;line-height:1.6}
     </style>
   </div>
-  <footer><div class="w"><div class="fbot"><div class="fc2">2026 KOGOS — Real guidance for your move abroad.</div></div></div></footer>
+  <footer><div class="w"><div class="fbot"><div class="fc2">2026 KOGOS, Real guidance for your move abroad.</div></div></div></footer>
 </div>
 
 <!-- SERVICES -->
 <!-- ============================================================
-     BOOK / PRICING  (merged Services + Book — light, scoped)
+     BOOK / PRICING  (merged Services + Book, light, scoped)
      All CSS scoped under .bkv so it never touches the dark site.
      ============================================================ -->
 <div id="book" class="page">
@@ -2624,12 +2637,12 @@ select.ff{cursor:pointer}
     <div class="wrap">
       <div class="eyebrow rv">Careers • Opportunities • Global Direction</div>
       <h1 class="rv">Build Your Career <span class="grad">Beyond Borders</span></h1>
-      <p class="lead2 rv">Get practical, independent guidance for global careers, internships, education, and international opportunities — without confusing promises or expensive agency pressure.</p>
+      <p class="lead2 rv">Get practical, independent guidance for global careers, internships, education, and international opportunities, without confusing promises or expensive agency pressure.</p>
       <div class="bkv-hero-cta rv">
         <button class="b b-primary b-lg" onclick="bkvScrollTo('bkvCall')">See how I can help</button>
         <button class="b b-ghost b-lg" onclick="go('resources')">Explore Free Resources</button>
       </div>
-      <div class="rv"><span class="bkv-trustline">Free guides + honest 1-on-1 guidance — booked securely on Topmate.</span></div>
+      <div class="rv"><span class="bkv-trustline">Free guides + honest 1-on-1 guidance, booked securely on Topmate.</span></div>
 
       <!-- 2. TRUST COUNTERS -->
       <div class="bkv-counters rv">
@@ -2640,13 +2653,13 @@ select.ff{cursor:pointer}
     </div>
   </section>
 
-  <!-- WORK WITH ME — real Topmate services. EDIT LINKS/PRICES/DURATIONS HERE. -->
+  <!-- WORK WITH ME, real Topmate services. EDIT LINKS/PRICES/DURATIONS HERE. -->
   <section class="bkv-sec" id="bkvCall">
     <div class="wrap">
       <div class="bkv-price-head rv">
         <span class="badge-reg tm-eyebrow">Work with me</span>
         <h2>Personal Guidance, 1-on-1</h2>
-        <p class="sup">Pick what fits where you are. Booking &amp; secure payment happen on Topmate — shown in your local currency, including India.</p>
+        <p class="sup">Pick what fits where you are. Booking &amp; secure payment happen on Topmate, shown in your local currency, including India.</p>
       </div>
       <div class="tm-grid">
 
@@ -2654,7 +2667,7 @@ select.ff{cursor:pointer}
           <div class="tm-name">Priority DM</div>
           <div class="tm-price">$2</div>
           <div class="tm-dur">One question · written reply</div>
-          <div class="tm-tag">Ask one focused career question and get one clear, written answer — no back-and-forth needed.</div>
+          <div class="tm-tag">Ask one focused career question and get one clear, written answer, no back-and-forth needed.</div>
           <ul>
             <li><span class="ck">✓</span>One specific career question</li>
             <li><span class="ck">✓</span>One clear written response</li>
@@ -2705,7 +2718,7 @@ select.ff{cursor:pointer}
         </div>
 
       </div>
-      <p class="tm-note">Prices in USD — your local currency (including India) is shown at checkout. <a href="https://topmate.io/vamshi_krishna782" target="_blank" rel="noopener" onclick="window.bkvTrack&amp;&amp;bkvTrack('booking_started',{service:'browse_all'})">Browse everything on Topmate →</a></p>
+      <p class="tm-note">Prices in USD, your local currency (including India) is shown at checkout. <a href="https://topmate.io/vamshi_krishna782" target="_blank" rel="noopener" onclick="window.bkvTrack&amp;&amp;bkvTrack('booking_started',{service:'browse_all'})">Browse everything on Topmate →</a></p>
     </div>
   </section>
   <style>
@@ -2784,7 +2797,7 @@ select.ff{cursor:pointer}
         <div class="hc rv"><div class="ic">🌐</div><h3>Global Internships &amp; Fellowships</h3><p>Discover live internship and fellowship opportunities and how to position yourself for them.</p></div>
         <div class="hc rv"><div class="ic">🎓</div><h3>Study-Abroad Pathways</h3><p>Explore study-abroad routes, countries, and timelines that fit your goals and budget.</p></div>
         <div class="hc rv"><div class="ic">🧭</div><h3>International Career Planning</h3><p>Map a realistic step-by-step plan for building your career across borders.</p></div>
-        <div class="hc rv"><div class="ic">⚖️</div><h3>Country &amp; Opportunity Comparisons</h3><p>Compare countries and options side by side — salary, cost, visa routes, and community.</p></div>
+        <div class="hc rv"><div class="ic">⚖️</div><h3>Country &amp; Opportunity Comparisons</h3><p>Compare countries and options side by side, salary, cost, visa routes, and community.</p></div>
         <div class="hc rv"><div class="ic">📄</div><h3>Resume &amp; Profile Direction</h3><p>Get clear direction on shaping your resume and profile for international opportunities.</p></div>
         <div class="hc rv"><div class="ic">🛂</div><h3>Public Visa &amp; Work-Route Info</h3><p>Understand publicly available visa and work-route information for your situation.</p></div>
       </div>
@@ -2799,7 +2812,7 @@ select.ff{cursor:pointer}
       <div class="bkv-steps">
         <div class="bkv-step rv"><div class="num">1</div><h3>Pick a service</h3><p>Choose the DM or the call that fits where you are right now.</p></div>
         <div class="bkv-step rv"><div class="num">2</div><h3>Book on Topmate</h3><p>Your time slot and secure payment are handled on Topmate.</p></div>
-        <div class="bkv-step rv"><div class="num">3</div><h3>We talk it through</h3><p>A quick, friendly 1-on-1 — video or voice, whatever suits you.</p></div>
+        <div class="bkv-step rv"><div class="num">3</div><h3>We talk it through</h3><p>A quick, friendly 1-on-1, video or voice, whatever suits you.</p></div>
         <div class="bkv-step rv"><div class="num">4</div><h3>Leave with direction</h3><p>Receive clear next steps and relevant resources after the discussion.</p></div>
       </div>
     </div>
@@ -2818,7 +2831,7 @@ select.ff{cursor:pointer}
         </div>
         <div class="bkv-quote rv">
           <span class="bkv-quote-mark">“</span>
-          <p>I had a great conversation with Vamshi about opportunities to work and build a career in the EU. He has excellent knowledge of different European countries and gave practical, honest guidance on where to start, how to approach the job search, and visa considerations — it gave me real clarity and a clear starting point for my EU job search. Highly recommended.</p>
+          <p>I had a great conversation with Vamshi about opportunities to work and build a career in the EU. He has excellent knowledge of different European countries and gave practical, honest guidance on where to start, how to approach the job search, and visa considerations, it gave me real clarity and a clear starting point for my EU job search. Highly recommended.</p>
           <div class="bkv-quote-by">Experienced professional, India<span> · Verified Topmate review</span></div>
         </div>
         <style>
@@ -2836,7 +2849,7 @@ select.ff{cursor:pointer}
   <!-- 9. BOUNDARIES -->
   <section class="bkv-sec">
     <div class="wrap">
-      <div class="bkv-sec-head rv"><h2>What This Guidance Includes — and What It Does Not</h2></div>
+      <div class="bkv-sec-head rv"><h2>What This Guidance Includes, and What It Does Not</h2></div>
       <div class="bkv-bound">
         <div class="bkv-bcol yes rv">
           <h3>✅ What I Can Help With</h3>
@@ -2934,7 +2947,7 @@ select.ff{cursor:pointer}
         </div>
         <div class="fld">
           <label class="bkv-check"><input type="checkbox" name="Disclaimer accepted" value="Yes" required>
-            <span>I understand this is independent educational guidance — not legal, immigration, admissions, or job-placement advice — and that no visa, admission, or job outcome is guaranteed.</span></label>
+            <span>I understand this is independent educational guidance, not legal, immigration, admissions, or job-placement advice, and that no visa, admission, or job outcome is guaranteed.</span></label>
         </div>
         <div class="err" id="bkvErr">Something went wrong. Please email vamshi.indianabroad@gmail.com and we'll sort it out.</div>
         <button type="submit" class="b b-primary b-block b-lg" id="bkvSubmit">Request This Session</button>
@@ -2942,7 +2955,7 @@ select.ff{cursor:pointer}
       <div class="bkv-success" id="bkvSuccess">
         <span class="em">🎉</span>
         <h3>Request received!</h3>
-        <p>Thanks — I've got your details. You'll receive a secure payment link and booking confirmation by email within a few hours. Check your inbox (and spam, just in case).</p>
+        <p>Thanks, I've got your details. You'll receive a secure payment link and booking confirmation by email within a few hours. Check your inbox (and spam, just in case).</p>
         <button class="b b-ghost b-lg" style="margin-top:22px" onclick="bkvCloseModal()">Done</button>
       </div>
     </div>
@@ -2952,7 +2965,7 @@ select.ff{cursor:pointer}
 
 <script>
 /* =========================================================
-   KOGOS BOOKING / PRICING  — data-driven, region-aware
+   KOGOS BOOKING / PRICING, data-driven, region-aware
    ========================================================= */
 (function(){
   const root = document.querySelector('#book .bkv');
@@ -2998,7 +3011,7 @@ select.ff{cursor:pointer}
       badge:'For People Outside India',
       title:'Global Guidance Plans 🌍',
       sup:'For international students and professionals navigating opportunities across borders.',
-      motiv:'Borders may change the path — not the potential.',
+      motiv:'Borders may change the path, not the potential.',
       cur:'$',
       plans:[
         {id:'quick', name:'Quick Clarity', price:'$12', dur:'15 minutes', tag:'Resolve one important question quickly.', cta:'Book Quick Clarity',
@@ -3082,7 +3095,7 @@ select.ff{cursor:pointer}
     $('#bkvHiddenPlan').value = p.name + ' (' + p.dur + ')';
     $('#bkvHiddenRegion').value = d.label;
     $('#bkvHiddenPriceField').value = p.price;
-    $('#bkvHiddenSubject').value = 'New KOGOS Booking — ' + p.name + ' ' + p.price;
+    $('#bkvHiddenSubject').value = 'New KOGOS Booking, ' + p.name + ' ' + p.price;
     $('#bkvForm').style.display='block'; $('#bkvSuccess').style.display='none';
     $('#bkvErr').style.display='none';
     $('#bkvModal').classList.add('on');
@@ -3120,16 +3133,16 @@ select.ff{cursor:pointer}
 
   /* ---- FAQ ---- */
   const FAQ = [
-    ['Is the call really free?','Yes — the 10-minute discovery call is completely free. It\'s a chance to get one clear next step and see whether deeper guidance would help you.'],
-    ['Who is the call for?','Anyone exploring studying, working, or moving abroad — students, recent graduates, and working professionals, whether you\'re in India or already overseas.'],
-    ['Can you guarantee a visa, admission, internship, or job?','No. This is independent educational guidance. No visa, admission, internship, sponsorship, or job outcome is ever guaranteed — anyone promising that is not being honest with you.'],
+    ['Is the call really free?','Yes, the 10-minute discovery call is completely free. It\'s a chance to get one clear next step and see whether deeper guidance would help you.'],
+    ['Who is the call for?','Anyone exploring studying, working, or moving abroad, students, recent graduates, and working professionals, whether you\'re in India or already overseas.'],
+    ['Can you guarantee a visa, admission, internship, or job?','No. This is independent educational guidance. No visa, admission, internship, sponsorship, or job outcome is ever guaranteed, anyone promising that is not being honest with you.'],
     ['Are you an immigration lawyer or recruitment agency?','No. I am not an immigration lawyer, visa consultant, admissions counselor, or recruitment agency. I provide independent guidance, research, and practical direction based on public information and personal experience.'],
     ['Can I ask more than one question?','It\'s a focused 10 minutes, so come with the one thing you most want clarity on. If your situation is bigger than one call, I\'ll point you to the right next step.'],
     ['What happens after I book?','You\'ll get a calendar confirmation with the meeting link. Come with your question, and you\'ll leave with clear next steps and any relevant free resources.'],
-    ['Can I reschedule my session?','Yes — bookings may be rescheduled once with at least 12 hours’ notice. Missed sessions and late cancellations are generally non-refundable.'],
-    ['Will I receive resources after the call?','Yes — where it helps, I\'ll point you to relevant free guides, recommended platforms, and the clearest next steps for your situation.'],
-    ['What languages are available?','Sessions are available in English or Telugu — just pick your preference in the booking form.'],
-    ['What if I only want free resources?','That’s completely fine. Subscribe on YouTube and explore the free guides — no booking required. Come back whenever you want personalized direction.']
+    ['Can I reschedule my session?','Yes, bookings may be rescheduled once with at least 12 hours’ notice. Missed sessions and late cancellations are generally non-refundable.'],
+    ['Will I receive resources after the call?','Yes, where it helps, I\'ll point you to relevant free guides, recommended platforms, and the clearest next steps for your situation.'],
+    ['What languages are available?','Sessions are available in English or Telugu, just pick your preference in the booking form.'],
+    ['What if I only want free resources?','That’s completely fine. Subscribe on YouTube and explore the free guides, no booking required. Come back whenever you want personalized direction.']
   ];
   $('#bkvFaq').innerHTML = FAQ.map(([q,a])=>`
     <div class="bkv-q">
@@ -3171,7 +3184,7 @@ select.ff{cursor:pointer}
 
   /* The region pill is sized from offsetWidth, which is 0 while the book
      page is display:none. Recompute it (and re-scan reveals) whenever the
-     book page becomes visible — including via the browser Back button. */
+     book page becomes visible, including via the browser Back button. */
   document.addEventListener('kogospage',function(e){
     if(e&&e.detail&&e.detail.id==='book'){ setTimeout(function(){movePill();revealScan();},40); }
   });
@@ -3617,7 +3630,7 @@ window.addEventListener('scroll',()=>{
 
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(52,window.innerWidth/window.innerHeight,.1,2000);
-  camera.position.set(0,.25,2.9);
+  camera.position.set(0,.12,3.5);
 
   /* ---- generate earth canvas texture ---- */
   function makeEarth(){
@@ -3627,7 +3640,7 @@ window.addEventListener('scroll',()=>{
     const c=cv.getContext('2d');
 
     // ocean
-    c.fillStyle='#05101a';
+    c.fillStyle='#0a141a';
     c.fillRect(0,0,W,H);
 
     // graticule
@@ -3717,9 +3730,9 @@ window.addEventListener('scroll',()=>{
   window.KOGOS_GEO = window.KOGOS_GEO || fetch('data/ne_110m_admin_0_countries.geojson').then(r=>r.json());
   window.KOGOS_GEO.then(geo=>{
     const W=2048,H=1024,cv=document.createElement('canvas');cv.width=W;cv.height=H;const c=cv.getContext('2d');
-    const og=c.createLinearGradient(0,0,0,H);og.addColorStop(0,'#0a1b2c');og.addColorStop(.5,'#061320');og.addColorStop(1,'#0a1b2c');
+    const og=c.createLinearGradient(0,0,0,H);og.addColorStop(0,'#0f1d24');og.addColorStop(.5,'#0a141a');og.addColorStop(1,'#0f1d24');
     c.fillStyle=og;c.fillRect(0,0,W,H);
-    c.strokeStyle='rgba(90,150,190,.10)';c.lineWidth=1;
+    c.strokeStyle='rgba(237,186,84,.06)';c.lineWidth=1;
     for(let la=-60;la<=60;la+=30){const y=(90-la)/180*H;c.beginPath();c.moveTo(0,y);c.lineTo(W,y);c.stroke();}
     for(let ln=-150;ln<=150;ln+=30){const x=(ln+180)/360*W;c.beginPath();c.moveTo(x,0);c.lineTo(x,H);c.stroke();}
     const pr=(ln,la)=>[(ln+180)/360*W,(90-la)/180*H];
@@ -3730,9 +3743,9 @@ window.addEventListener('scroll',()=>{
         for(let i=0;i<ring.length;i++){ const p=pr(ring[i][0],ring[i][1]);
           if(px===null||Math.abs(p[0]-px)>W/2)c.moveTo(p[0],p[1]);else c.lineTo(p[0],p[1]); px=p[0]; } }
       c.closePath();
-      c.fillStyle='#15496a';                              // visible dark-teal land
+      c.fillStyle='#a8832f';                              // warm gold land, countries pop
       c.fill('evenodd');
-      c.strokeStyle='rgba(125,205,230,.55)';c.lineWidth=1.1;c.stroke(); // glowing coastline
+      c.strokeStyle='rgba(243,205,120,.75)';c.lineWidth=1.1;c.stroke(); // gold coastline + country borders
     });
     const t=new THREE.CanvasTexture(cv); try{t.anisotropy=4;}catch(e){}
     glob.material.map=t; glob.material.needsUpdate=true;
@@ -3901,7 +3914,7 @@ window.addEventListener('scroll',()=>{
 
   // Scroll speed
   let spd=1;
-  window.addEventListener('scroll',()=>{ spd=1+window.scrollY*.0008; });
+  window.addEventListener('scroll',()=>{ spd=Math.min(1.4, 1+window.scrollY*.0003); });
 
   // Resize
   window.addEventListener('resize',()=>{
@@ -3915,10 +3928,9 @@ window.addEventListener('scroll',()=>{
   (function anim(){
     requestAnimationFrame(anim);
     t2+=.01*spd;
-    glob.rotation.y+=.0014*spd;
-    glob.rotation.x+=(my*.28-glob.rotation.x)*.03;
-    glob.rotation.y+=(mx*.18)*Math.sign(.01);
-    clouds.rotation.y+=.0017*spd;
+    glob.rotation.y+=.0006*spd;
+    glob.rotation.x+=(my*.22-glob.rotation.x)*.03;
+    clouds.rotation.y+=.0008*spd;
     stars.rotation.y-=.0001;
     stars.rotation.x+=.00005;
     // pulse city dots
@@ -3964,7 +3976,7 @@ function handleEmail(ev,sid){
     method:'POST',body:JSON.stringify({email:em,src:source}),
     headers:{'Content-Type':'application/json','Accept':'application/json'}
   }).catch(()=>{});
-  // 2) ALSO store in the one Google Sheet ("Signups" tab) — single source of truth.
+  // 2) ALSO store in the one Google Sheet ("Signups" tab), single source of truth.
   //    Email-only rows land with blank segment columns; if they later fill the
   //    full popup, the Apps Script upserts by email and enriches the same row.
   try{
@@ -3995,13 +4007,13 @@ async function handleForm(ev,sid,formId){
     const er=document.createElement('div');
     er.className='form-err';
     er.style.cssText='color:#ff8a8a;font-size:13px;text-align:center;margin-top:8px;line-height:1.55';
-    er.textContent="Couldn't send just now — please email vamshi.indianabroad@gmail.com and I'll reply fast.";
+    er.textContent="Couldn't send just now, please email vamshi.indianabroad@gmail.com and I'll reply fast.";
     (btn||f).insertAdjacentElement('afterend',er);
   }finally{
     if(btn){btn.disabled=false;btn.innerHTML=orig;}
   }
 }
-/* ====== KOGOS SIGNUP SYSTEM — paste inside your existing <script> block ====== */
+/* ====== KOGOS SIGNUP SYSTEM, paste inside your existing <script> block ====== */
 const KOV_URL = "https://script.google.com/macros/s/AKfycbzm8Er0ZGqt5zJr557SMB2Z_7tJAzJpEFHL-au0PFNC2Fss-uKYemaWLqtklUMy_0pX/exec";
 const _kov = { goal:'', done:false };
 
@@ -4009,7 +4021,7 @@ function kovShow(){
   if(localStorage.getItem('kogos_v1')) return;
   setTimeout(function(){
     var home=document.getElementById('home');
-    // only pop up on the home screen — never on Brands or other pages
+    // only pop up on the home screen, never on Brands or other pages
     if(home && home.classList.contains('on')){
       document.getElementById('kovOverlay').classList.add('show');
     }
@@ -4053,7 +4065,7 @@ async function kovSubmit(){
     timestamp:new Date().toISOString(),
     name, email,
     location,          // where they're based now
-    region,            // In India / Outside India — for easy segmenting
+    region,            // In India / Outside India, for easy segmenting
     destination:dest,  // where they want to go
     education:edu,     // Bachelor's / Master's / PhD / …
     experience:exp,    // 0–1 / 1–3 / 3–5 / 5–10 / 10+ years
@@ -4155,13 +4167,13 @@ kovShow();
   });
 })();
 </script>
-  <!-- FLOATING PROMO — scroll-triggered revenue CTA (dismissible, session-remembered) -->
+  <!-- FLOATING PROMO, scroll-triggered revenue CTA (dismissible, session-remembered) -->
   <div class="fpc" id="fpc" role="dialog" aria-label="Book a call with Vamshi">
     <button class="fpc-x" onclick="fpcDismiss()" aria-label="Dismiss">✕</button>
     <img class="fpc-av" src="vamshi-avatar.jpg" alt="Vamshi, founder of KOGOS"/>
     <div class="fpc-body">
       <div class="fpc-t">Talk to Vamshi, 1:1</div>
-      <div class="fpc-s">15–30 min of honest, personal direction on your move abroad — study or work.</div>
+      <div class="fpc-s">15–30 min of honest, personal direction on your move abroad, study or work.</div>
       <a class="fpc-btn" href="#book" onclick="fpcGo(event)">Book a call →</a>
     </div>
   </div>
@@ -4214,7 +4226,7 @@ kovShow();
   })();
   </script>
 
-  <!-- KOGOS SIGNUP MODAL — paste just before </body> -->
+  <!-- KOGOS SIGNUP MODAL, paste just before </body> -->
 <div class="kov-overlay" id="kovOverlay">
   <div class="kov-modal" id="kovModal">
     <button class="kov-x" onclick="kovClose()">✕</button>
@@ -4222,7 +4234,7 @@ kovShow();
     <div class="kf-step active" id="ks1">
       <div class="kov-tag">Free guides · weekly opportunities</div>
       <div class="kov-title">Get opportunities<br/>that actually fit you</div>
-      <div class="kov-sub">Two quick things so we can email you what's relevant — study or work, in your part of the world. No spam, unsubscribe anytime.</div>
+      <div class="kov-sub">Two quick things so we can email you what's relevant, study or work, in your part of the world. No spam, unsubscribe anytime.</div>
 
       <label class="kf-label">Email *</label>
       <input class="kf-inp" id="kEmail" type="email" placeholder="you@email.com" required/>
@@ -4282,7 +4294,7 @@ kovShow();
           <label class="kf-label">Experience *</label>
           <select class="kf-inp" id="kExp" style="cursor:pointer">
             <option value="">Select…</option>
-            <option>Student — none yet</option>
+            <option>Student, none yet</option>
             <option>0–1 years</option>
             <option>1–3 years</option>
             <option>3–5 years</option>
@@ -4302,14 +4314,14 @@ kovShow();
 
       <div class="kf-err" id="kErr" style="display:none">Please fill your email, current region, destination, education, experience, and what you're looking for.</div>
       <button class="kf-next" id="kovSubmitBtn" onclick="kovSubmit()" style="width:100%">Get my free guides →</button>
-      <div class="kf-skip" onclick="kovClose()">Skip — just let me browse</div>
+      <div class="kf-skip" onclick="kovClose()">Skip, just let me browse</div>
     </div>
 
     <div class="kf-step" id="ksDone">
       <div class="kf-done">
         <span class="kf-done-icon">🎉</span>
         <h3>You're in, <span id="kDoneName">friend</span>!</h3>
-        <p>Your free guides are ready — country guides, visa breakdowns, salary data, and templates. We'll email you opportunities that fit you.</p>
+        <p>Your free guides are ready, country guides, visa breakdowns, salary data, and templates. We'll email you opportunities that fit you.</p>
         <button class="kf-next" onclick="kovClose();go('resources')" style="max-width:320px;margin:0 auto 12px;display:block">Browse Free Guides →</button>
       </div>
     </div>
@@ -4549,9 +4561,9 @@ window.KOGOS_FX=(function(){
 
 <script>
 /* =========================================================
-   WORLD MAP GLOBE v2 — REAL Natural Earth geography.
+   WORLD MAP GLOBE v2, REAL Natural Earth geography.
    Loads /data/ne_110m_admin_0_countries.geojson and rasterises it
-   into the Earth texture (accurate continent/country shapes — no
+   into the Earth texture (accurate continent/country shapes, no
    invented geography), then flies a low-poly plane India -> UK ->
    USA on great-circle arcs with glassmorphism country labels and
    pulsing rings. Slow rotation, reduced-motion fallback, pauses
@@ -4701,7 +4713,7 @@ window.KOGOS_FX=(function(){
   const easeOut=t=>1-Math.pow(1-t,3);
   const easeIO =t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
   /* cinematic entrance timeline (seconds since intro start) */
-  const HOVER=new THREE.Vector3(0.02,0.10,1.95);   // plane's hover spot — well inside the frame
+  const HOVER=new THREE.Vector3(0.02,0.10,1.95);   // plane's hover spot, well inside the frame
   function runIntro(now){
     const e=(now-introT0)/1000;
     if(e<1.2){                                   // 1) plane sweeps in from the right into the foreground
@@ -4808,7 +4820,7 @@ window.KOGOS_FX=(function(){
     window.addEventListener('resize',fit);
     document.addEventListener('visibilitychange',onVis);
 
-    if(reduce){ // static, accessible fallback — no cinematic
+    if(reduce){ // static, accessible fallback, no cinematic
       group.add(plane);
       const p=ll2v(DEST[0].lat,DEST[0].lng,1.07); plane.position.copy(p); orient(plane,p,ll2v(DEST[1].lat,DEST[1].lng,1.07));
       R.render(scene,cam);
