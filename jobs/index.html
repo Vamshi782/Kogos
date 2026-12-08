@@ -167,6 +167,9 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
 .tchip[aria-pressed="true"] b{color:var(--gold)}
 .tchip:active{transform:scale(.97)}
 .hot.just{background:var(--gold)}
+.nav2{display:flex;gap:8px;margin:-24px 0 30px}
+.nav2 a{font-size:13px;text-decoration:none;color:var(--text);border:1px solid var(--ring2);border-radius:999px;padding:7px 13px}
+.nav2 a.on{color:#05060a;background:var(--gold);border-color:var(--gold)}
 .loadmore{display:block;margin:18px auto 0;background:var(--s2);color:var(--white);border:1px solid var(--ring2);border-radius:10px;padding:13px 22px;min-height:48px;cursor:pointer;font-weight:500}
 .loadmore:hover{border-color:var(--gold)}
 @media(min-width:720px){.bar-in{grid-template-columns:repeat(3,1fr)}.field.wide{grid-column:1/-1}}
@@ -187,6 +190,7 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
     <a class="ig" href="https://instagram.com/vamshi.indianabroad" target="_blank" rel="noopener">@vamshi.indianabroad</a>
   </div>
 
+  <nav class="nav2"><a class="on" href="/jobs/">Jobs</a><a href="/events/">Events &amp; programs</a></nav>
   <div class="live"><span class="dot"></span><span id="liveText">Jobs board · updated every 2 hours</span></div>
   <h1><span class="line"><span>Jobs that pay</span></span><span class="line"><span>in <span class="shimmer">dollars</span></span></span><span class="line"><span class="shimmer">&amp; euros</span></span></h1>
   <p class="sub">Gigs, remote jobs and visa-sponsored roles. Pick your field and where you live, then tap Apply. You go straight to the company.</p>
@@ -388,7 +392,7 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
     var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
     if(reduce){node.textContent=prefix+to;return}
     var t0=null;function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1100,1),v=Math.round(to*(1-Math.pow(1-p,3)));node.textContent=prefix+v;if(p<1)requestAnimationFrame(step)}
-    requestAnimationFrame(step);
+    requestAnimationFrame(step);setTimeout(function(){node.textContent=prefix+to},1400);
   }
   function hero(){
     countUp($("sJobs"),jobs.length,"");

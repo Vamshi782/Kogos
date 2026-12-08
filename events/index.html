@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Big Events, Hackathons and Fellowships — KOGOS</title>
+<meta name="description" content="Big pharma and tech conferences with free or student routes, hackathons with prize money, and fellowships and internships open to Indians. Checked from official sources."/>
+<meta property="og:title" content="Big events, hackathons & fellowships — KOGOS"/>
+<meta property="og:description" content="Conferences worth your time, hackathons with real prizes, and funded fellowships open to Indians."/>
+<meta property="og:image" content="https://kogos.co/og-kogos.jpg"/>
+<meta property="og:url" content="https://kogos.co/events/"/>
+<meta name="theme-color" content="#05060a"/>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Outfit:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<!-- CLICK TRACKING: same GoatCounter line as /jobs once it exists -->
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#05060a;--s1:#0a0c14;--s2:#0e1120;--s3:#121629;
+  --ring:#18213a;--ring2:#222e4a;
+  --gold:#e8b040;--gold2:#f5cd6a;--teal:#18aac8;--green:#0eb87a;--rose:#e84560;
+  --white:#ede8dc;--text:#93a3bd;--muted:#5a6680;
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'Outfit',system-ui,sans-serif;
+  --mono:'DM Mono','Courier New',monospace;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);min-height:100vh;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button,select,input{font:inherit}
+
+/* ---------- background motion ---------- */
+.orbs{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;will-change:transform}
+.orb.a{width:520px;height:520px;left:-160px;top:-180px;background:radial-gradient(circle,rgba(24,170,200,.45),transparent 65%);animation:driftA 22s ease-in-out infinite}
+.orb.b{width:460px;height:460px;right:-180px;top:120px;background:radial-gradient(circle,rgba(232,176,64,.35),transparent 65%);animation:driftB 26s ease-in-out infinite}
+.orb.c{width:420px;height:420px;left:30%;bottom:-220px;background:radial-gradient(circle,rgba(14,184,122,.25),transparent 65%);animation:driftC 30s ease-in-out infinite}
+@keyframes driftA{50%{transform:translate(120px,90px) scale(1.15)}}
+@keyframes driftB{50%{transform:translate(-110px,140px) scale(.9)}}
+@keyframes driftC{50%{transform:translate(-90px,-120px) scale(1.2)}}
+.grid-bg{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.35;
+  background-image:linear-gradient(var(--ring) 1px,transparent 1px),linear-gradient(90deg,var(--ring) 1px,transparent 1px);
+  background-size:56px 56px;mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 20%,transparent 75%)}
+
+.wrap{position:relative;z-index:1;max-width:880px;margin:0 auto;padding:20px 16px 72px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:44px}
+.logo{font-family:var(--serif);font-size:26px;font-weight:700;color:var(--white);text-decoration:none;letter-spacing:2px}
+.logo span{color:var(--gold)}
+.ig{font-family:var(--mono);font-size:12px;color:var(--teal);text-decoration:none;border:1px solid rgba(24,170,200,.3);border-radius:999px;padding:7px 12px;transition:background .3s}
+.ig:hover{background:rgba(24,170,200,.1)}
+
+/* ---------- hero ---------- */
+.live{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--teal);
+  background:rgba(24,170,200,.08);border:1px solid rgba(24,170,200,.22);border-radius:4px;padding:6px 12px;margin-bottom:20px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(14,184,122,.7);animation:ping 1.8s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(14,184,122,0)}100%{box-shadow:0 0 0 0 rgba(14,184,122,0)}}
+h1{font-family:var(--serif);font-size:clamp(44px,10.5vw,84px);font-weight:600;color:var(--white);line-height:.98;letter-spacing:-1px;margin-bottom:18px}
+h1 .line{display:block;overflow:hidden}
+h1 .line>span{display:inline-block;transform:translateY(105%);animation:rise .9s var(--ease) forwards}
+h1 .line:nth-child(2)>span{animation-delay:.12s}
+h1 .line:nth-child(3)>span{animation-delay:.24s}
+@keyframes rise{to{transform:none}}
+.shimmer{background:linear-gradient(100deg,var(--gold) 20%,var(--gold2) 40%,#fff3cf 50%,var(--gold2) 60%,var(--gold) 80%);background-size:250% 100%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;animation:rise .9s var(--ease) .24s forwards,shine 5s linear 1.2s infinite}
+@keyframes shine{to{background-position:-250% 0}}
+.sub{font-size:17px;line-height:1.6;max-width:580px;margin-bottom:28px;opacity:0;animation:fade .8s ease .5s forwards}
+@keyframes fade{to{opacity:1}}
+
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--ring);border:1px solid var(--ring);border-radius:12px;overflow:hidden;margin-bottom:28px;opacity:0;animation:fade .8s ease .65s forwards}
+.stat{background:rgba(10,12,20,.85);padding:16px 12px;backdrop-filter:blur(6px)}
+.stat b{display:block;font-family:var(--serif);font-size:clamp(26px,6vw,36px);font-weight:700;color:var(--white);line-height:1}
+.stat b.g{color:var(--gold)}
+.stat small{font-family:var(--mono);font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
+
+/* ticker */
+.ticker{overflow:hidden;border-top:1px solid var(--ring);border-bottom:1px solid var(--ring);margin:0 -16px 30px;padding:12px 0;
+  mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.track{display:flex;gap:40px;width:max-content;animation:scroll 28s linear infinite}
+.track span{font-family:var(--mono);font-size:13px;letter-spacing:1px;color:var(--text);white-space:nowrap}
+.track span b{color:var(--gold);font-weight:500}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* ---------- filter bar ---------- */
+.bar{position:relative;z-index:5;margin:0 -16px 22px;padding:12px 16px;background:rgba(5,6,10,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--ring)}
+.bar-in{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.field{position:relative}
+.field label{display:block;font-family:var(--mono);font-size:9.5px;letter-spacing:1.8px;text-transform:uppercase;color:var(--muted);margin:0 0 5px 2px}
+.field select,.field input{width:100%;appearance:none;-webkit-appearance:none;background:var(--s2);color:var(--white);border:1px solid var(--ring2);border-radius:10px;
+  padding:12px 36px 12px 14px;font-size:15px;min-height:46px;outline:none;transition:border-color .25s,box-shadow .25s}
+.field input{padding-right:14px}
+.field select:focus,.field input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(232,176,64,.15)}
+.field.sel::after{content:'';position:absolute;right:15px;bottom:19px;width:8px;height:8px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(45deg);pointer-events:none}
+.field.wide{grid-column:1/-1}
+@media(min-width:720px){.bar{position:sticky;top:0}.bar-in{grid-template-columns:1.2fr 1fr 1fr 1.3fr}.field.wide{grid-column:auto}}
+.count{font-family:var(--mono);font-size:12px;color:var(--muted);margin-bottom:12px}
+.count b{color:var(--white)}
+
+/* ---------- cards ---------- */
+.list{display:flex;flex-direction:column;gap:14px}
+.job{position:relative;background:linear-gradient(180deg,var(--s3),var(--s2));border:1px solid var(--ring2);border-radius:16px;padding:20px;overflow:hidden;
+  opacity:0;transform:translateY(24px);transition:opacity .6s var(--ease),transform .6s var(--ease),border-color .3s,box-shadow .3s}
+.job.in{opacity:1;transform:none}
+.job::before{content:'';position:absolute;inset:0;border-radius:16px;padding:1px;pointer-events:none;opacity:0;transition:opacity .4s;
+  background:linear-gradient(130deg,var(--gold),transparent 40%,transparent 60%,var(--teal));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.job::after{content:'';position:absolute;width:260px;height:260px;border-radius:50%;left:var(--mx,50%);top:var(--my,0);transform:translate(-50%,-50%);
+  background:radial-gradient(circle,rgba(232,176,64,.10),transparent 65%);opacity:0;transition:opacity .3s;pointer-events:none}
+@media(hover:hover){.job:hover{transform:translateY(-3px);box-shadow:0 18px 40px -18px rgba(0,0,0,.8)}.job:hover::before,.job:hover::after{opacity:1}}
+.job-top{display:flex;justify-content:space-between;gap:14px;align-items:flex-start}
+.co{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:var(--teal);margin-bottom:6px}
+.mono{width:26px;height:26px;border-radius:7px;display:grid;place-items:center;background:rgba(24,170,200,.12);color:var(--teal);font-weight:600;font-size:12px}
+.hot{font-size:10px;letter-spacing:1px;color:#05060a;background:var(--green);border-radius:4px;padding:2px 6px}
+.role{font-size:19px;font-weight:600;color:var(--white);line-height:1.3}
+.pay{text-align:right;flex-shrink:0}
+.pay b{display:block;font-family:var(--serif);font-size:34px;font-weight:700;color:var(--gold);line-height:.95}
+.pay small{font-family:var(--mono);font-size:10.5px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+.tag{font-size:12px;border-radius:6px;padding:5px 9px;background:var(--s1);border:1px solid var(--ring)}
+.tag.ok{color:var(--green);border-color:rgba(14,184,122,.35)}
+.tag.warn{color:#d1ab55;border-color:rgba(232,176,64,.25)}
+.needs{font-size:13.5px;line-height:1.5;margin:-4px 0 14px}
+.needs b{color:var(--white);font-weight:600}
+.more{overflow:hidden;max-height:0;transition:max-height .45s var(--ease)}
+.more ul{list-style:none;padding:2px 0 14px}
+.more li{position:relative;padding-left:20px;font-size:14px;line-height:1.6;margin-bottom:4px}
+.more li::before{content:'✓';position:absolute;left:0;color:var(--green)}
+.actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.apply{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:15.5px;color:#05060a;
+  background:linear-gradient(135deg,var(--gold),var(--gold2));text-decoration:none;border-radius:10px;padding:13px 24px;min-height:48px;flex:1 1 180px;max-width:280px;
+  transition:transform .2s,box-shadow .3s;box-shadow:0 8px 24px -10px rgba(232,176,64,.6)}
+.apply::after{content:'';position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:sweep 3.2s ease-in-out infinite}
+@keyframes sweep{0%,60%{left:-60%}100%{left:130%}}
+.apply:active{transform:scale(.97)}
+.apply .arr{transition:transform .25s}
+.apply:hover .arr{transform:translateX(4px)}
+.ghost{background:none;border:1px solid var(--ring2);color:var(--text);border-radius:10px;padding:12px 14px;min-height:48px;cursor:pointer;font-size:14px;transition:border-color .25s,color .25s}
+.ghost:hover{border-color:var(--teal);color:var(--white)}
+.fine{font-size:11.5px;color:var(--muted);margin-top:12px}
+.empty{text-align:center;padding:40px 18px;border:1px dashed var(--ring2);border-radius:16px;line-height:1.7}
+.empty a{color:var(--teal)}
+
+/* ---------- follow + footer ---------- */
+.cta{margin-top:40px;border-radius:18px;padding:26px 22px;background:linear-gradient(135deg,rgba(232,176,64,.12),rgba(24,170,200,.08));border:1px solid rgba(232,176,64,.25);text-align:center}
+.cta h2{font-family:var(--serif);font-size:30px;color:var(--white);font-weight:600;margin-bottom:6px}
+.cta p{font-size:15px;margin-bottom:16px}
+.cta a{display:inline-block;text-decoration:none;font-weight:600;color:#05060a;background:var(--white);border-radius:10px;padding:12px 22px}
+.foot{margin-top:28px;font-size:12.5px;line-height:1.7;color:var(--muted)}
+.foot a{color:var(--teal)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,40px);opacity:0;background:var(--white);color:#05060a;font-weight:600;font-size:14px;border-radius:999px;padding:10px 18px;z-index:9;transition:all .35s var(--ease)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:480px){.role{font-size:17px}.pay b{font-size:28px}.apply{max-width:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}h1 .line>span,.shimmer{transform:none}.sub,.stats,.job{opacity:1;transform:none}}
+.trust{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.55;color:var(--white);background:rgba(14,184,122,.07);border:1px solid rgba(14,184,122,.28);border-radius:12px;padding:12px 14px;margin:0 0 24px;opacity:0;animation:fade .8s ease .6s forwards}
+.trust i{font-style:normal;color:var(--green);font-weight:700}
+.trust small{display:block;color:var(--text);font-size:12.5px;margin-top:2px}
+.types{display:flex;gap:8px;overflow-x:auto;padding:2px 0 14px;scrollbar-width:none}
+.types::-webkit-scrollbar{display:none}
+.tchip{flex-shrink:0;display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;cursor:pointer;color:var(--text);background:var(--s2);border:1px solid var(--ring2);border-radius:12px;padding:10px 14px;min-height:48px;transition:border-color .25s,background .25s,transform .2s}
+.tchip b{font-size:14.5px;font-weight:600;color:var(--white)}
+.tchip span{font-size:11.5px}
+.tchip[aria-pressed="true"]{background:rgba(232,176,64,.12);border-color:var(--gold)}
+.tchip[aria-pressed="true"] b{color:var(--gold)}
+.tchip:active{transform:scale(.97)}
+.hot.just{background:var(--gold)}
+.loadmore{display:block;margin:18px auto 0;background:var(--s2);color:var(--white);border:1px solid var(--ring2);border-radius:10px;padding:13px 22px;min-height:48px;cursor:pointer;font-weight:500}
+.loadmore:hover{border-color:var(--gold)}
+@media(min-width:720px){.bar-in{grid-template-columns:repeat(3,1fr)}.field.wide{grid-column:1/-1}}
+.field[hidden]{display:none}
+.kw{display:flex;flex-wrap:wrap;gap:5px;margin:-6px 0 14px}
+.kw span{font-family:var(--mono);font-size:11px;color:var(--teal);background:rgba(24,170,200,.07);border-radius:4px;padding:3px 7px}
+.via{font-family:var(--sans);text-transform:none;letter-spacing:0;color:var(--muted);font-size:11.5px}
+@media(prefers-reduced-motion:reduce){.trust{opacity:1}}
+
+.free{font-size:13.5px;line-height:1.5;color:var(--white);background:rgba(14,184,122,.08);border:1px solid rgba(14,184,122,.28);border-radius:10px;padding:9px 12px;margin:-2px 0 12px}
+.free b{color:var(--green)}
+.when{font-family:var(--mono);font-size:12px;color:var(--text);margin-top:4px}
+.dl{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.5px;border-radius:4px;padding:3px 7px;margin-left:6px;background:rgba(232,84,96,.14);color:#ff8a98}
+.dl.soon{background:var(--rose);color:#fff}
+.why{font-size:14px;line-height:1.55;margin:0 0 12px}
+.toggles{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.tog{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--text);background:var(--s2);border:1px solid var(--ring2);border-radius:999px;padding:9px 14px;cursor:pointer;min-height:42px}
+.tog[aria-pressed="true"]{color:#05060a;background:var(--green);border-color:var(--green)}
+.nav2{display:flex;gap:8px;margin:-24px 0 30px}
+.nav2 a{font-size:13px;text-decoration:none;color:var(--text);border:1px solid var(--ring2);border-radius:999px;padding:7px 13px}
+.nav2 a.on{color:#05060a;background:var(--gold);border-color:var(--gold)}
+</style>
+</head>
+<body>
+<div class="orbs" aria-hidden="true"><div class="orb a"></div><div class="orb b"></div><div class="orb c"></div></div>
+<div class="grid-bg" aria-hidden="true"></div>
+
+<div class="wrap">
+  <div class="top">
+    <a class="logo" href="/">KO<span>G</span>OS</a>
+    <a class="ig" href="https://instagram.com/vamshi.indianabroad" target="_blank" rel="noopener">@vamshi.indianabroad</a>
+  </div>
+  <nav class="nav2"><a href="/jobs/">Jobs</a><a class="on" href="/events/">Events &amp; programs</a></nav>
+
+  <div class="live"><span class="dot"></span><span id="liveText">Checked from official sources</span></div>
+  <h1><span class="line"><span>Events worth</span></span><span class="line"><span>your <span class="shimmer">time</span></span></span><span class="line"><span class="shimmer">&amp; prizes</span></span></h1>
+  <p class="sub">Big pharma and tech conferences with free or student routes, hackathons with real prize money, and funded fellowships open to Indians. No 1-hour webinars.</p>
+
+  <div class="stats">
+    <div class="stat"><b id="sAll">0</b><small>Events &amp; programs</small></div>
+    <div class="stat"><b class="g" id="sPrize">$0</b><small>Biggest prize</small></div>
+    <div class="stat"><b id="sSoon">0</b><small>Deadlines in 30 days</small></div>
+  </div>
+
+  <div class="ticker" aria-hidden="true"><div class="track" id="track"></div></div>
+
+  <div class="types" id="types" role="group" aria-label="Kind"></div>
+
+  <div class="bar">
+    <div class="bar-in">
+      <div class="field sel"><label for="fLevel">Your level</label>
+        <select id="fLevel"><option value="any">Any level</option><option value="beginner">Beginner</option><option value="student">Student</option><option value="mid">Mid-career</option><option value="senior">Senior (8+ yrs)</option></select></div>
+      <div class="field sel"><label for="fWhere">Where</label><select id="fWhere"></select></div>
+      <div class="field sel"><label for="fSort">Sort by</label>
+        <select id="fSort"><option value="soon">Soonest first</option><option value="prize">Biggest prize</option></select></div>
+      <div class="field wide"><label for="fQ">Search</label><input id="fQ" type="search" placeholder="Event, organiser or topic (e.g. AI, GMP, Germany)" autocomplete="off"/></div>
+    </div>
+    <div class="toggles">
+      <button class="tog" id="tIndia" type="button" aria-pressed="false">✓ Open to Indians</button>
+      <button class="tog" id="tFree" type="button" aria-pressed="false">✓ Free or funded route</button>
+    </div>
+  </div>
+
+  <p class="count" id="count"></p>
+  <div class="list" id="list" aria-live="polite"></div>
+  <button class="loadmore" id="more" type="button" hidden>Show more</button>
+
+  <div class="cta">
+    <h2>Never miss a deadline</h2>
+    <p>New events and deadlines go out in the Events broadcast channel on Instagram.</p>
+    <a href="https://instagram.com/vamshi.indianabroad" target="_blank" rel="noopener">Follow @vamshi.indianabroad</a>
+  </div>
+  <div class="foot">Dates, prizes and deadlines come from each event's official site on the date shown. Always confirm on the official page before you book or apply.<br/><a href="/jobs/">See jobs →</a> · <a href="/">Back to KOGOS</a></div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  var KINDS=[["all","All","Everything"],["hackathon","Hackathons","Win prize money"],["fellowship","Fellowships","Funded programs"],["internship","Internships","Big-name programs"],["pharma","Pharma events","Conferences"],["tech","Tech events","Conferences"]];
+  var PAGE=20,state={kind:"all",level:"any",where:"any",sort:"soon",q:"",india:false,free:false},items=[],shown=[],limit=PAGE,updated="";
+  var $=function(id){return document.getElementById(id)};
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+  function track(n){try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:n,event:true})}catch(e){}}
+  function slug(s){return String(s).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}
+  function d(s){var t=Date.parse(s);return isNaN(t)?null:t}
+  var today=new Date();today.setHours(0,0,0,0);var T=today.getTime();
+  function key(e){var c=[d(e.deadline),d(e.start)].filter(function(x){return x&&x>=T});return c.length?Math.min.apply(null,c):9e15}
+  function live(e){var end=d(e.end)||d(e.start),dl=d(e.deadline);if(dl&&dl>=T)return true;if(end&&end>=T)return true;return !end&&!dl}
+  function prizeNum(e){var m=String(e.prize||"").replace(/,/g,"").match(/(\d+(\.\d+)?)\s*(k|m|million)?/i);if(!m)return 0;var n=parseFloat(m[1]);var u=(m[3]||"").toLowerCase();return u==="k"?n*1e3:(u==="m"||u==="million")?n*1e6:n}
+  function plabel(e){var m=String(e.prize||"").match(/[$€£]\s?[\d,.]+\s?(k|m|million)?\+?/i);return m?m[0].replace(/\s/g,""):""}
+  function fmt(s){var t=d(s);if(!t)return "";return new Date(t).toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"})}
+  function region(e){var w=String(e.where||"").toLowerCase();if(/online|virtual/.test(w))return "online";if(/india/.test(w))return "india";if(/usa|united states|, us\b|california|new york|texas|boston|san francisco|seattle|chicago|washington|las vegas|orlando|san diego/.test(w))return "usa";
+    if(/germany|uk|united kingdom|london|ireland|dublin|netherlands|france|spain|italy|switzerland|sweden|finland|denmark|austria|belgium|europe|barcelona|paris|berlin|munich|frankfurt|amsterdam|geneva|milan|vienna/.test(w))return "europe";if(/canada|toronto|vancouver|montreal/.test(w))return "canada";return "other"}
+  var WHERE=[["any","Anywhere"],["online","Online"],["usa","USA"],["india","India"],["europe","Europe & UK"],["canada","Canada"]];
+  function fits(e){
+    if(state.kind!=="all"&&e.kind!==state.kind)return false;
+    if(state.level!=="any"&&e.level!=="all"&&e.level!==state.level)return false;
+    if(state.where!=="any"&&region(e)!==state.where)return false;
+    if(state.india&&e.openToIndians!==true)return false;
+    if(state.free&&!e.freeRoute)return false;
+    if(state.q){var h=(e.name+" "+e.org+" "+e.where+" "+e.why+" "+e.kind).toLowerCase();if(!state.q.split(/\s+/).every(function(w){return h.indexOf(w)>-1}))return false}
+    return true}
+  function ics(e){
+    var s=d(e.start)||d(e.deadline);if(!s)return null;var en=d(e.end)||s;
+    var f=function(t){var x=new Date(t);return x.getUTCFullYear()+String(x.getUTCMonth()+1).padStart(2,"0")+String(x.getUTCDate()).padStart(2,"0")};
+    var title=(d(e.start)?"":"Deadline: ")+e.name;
+    var body=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//KOGOS//events//EN","BEGIN:VEVENT","UID:"+slug(e.name)+"@kogos.co","DTSTAMP:"+f(Date.now())+"T000000Z",
+      "DTSTART;VALUE=DATE:"+f(s),"DTEND;VALUE=DATE:"+f(en+864e5),"SUMMARY:"+title.replace(/[,;]/g," "),"URL:"+e.link,"DESCRIPTION:"+(e.why||"").replace(/[,;\n]/g," ")+" "+e.link,"END:VEVENT","END:VCALENDAR"].join("\r\n");
+    return URL.createObjectURL(new Blob([body],{type:"text/calendar"}))}
+  function card(e,i){
+    var c=el("article","job");c.style.transitionDelay=Math.min(i%PAGE,6)*60+"ms";
+    var top=el("div","job-top"),left=el("div");
+    var co=el("div","co");co.appendChild(el("span","mono",String(e.org||e.name).charAt(0).toUpperCase()));co.appendChild(el("span",null,e.org||""));
+    var dl=d(e.deadline);if(dl&&dl>=T){var n=Math.ceil((dl-T)/864e5);co.appendChild(el("span","dl"+(n<=14?" soon":""),n===0?"DEADLINE TODAY":"DEADLINE IN "+n+"D"))}
+    left.appendChild(co);left.appendChild(el("div","role",e.name));
+    var w=[];if(e.start)w.push(fmt(e.start)+(e.end&&e.end!==e.start?" – "+fmt(e.end):""));if(e.deadline)w.push("Apply by "+fmt(e.deadline));if(!e.datesConfirmed)w.push("2027 dates not announced yet");
+    left.appendChild(el("div","when",w.join(" · ")));
+    var pay=el("div","pay");
+    var pl=plabel(e);if(pl){pay.appendChild(el("b",null,pl));pay.appendChild(el("small",null,"in prizes"))}
+    top.appendChild(left);top.appendChild(pay);c.appendChild(top);
+    var tags=el("div","tags");tags.appendChild(el("span","tag",e.where));if(e.format)tags.appendChild(el("span","tag",e.format));
+    tags.appendChild(el("span","tag "+(e.openToIndians===true?"ok":"warn"),e.openToIndians===true?"Open to Indians":e.openToIndians===false?"Check eligibility":"See who can apply"));
+    if(e.cost)tags.appendChild(el("span","tag",e.cost));if(e.prize&&!/not announced|varies/i.test(e.prize))tags.appendChild(el("span","tag ok","Prize: "+e.prize));if(e.value)tags.appendChild(el("span","tag ok",e.value));if(e.level&&e.level!=="all")tags.appendChild(el("span","tag",e.level.charAt(0).toUpperCase()+e.level.slice(1)));
+    c.appendChild(tags);
+    if(e.freeRoute){var fr=el("p","free");fr.appendChild(el("b",null,"Free route: "));fr.appendChild(document.createTextNode(e.freeRoute));c.appendChild(fr)}
+    if(e.why)c.appendChild(el("p","why",e.why));
+    if(e.whoCanApply){var nd=el("p","needs");nd.appendChild(el("b",null,"Who can apply: "));nd.appendChild(document.createTextNode(e.whoCanApply));c.appendChild(nd)}
+    var act=el("div","actions");
+    var a=el("a","apply");a.href=e.link;a.target="_blank";a.rel="noopener";a.appendChild(document.createTextNode("Official site "));a.appendChild(el("span","arr","→"));
+    a.addEventListener("click",function(){track("event/"+slug(e.name))});act.appendChild(a);
+    var u=ics(e);if(u){var cal=el("a","ghost","Add to calendar");cal.href=u;cal.download=slug(e.name)+".ics";cal.style.textDecoration="none";cal.style.display="inline-flex";cal.style.alignItems="center";act.appendChild(cal)}
+    var s=el("button","ghost","Send to a friend");s.type="button";
+    s.onclick=function(){var t=e.name+(plabel(e)?" ("+plabel(e)+" in prizes)":"")+(e.deadline?", apply by "+fmt(e.deadline):"")+". kogos.co/events";
+      if(navigator.share){navigator.share({title:"KOGOS events",text:t,url:"https://kogos.co/events/"}).catch(function(){})}
+      else if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){var x=$("toast");x.textContent="Copied ✓";x.classList.add("show");setTimeout(function(){x.classList.remove("show")},1600)})}};
+    act.appendChild(s);c.appendChild(act);
+    c.appendChild(el("p","fine","Checked "+e.checked+(e.notes?" · "+e.notes:"")));
+    c.addEventListener("pointermove",function(ev){var r=c.getBoundingClientRect();c.style.setProperty("--mx",ev.clientX-r.left+"px");c.style.setProperty("--my",ev.clientY-r.top+"px")});
+    return c}
+  var io="IntersectionObserver" in window?new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.06}):null;
+  var auto="IntersectionObserver" in window?new IntersectionObserver(function(es){if(es[0].isIntersecting&&!$("more").hidden)page()},{rootMargin:"600px"}):null;
+  function page(){var list=$("list"),from=list.querySelectorAll(".job").length,to=Math.min(limit,shown.length);
+    for(var i=from;i<to;i++){var c=card(shown[i],i);list.appendChild(c);if(io)io.observe(c);else c.classList.add("in")}
+    $("more").hidden=to>=shown.length;limit+=PAGE}
+  function render(){
+    shown=items.filter(fits).sort(function(a,b){return state.sort==="prize"?prizeNum(b)-prizeNum(a):key(a)-key(b)});
+    var c=$("count");c.innerHTML="";c.appendChild(el("b",null,String(shown.length)));c.appendChild(document.createTextNode(shown.length===1?" event or program":" events and programs"));
+    $("list").innerHTML="";limit=PAGE;
+    if(!shown.length){var e=el("div","empty");e.textContent="Nothing matches yet. Try another filter.";$("list").appendChild(e);$("more").hidden=true;return}
+    page()}
+  function types(){var box=$("types");box.innerHTML="";KINDS.forEach(function(k){var n=items.filter(function(e){return k[0]==="all"||e.kind===k[0]}).length;if(k[0]!=="all"&&!n)return;
+    var b=el("button","tchip");b.type="button";b.setAttribute("aria-pressed",String(state.kind===k[0]));b.appendChild(el("b",null,k[1]+" · "+n));b.appendChild(el("span",null,k[2]));
+    b.onclick=function(){state.kind=k[0];history.replaceState(null,"",k[0]==="all"?location.pathname:"#"+k[0]);types();render()};box.appendChild(b)})}
+  function countUp(node,to,pre){if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){node.textContent=pre+to.toLocaleString();return}
+    var t0=null;function st(t){if(!t0)t0=t;var p=Math.min((t-t0)/1100,1);node.textContent=pre+Math.round(to*(1-Math.pow(1-p,3))).toLocaleString();if(p<1)requestAnimationFrame(st)}requestAnimationFrame(st);setTimeout(function(){node.textContent=pre+to.toLocaleString()},1400)}
+  function hero(){countUp($("sAll"),items.length,"");
+    var big=Math.max.apply(null,items.map(prizeNum).concat(0));$("sPrize").textContent=big>=1e6?"$"+(big/1e6).toFixed(1)+"M":big>=1e3?"$"+Math.round(big/1e3)+"K":"$"+big;
+    countUp($("sSoon"),items.filter(function(e){var x=d(e.deadline);return x&&x>=T&&x-T<=30*864e5}).length,"");
+    $("liveText").textContent="Checked "+updated+" · official sources";
+    var esc=function(s){return String(s).replace(/[<>&"]/g,function(c){return {"<":"&lt;",">":"&gt;","&":"&amp;",'"':"&quot;"}[c]})};
+    var p=items.slice().sort(function(a,b){return key(a)-key(b)}).slice(0,16).map(function(e){return "<span>"+esc(e.name)+(plabel(e)?" · <b>"+esc(plabel(e))+" prizes</b>":e.deadline?" · <b>apply by "+esc(fmt(e.deadline))+"</b>":"")+"</span>"});
+    $("track").innerHTML=p.concat(p).join("")}
+  function wire(){var sel=$("fWhere");WHERE.forEach(function(w){var o=document.createElement("option");o.value=w[0];o.textContent=w[1];sel.appendChild(o)});
+    $("fLevel").onchange=function(){state.level=this.value;render()};$("fWhere").onchange=function(){state.where=this.value;render()};$("fSort").onchange=function(){state.sort=this.value;render()};
+    var t;$("fQ").oninput=function(){var v=this.value;clearTimeout(t);t=setTimeout(function(){state.q=v.trim().toLowerCase();render()},150)};
+    [["tIndia","india"],["tFree","free"]].forEach(function(p){$(p[0]).onclick=function(){state[p[1]]=!state[p[1]];this.setAttribute("aria-pressed",String(state[p[1]]));render()}});
+    $("more").onclick=page;if(auto)auto.observe($("more"))}
+  var h=location.hash.replace("#","");if(KINDS.some(function(k){return k[0]===h}))state.kind=h;
+  fetch("events.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(j){items=(j.events||[]).filter(function(e){return e&&e.name&&e.link&&live(e)});updated=j.updated||"";wire();types();hero();render()})
+    .catch(function(){$("list").innerHTML='<div class="empty">Events could not load. Please refresh.</div>'});
+})();
+</script>
+</body>
+</html>
