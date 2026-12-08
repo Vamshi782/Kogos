@@ -206,7 +206,6 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
   </div>
 
   <nav class="nav2"><a class="on" href="/jobs/">Jobs</a><a href="/events/">Events &amp; programs</a></nav>
-  <div class="live"><span class="dot"></span><span id="liveText">Jobs board · updated every 2 hours</span></div>
   <h1><span class="line"><span>Jobs that pay</span></span><span class="line"><span>in <span class="shimmer">dollars</span></span></span><span class="line"><span class="shimmer">&amp; euros</span></span></h1>
   <p class="sub">Gigs, remote jobs and visa-sponsored roles. Pick your field and where you live, then tap Apply. You go straight to the company.</p>
 
@@ -281,6 +280,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
   function topPay(j){var m=String(j.pay||"").match(/[\d,.]+/g);if(!m)return 0;var n=parseFloat(m[m.length-1].replace(/,/g,""));
     return j.payPeriod==="year"?n/2080:j.payPeriod==="month"?n/173:j.payPeriod==="task"?0:n}
   function when(j){var t=Date.parse(j.posted||j.checked);return isNaN(t)?0:t}
+  function d0(x){var t=Date.parse(x);return isNaN(t)?"":new Date(t).toLocaleDateString("en-US",{month:"short",day:"numeric",timeZone:"UTC"})}
   function ageDays(j){var t=when(j);return t?(Date.now()-t)/864e5:999}
   function low(a){return (a||[]).map(function(x){return String(x).toLowerCase().trim()})}
   function canApply(j,from){
@@ -376,7 +376,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
       else if(navigator.clipboard){navigator.clipboard.writeText(text).then(function(){toast("Link copied ✓")},function(){})}
     };
     act.appendChild(s);d.appendChild(act);
-    d.appendChild(el("p","fine",(j.posted?"Posted "+j.posted+" · ":"")+"Checked "+j.checked+(j.visaSource?" · visa source: "+j.visaSource:"")));
+    var pd=d0(j.posted||j.checked);d.appendChild(el("p","fine",(pd?"Posted "+pd:"")+(j.visaSource?(pd?" · ":"")+"Visa: "+j.visaSource:"")));
     d.addEventListener("pointermove",function(e){var r=d.getBoundingClientRect();d.style.setProperty("--mx",e.clientX-r.left+"px");d.style.setProperty("--my",e.clientY-r.top+"px")});
     return d;
   }
@@ -395,7 +395,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
     var c=$("count");c.innerHTML="";c.appendChild(el("b",null,String(shown.length)));c.appendChild(document.createTextNode(shown.length===1?" job":" jobs"));
     var list=$("list");list.innerHTML="";limit=PAGE;
     if(!shown.length){var e=el("div","empty");
-      e.innerHTML='No jobs match yet. Try another filter. New ones go up every 2 hours.<br/>Follow <a href="https://instagram.com/vamshi.indianabroad" target="_blank" rel="noopener">@vamshi.indianabroad</a> to get them first.';
+      e.innerHTML='No jobs match that yet. Try another filter, or check back soon.<br/>Follow <a href="https://instagram.com/vamshi.indianabroad" target="_blank" rel="noopener">@vamshi.indianabroad</a> to get them first.';
       list.appendChild(e);$("more").hidden=true;return}
     page();
   }
@@ -420,7 +420,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
     countUp($("sJobs"),jobs.length,"");
     countUp($("sPay"),Math.round(Math.max.apply(null,jobs.map(topPay).concat(0))),"$");
     var cos={};jobs.forEach(function(j){cos[j.company]=1});countUp($("sCos"),Object.keys(cos).length,"");
-    $("liveText").textContent="Updated "+updated+" · every 2 hours";
+    
     var esc=function(s){return String(s).replace(/[<>&"]/g,function(c){return {"<":"&lt;",">":"&gt;","&":"&amp;",'"':"&quot;"}[c]})};
     var picks=jobs.slice().sort(function(a,b){return when(b)-when(a)}).slice(0,20);
     var items=picks.map(function(j){return "<span>"+esc(j.company)+" · "+esc(String(j.role).split(/[,(]/)[0].trim())+(j.pay?" · <b>"+esc(j.pay)+"/"+esc(PER[j.payPeriod]||j.payPeriod||"hr")+"</b>":"")+"</span>"});

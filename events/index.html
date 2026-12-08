@@ -199,7 +199,6 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
   </div>
   <nav class="nav2"><a href="/jobs/">Jobs</a><a class="on" href="/events/">Events &amp; programs</a></nav>
 
-  <div class="live"><span class="dot"></span><span id="liveText">Checked from official sources</span></div>
   <h1><span class="line"><span>Events worth</span></span><span class="line"><span>your <span class="shimmer">time</span></span></span><span class="line"><span class="shimmer">&amp; prizes</span></span></h1>
   <p class="sub">Big pharma and tech conferences with free or student routes, hackathons with real prize money, and funded fellowships open to Indians. No 1-hour webinars.</p>
 
@@ -302,7 +301,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
       if(navigator.share){navigator.share({title:"KOGOS events",text:t,url:"https://kogos.co/events/"}).catch(function(){})}
       else if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){var x=$("toast");x.textContent="Copied ✓";x.classList.add("show");setTimeout(function(){x.classList.remove("show")},1600)})}};
     act.appendChild(s);c.appendChild(act);
-    c.appendChild(el("p","fine","Checked "+e.checked+(e.notes?" · "+e.notes:"")));
+    if(e.notes)c.appendChild(el("p","fine",e.notes));
     c.addEventListener("pointermove",function(ev){var r=c.getBoundingClientRect();c.style.setProperty("--mx",ev.clientX-r.left+"px");c.style.setProperty("--my",ev.clientY-r.top+"px")});
     return c}
   var io="IntersectionObserver" in window?new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.06}):null;
@@ -324,7 +323,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
   function hero(){countUp($("sAll"),items.length,"");
     var big=Math.max.apply(null,items.map(prizeNum).concat(0));$("sPrize").textContent=big>=1e6?"$"+(big/1e6).toFixed(1)+"M":big>=1e3?"$"+Math.round(big/1e3)+"K":"$"+big;
     countUp($("sSoon"),items.filter(function(e){var x=d(e.deadline);return x&&x>=T&&x-T<=30*864e5}).length,"");
-    $("liveText").textContent="Checked "+updated+" · official sources";
+    
     var esc=function(s){return String(s).replace(/[<>&"]/g,function(c){return {"<":"&lt;",">":"&gt;","&":"&amp;",'"':"&quot;"}[c]})};
     var p=items.slice().sort(function(a,b){return key(a)-key(b)}).slice(0,16).map(function(e){return "<span>"+esc(e.name)+(plabel(e)?" · <b>"+esc(plabel(e))+" prizes</b>":e.deadline?" · <b>apply by "+esc(fmt(e.deadline))+"</b>":"")+"</span>"});
     $("track").innerHTML=p.concat(p).join("")}
