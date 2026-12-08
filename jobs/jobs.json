@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:49-06:00",
+ "updated": "2026-12-08T14:44-06:00",
  "jobs": [
   {
    "company": "micro1",
@@ -10379,6 +10379,35 @@
     "engineer",
     "internal",
     "platforms"
+   ]
+  },
+  {
+   "company": "micro1",
+   "role": "Military Intelligence & Surveillance Expert - Romanian Speaking",
+   "category": "general",
+   "type": "gig",
+   "pay": "$90–170",
+   "payPeriod": "hour",
+   "currency": "USD",
+   "where": "Remote (country not stated in posting)",
+   "whoCanApply": "check",
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "Substantial, recent and directly relevant professional intelligence experience, ideally 5+ years, with 10+ years preferred. Professional background in intelligence analysis, HUMINT, SIGINT,…",
+   "perk": "Remote · flexible hours",
+   "link": "https://jobs.micro1.ai/post/d2db82d2-e25e-44d4-bccd-27d674932903?referralCode=e832404b-b75e-4777-bbef-0a684d90b5d8&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-08",
+   "commitment": "flexible",
+   "years": 5,
+   "keywords": [
+    "military",
+    "intelligence",
+    "surveillance",
+    "expert",
+    "romanian",
+    "speaking"
    ]
   },
   {
