@@ -1077,13 +1077,14 @@ select.ff{cursor:pointer}
           <p>Universities, scholarships, visa and landing support, handled with you through our partner Origo.</p>
           <span class="door-cta">Explore study support →</span>
         </a>
-        <a class="door" href="#partners" onclick="event.preventDefault();document.getElementById('partners').scrollIntoView({behavior:'smooth'});window.bkvTrack&amp;&amp;bkvTrack('door_click',{door:'upskill'})">
-          <span class="door-ico">🚀</span>
-          <h3>Upskill</h3>
-          <p>Interview prep, coding, English and language tools. The skills that actually get you hired.</p>
-          <span class="door-cta">See upskilling tools →</span>
+        <a class="door" href="events/" onclick="window.bkvTrack&amp;&amp;bkvTrack('door_click',{door:'events'})">
+          <span class="door-ico">🎟️</span>
+          <h3>Events</h3>
+          <p>Conferences, hackathons with real prize money, and funded fellowships. Opportunities worth showing up for, not webinars.</p>
+          <span class="door-cta">See upcoming events →</span>
         </a>
       </div>
+      <div class="doors-book">Want personal help with your move? <a href="https://topmate.io/vamshi_krishna782" target="_blank" rel="noopener" onclick="window.bkvTrack&amp;&amp;bkvTrack('book_1on1',{src:'doors'})">Book a 1:1 with Vamshi →</a></div>
     </div>
     <style>
     .doors{padding:60px 0 56px;background:linear-gradient(180deg,var(--bg),#0a0d16)}
@@ -1107,6 +1108,9 @@ select.ff{cursor:pointer}
     .door-main .door-cta{color:var(--gold)}
     .door-tag{position:absolute;top:-11px;left:24px;font-family:var(--mono);font-size:9px;letter-spacing:1.4px;
       text-transform:uppercase;font-weight:700;color:#0a0d16;background:linear-gradient(120deg,var(--gold),var(--gold2));padding:5px 11px;border-radius:20px}
+    .doors-book{text-align:center;margin-top:26px;font-size:14px;color:var(--text)}
+    .doors-book a{color:var(--gold);font-weight:700;text-decoration:none}
+    .doors-book a:hover{text-decoration:underline}
     </style>
   </section>
 
