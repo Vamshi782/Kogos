@@ -185,6 +185,7 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
 .nav2{display:flex;gap:8px;margin:-24px 0 30px}
 .nav2 a{font-size:13px;text-decoration:none;color:var(--text);border:1px solid var(--ring2);border-radius:999px;padding:7px 13px}
 .nav2 a.on{color:#05060a;background:var(--gold);border-color:var(--gold)}
+.done h1 .line>span,.done .shimmer{transform:none!important}.done .shimmer{animation:shine 5s linear infinite!important}.done .sub,.done .stats,.done .trust{opacity:1!important;animation:none!important}
 </style>
 </head>
 <body>
@@ -241,6 +242,7 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
 <div class="toast" id="toast"></div>
 
 <script>
+setTimeout(function(){document.documentElement.classList.add("done")},1600);
 (function(){
   var KINDS=[["all","All","Everything"],["hackathon","Hackathons","Win prize money"],["fellowship","Fellowships","Funded programs"],["internship","Internships","Big-name programs"],["pharma","Pharma events","Conferences"],["tech","Tech events","Conferences"]];
   var PAGE=20,state={kind:"all",level:"any",where:"any",sort:"soon",q:"",india:false,free:false},items=[],shown=[],limit=PAGE,updated="";
