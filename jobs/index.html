@@ -323,7 +323,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
     if(state.years!=="any"){var y=Number(j.years);if(isNaN(y)||j.years===""||j.years==null)return false;
       var lo=Number(state.years),hi={0:1,2:4,5:7,8:99}[lo];if(y<lo&&!(lo===0)||y>hi)return false}
     if(state.visa!=="any"&&(j.visaTypes||[]).indexOf(state.visa)<0)return false;
-    if(state.q){var hay=(j.company+" "+(j.employer||"")+" "+j.role+" "+(j.needs||"")+" "+(j.keywords||[]).join(" ")).toLowerCase();
+    if(state.q){var hay=(j.company+" "+(j.employer||"")+" "+j.role+" "+(j.needs||"")+" "+(j.keywords||[]).join(" ")+" "+(j.languageReq||"")).toLowerCase();
       if(!state.q.split(/\s+/).every(function(w){return hay.indexOf(w)>-1}))return false}
     return true;
   }
@@ -345,6 +345,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
     if(j.where)tags.appendChild(el("span","tag",j.where));
     var wt=whoText(j);tags.appendChild(el("span","tag "+wt[1],wt[0]));
     if(j.years===0)tags.appendChild(el("span","tag ok","No experience needed"));else if(j.years>0)tags.appendChild(el("span","tag",j.years+"+ years"));
+    if(j.languageReq)tags.appendChild(el("span","tag"+(INDIC.test(j.languageReq)?" ok":""),"Language: "+j.languageReq));
     if(j.commitment)tags.appendChild(el("span","tag",j.commitment.charAt(0).toUpperCase()+j.commitment.slice(1)));
     if(j.visaTypes&&j.visaTypes.length)tags.appendChild(el("span","tag ok","Sponsors "+j.visaTypes.join(" / ")));
     else if(j.visa==="sponsors"||j.type==="visa")tags.appendChild(el("span","tag ok","Visa sponsorship"));
@@ -425,11 +426,14 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
     var items=picks.map(function(j){return "<span>"+esc(j.company)+" · "+esc(String(j.role).split(/[,(]/)[0].trim())+(j.pay?" · <b>"+esc(j.pay)+"/"+esc(PER[j.payPeriod]||j.payPeriod||"hr")+"</b>":"")+"</span>"});
     $("track").innerHTML=items.concat(items).join("");
   }
+  var INDIC=/hindi|telugu|tamil|kannada|malayalam|marathi|gujarati|punjabi|bengali|bangla|urdu|odia|oriya|assamese|indian english|india/i;
+  function langOk(j){return !j.languageReq||INDIC.test(j.languageReq)}
   function picks(){
-    var open=jobs.filter(function(j){return canApply(j,"india")&&j.whoCanApply!=="check"&&ageDays(j)<=7&&topPay(j)>0});
-    if(open.length<3)open=jobs.filter(function(j){return canApply(j,"india")&&j.whoCanApply!=="check"&&topPay(j)>0});
+    var open=jobs.filter(function(j){return canApply(j,"india")&&j.whoCanApply!=="check"&&langOk(j)&&ageDays(j)<=7&&topPay(j)>0});
+    if(open.length<3)open=jobs.filter(function(j){return canApply(j,"india")&&j.whoCanApply!=="check"&&langOk(j)&&topPay(j)>0});
     open.sort(function(a,b){var d=Math.round(topPay(b)/10)-Math.round(topPay(a)/10);return d||((b.bounty?1:0)-(a.bounty?1:0))||(when(b)-when(a))});
     var seen={},cat={},top=[];open.forEach(function(j){var k=(j.employer||j.company)+"|"+j.role,c=j.category||"x";if(!seen[k]&&(cat[c]||0)<2&&top.length<8){seen[k]=1;cat[c]=(cat[c]||0)+1;top.push(j)}});
+    if(!top.some(function(j){return j.languageReq})){var il=jobs.filter(function(j){return j.languageReq&&INDIC.test(j.languageReq)&&canApply(j,"india")&&topPay(j)>0}).sort(function(a,b){var r=function(j){return /telugu/i.test(j.languageReq)?2:/hindi/i.test(j.languageReq)?1:0};return (topPay(b)-topPay(a))||(r(b)-r(a))})[0];if(il){if(top.length>=8)top.pop();top.splice(Math.min(2,top.length),0,il)}}
     if(!top.length)return;var row=$("prow");row.innerHTML="";
     top.forEach(function(j){var a=el("a","pick");a.href=j.link;a.target="_blank";a.rel="noopener sponsored";
       a.appendChild(el("span","pc",j.employer||j.company));a.appendChild(el("span","pr",j.role));
