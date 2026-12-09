@@ -4,7 +4,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
 <!-- Security: restrict where scripts/data can load from or be sent to -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://plausible.io; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://flagcdn.com; connect-src 'self' https://formspree.io https://script.google.com https://script.googleusercontent.com https://open.er-api.com https://plausible.io; frame-src 'self'; base-uri 'self'; form-action 'self' https://formspree.io; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://plausible.io https://gc.zgo.at; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://flagcdn.com https://kogos.goatcounter.com; connect-src 'self' https://formspree.io https://script.google.com https://script.googleusercontent.com https://open.er-api.com https://plausible.io https://kogos.goatcounter.com; frame-src 'self'; base-uri 'self'; form-action 'self' https://formspree.io; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <title>KOGOS - Find Your Country. Build Your Life.</title>
@@ -16,6 +16,11 @@
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#05060a">
+
+<!-- GoatCounter page-view + event tracking (privacy-friendly, cookieless).
+     Live once kogos.goatcounter.com is registered; harmless 404s until then.
+     Homepage events also flow here via window.bkvTrack(). -->
+<script data-goatcounter="https://kogos.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 
 <!-- =========================================================
      ANALYTICS INTEGRATION POINT  (measurement, ready to switch on)
@@ -2992,6 +2997,7 @@ select.ff{cursor:pointer}
   /* ---- analytics placeholder ---- */
   window.bkvTrack = function(evt, data){
     data = Object.assign({}, window.KOGOS_UTM||{}, data||{});  // attach campaign attribution
+    try{ if(window.goatcounter && goatcounter.count) goatcounter.count({path:'home/'+evt, title:evt, event:true}); }catch(e){}
     try{ if(window.gtag) gtag('event', evt, data); }catch(e){}
     try{ if(window.dataLayer) window.dataLayer.push(Object.assign({event:evt}, data)); }catch(e){}
     if(window.console) console.debug('[KOGOS analytics]', evt, data);
