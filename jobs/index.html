@@ -354,19 +354,30 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
   // ---------- eligibility badge + ranking tier (driven by whoCanApply) ----------
   var CO={us:["🇺🇸","US"],usa:["🇺🇸","US"],"united states":["🇺🇸","US"],uk:["🇬🇧","UK"],"united kingdom":["🇬🇧","UK"],gb:["🇬🇧","UK"],germany:["🇩🇪","Germany"],de:["🇩🇪","Germany"],france:["🇫🇷","France"],fr:["🇫🇷","France"],"south korea":["🇰🇷","South Korea"],canada:["🇨🇦","Canada"],ca:["🇨🇦","Canada"],japan:["🇯🇵","Japan"],spain:["🇪🇸","Spain"],switzerland:["🇨🇭","Switzerland"],ireland:["🇮🇪","Ireland"],australia:["🇦🇺","Australia"],india:["🇮🇳","India"],"in":["🇮🇳","India"],mexico:["🇲🇽","Mexico"],belgium:["🇧🇪","Belgium"],portugal:["🇵🇹","Portugal"],singapore:["🇸🇬","Singapore"],brazil:["🇧🇷","Brazil"],denmark:["🇩🇰","Denmark"],finland:["🇫🇮","Finland"],netherlands:["🇳🇱","Netherlands"],norway:["🇳🇴","Norway"],sweden:["🇸🇪","Sweden"],"south africa":["🇿🇦","South Africa"]};
   function coName(c){c=String(c).toLowerCase().trim();if(CO[c])return CO[c];return ["",c.replace(/\b\w/g,function(m){return m.toUpperCase()})]}
+  // Short tag for a US-credential requirement (keeps worldwide roles honest).
+  function licTag(lr){lr=String(lr||"").toLowerCase();
+    if(/\bbar\b/.test(lr))return "US bar only";
+    if(/licen|board|certif/.test(lr))return "US-licensed only";
+    return "License required"}
   function eligBadge(j){
     var w=j.whoCanApply,arr=Array.isArray(w)?w.slice():(w==null?[]:[String(w)]);
-    var l=arr.map(function(x){return String(x).toLowerCase().trim()});
-    if(l.indexOf("anywhere")>-1||l.indexOf("worldwide")>-1)return ["🌍 Open worldwide","elig ok"];
-    var cs=[];for(var i=0;i<l.length;i++){var c=l[i];if(c&&c!=="anywhere"&&c!=="worldwide")cs.push(c)}
-    if(!cs.length||(cs.length===1&&(cs[0]==="check"||cs[0]==="see listing")))return ["Country not stated: check before applying","elig na"];
-    if(cs.length===1&&cs[0]==="europe")return ["🇪🇺 Europe only","elig warn"];
-    if(cs.length===1){
-      if(cs[0]==="us"||cs[0]==="usa"||cs[0]==="united states")return ["🇺🇸 US residents only","elig warn"];
-      var m=coName(cs[0]);return [(m[0]?m[0]+" ":"")+m[1]+" only","elig warn"];
+    var l=arr.map(function(x){return String(x).toLowerCase().trim()}),res;
+    if(l.indexOf("anywhere")>-1||l.indexOf("worldwide")>-1)res=["🌍 Open worldwide","elig ok"];
+    else{
+      var cs=[];for(var i=0;i<l.length;i++){var c=l[i];if(c&&c!=="anywhere"&&c!=="worldwide")cs.push(c)}
+      if(!cs.length||(cs.length===1&&(cs[0]==="check"||cs[0]==="see listing")))res=["Country not stated: check before applying","elig na"];
+      else if(cs.length===1&&cs[0]==="europe")res=["🇪🇺 Europe only","elig warn"];
+      else if(cs.length===1){
+        if(cs[0]==="us"||cs[0]==="usa"||cs[0]==="united states")res=["🇺🇸 US residents only","elig warn"];
+        else{var m=coName(cs[0]);res=[(m[0]?m[0]+" ":"")+m[1]+" only","elig warn"];}
+      }else{
+        var names=cs.map(function(c){return c==="europe"?"Europe":coName(c)[1]});
+        res=["Open to: "+names.join(", "),"elig warn"];
+      }
     }
-    var names=cs.map(function(c){return c==="europe"?"Europe":coName(c)[1]});
-    return ["Open to: "+names.join(", "),"elig warn"];
+    // A role open "worldwide" but needing a US license is NOT open to everyone — say so.
+    if(j.licenseReq)res=[res[0].replace(/^🌍 Open worldwide$/,"🌍 Worldwide")+" · "+licTag(j.licenseReq), res[1]==="elig ok"?"elig warn":res[1]];
+    return res;
   }
   function regionMatch(l,from){
     if(from==="india")return l.indexOf("india")>-1||l.indexOf("in")>-1;
@@ -455,7 +466,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
     left.appendChild(co);left.appendChild(el("div","role",j.role));
     var pay=el("div","pay"),showPay=j.pay&&!badPay(j);
     if(showPay){pay.appendChild(el("b",null,fmtPay(j.pay)));pay.appendChild(el("small",null,(j.currency||"USD")+" / "+(PER[j.payPeriod]||j.payPeriod||"hr")));}
-    else{pay.appendChild(el("b","seelist","See listing"));}
+    else{pay.appendChild(el("b","seelist","Pay on listing"));}
     top.appendChild(left);top.appendChild(pay);d.appendChild(top);
 
     var tags=el("div","tags");
@@ -478,12 +489,12 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
     var act=el("div","actions");
     var a=el("a","apply");a.href=j.link;a.target="_blank";a.rel="noopener sponsored";
     a.appendChild(document.createTextNode("Apply free "));a.appendChild(el("span","arr","→"));
-    a.addEventListener("click",function(){track("apply/"+slug(j.company)+"/"+slug(j.role),{title:j.company+" · "+j.role,company:j.company,role:j.role})});
+    a.addEventListener("click",function(){track("apply/"+slug(j.company)+"/"+slug(j.role),{title:j.company+" · "+j.role+(j.id?" ["+j.id+"]":""),company:j.company,role:j.role,id:j.id})});
     act.appendChild(a);
     var sv=el("button","ghost save");sv.type="button";sv.setAttribute("aria-label","Save job");
     var setSv=function(on){sv.setAttribute("aria-pressed",String(on));sv.textContent=on?"♥ Saved":"♡ Save"};
     setSv(!!curSaved[j.link]);
-    sv.onclick=function(){var on=toggleSave(j);setSv(on);curSaved[j.link]=on?1:0;updateSavedUI();track((on?"save/":"unsave/")+slug(j.company)+"/"+slug(j.role),{title:(on?"save · ":"unsave · ")+j.company+" · "+j.role});if(state.savedOnly&&!on)render()};
+    sv.onclick=function(){var on=toggleSave(j);setSv(on);curSaved[j.link]=on?1:0;updateSavedUI();track((on?"save/":"unsave/")+slug(j.company)+"/"+slug(j.role),{title:(on?"save · ":"unsave · ")+j.company+" · "+j.role,id:j.id});if(state.savedOnly&&!on)render()};
     act.appendChild(sv);
     var why=el("button","ghost","Why apply ▾");why.type="button";why.setAttribute("aria-expanded","false");
     why.onclick=function(){var open=why.getAttribute("aria-expanded")==="true";why.setAttribute("aria-expanded",String(!open));
@@ -581,9 +592,9 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
     if(!top.length)return;var row=$("prow");row.innerHTML="";
     top.forEach(function(j){var a=el("a","pick");a.href=j.link;a.target="_blank";a.rel="noopener sponsored";
       a.appendChild(el("span","pc",j.employer||j.company));a.appendChild(el("span","pr",j.role));
-      a.appendChild(el("span","pp",(j.pay&&!badPay(j))?(fmtPay(j.pay)+"/"+(PER[j.payPeriod]||j.payPeriod||"hr")):"See listing"));
+      a.appendChild(el("span","pp",(j.pay&&!badPay(j))?(fmtPay(j.pay)+"/"+(PER[j.payPeriod]||j.payPeriod||"hr")):"Pay on listing"));
       a.appendChild(el("span","pw",eligBadge(j)[0]));if(j.needs)a.appendChild(el("span","pn",j.needs.length>70?j.needs.slice(0,68)+"…":j.needs));a.appendChild(el("span","pa","Apply free →"));
-      a.addEventListener("click",function(){track("apply/"+slug(j.company)+"/"+slug(j.role),{title:"pick · "+j.company+" · "+j.role})});
+      a.addEventListener("click",function(){track("apply/"+slug(j.company)+"/"+slug(j.role),{title:"pick · "+j.company+" · "+j.role+(j.id?" ["+j.id+"]":""),company:j.company,role:j.role,id:j.id})});
       row.appendChild(a)});
     $("picks").hidden=false;
   }
