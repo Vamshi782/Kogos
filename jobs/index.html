@@ -102,6 +102,12 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
 @media(min-width:720px){.bar{position:sticky;top:0}.bar-in{grid-template-columns:1.2fr 1fr 1fr 1.3fr}.field.wide{grid-column:auto}}
 .count{font-family:var(--mono);font-size:12px;color:var(--muted);margin-bottom:12px}
 .count b{color:var(--white)}
+.listhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
+.listhead .count{margin-bottom:0}
+.savedtog{font-family:var(--mono);font-size:12px;color:var(--text);background:var(--s2);border:1px solid var(--ring2);border-radius:999px;padding:7px 13px;min-height:38px;cursor:pointer;white-space:nowrap;transition:border-color .25s,color .25s,background .25s}
+.savedtog[aria-pressed="true"]{color:var(--rose);border-color:rgba(224,96,90,.6);background:rgba(224,96,90,.1)}
+.savedtog b{color:inherit}
+.ghost.save[aria-pressed="true"]{color:var(--rose);border-color:rgba(224,96,90,.6)}
 
 /* ---------- cards ---------- */
 .list{display:flex;flex-direction:column;gap:14px}
@@ -248,7 +254,7 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
     </div>
   </div>
 
-  <p class="count" id="count"></p>
+  <div class="listhead"><p class="count" id="count"></p><button class="savedtog" id="savedTog" type="button" aria-pressed="false" hidden>♥ Saved (<b id="savedN">0</b>)</button></div>
   <div class="list" id="list" aria-live="polite"></div>
   <button class="loadmore" id="more" type="button" hidden>Show more jobs</button>
 
@@ -295,7 +301,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
             "at","be","bg","hr","cy","cz","dk","ee","fi","fr","de","gr","hu","ie","it","lv","lt","lu","mt","nl","pl","pt","ro","sk","si","es","se","no","ch","gb","is"];
   var PER={hour:"hr",month:"month",year:"year",task:"task"};
   var PAGE=24;
-  var state={cat:"all",type:"all",from:"india",posted:"any",years:"any",visa:"any",sort:"featured",q:"",qToks:[]},jobs=[],shown=[],limit=PAGE,updated="";
+  var state={cat:"all",type:"all",from:"india",posted:"any",years:"any",visa:"any",sort:"featured",q:"",qToks:[],savedOnly:false},jobs=[],shown=[],limit=PAGE,updated="";
   var $=function(id){return document.getElementById(id)};
 
   function track(name,data){
@@ -303,6 +309,12 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
     try{if(window.gtag){var g=data||{};g.event_label=name;gtag("event",(String(name).split("/")[0]||"event"),g)}}catch(e){}
   }
   function slug(s){return String(s).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}
+  // ---------- save / bookmark jobs (per-device, localStorage) ----------
+  var curSaved={};
+  function savedList(){try{return JSON.parse(localStorage.getItem("kg_saved")||"[]")}catch(e){return []}}
+  function savedSet(){var a=savedList(),s={};for(var i=0;i<a.length;i++)s[a[i]]=1;return s}
+  function toggleSave(j){var a=savedList(),i=a.indexOf(j.link);if(i>-1)a.splice(i,1);else a.unshift(j.link);try{localStorage.setItem("kg_saved",JSON.stringify(a.slice(0,500)))}catch(e){}return i<0}
+  function updateSavedUI(){var t=$("savedTog");if(!t)return;var n=savedList().length,nb=$("savedN");if(nb)nb.textContent=n;t.hidden=(n===0&&!state.savedOnly);t.setAttribute("aria-pressed",String(!!state.savedOnly))}
   function payNum(s){var re=/([\d][\d,.]*)\s*([kKmM])?/g,str=String(s||""),mm,last=null;
     while((mm=re.exec(str))){if(mm[1])last=mm}
     if(!last)return 0;var n=parseFloat(last[1].replace(/,/g,""));if(isNaN(n))return 0;
@@ -421,6 +433,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
   function tieMoney(a,b){var p=topPay(b)-topPay(a),r=regionRank(a)-regionRank(b);return state.sort==="pay"?(p||r):(r||p)}
 
   function fits(j){
+    if(state.savedOnly&&!curSaved[j.link])return false;
     if(state.cat!=="all"&&j.category!==state.cat)return false;
     if(state.type!=="all"&&(j.type||"job")!==state.type)return false;
     // Region is a ranking lens, not a hide: ineligible roles stay visible but sort last (see eligTier).
@@ -467,6 +480,11 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
     a.appendChild(document.createTextNode("Apply free "));a.appendChild(el("span","arr","→"));
     a.addEventListener("click",function(){track("apply/"+slug(j.company)+"/"+slug(j.role),{title:j.company+" · "+j.role,company:j.company,role:j.role})});
     act.appendChild(a);
+    var sv=el("button","ghost save");sv.type="button";sv.setAttribute("aria-label","Save job");
+    var setSv=function(on){sv.setAttribute("aria-pressed",String(on));sv.textContent=on?"♥ Saved":"♡ Save"};
+    setSv(!!curSaved[j.link]);
+    sv.onclick=function(){var on=toggleSave(j);setSv(on);curSaved[j.link]=on?1:0;updateSavedUI();track((on?"save/":"unsave/")+slug(j.company)+"/"+slug(j.role),{title:(on?"save · ":"unsave · ")+j.company+" · "+j.role});if(state.savedOnly&&!on)render()};
+    act.appendChild(sv);
     var why=el("button","ghost","Why apply ▾");why.type="button";why.setAttribute("aria-expanded","false");
     why.onclick=function(){var open=why.getAttribute("aria-expanded")==="true";why.setAttribute("aria-expanded",String(!open));
       more.style.maxHeight=open?"0":more.scrollHeight+"px";why.textContent=open?"Why apply ▾":"Why apply ▴"};
@@ -495,6 +513,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
     limit+=PAGE;
   }
   function render(){
+    curSaved=savedSet();
     var base=jobs.filter(fits),close=false;
     base.forEach(function(j){j._et=eligTier(j,state.from)}); // 0 eligible · 1 not stated · 2 ineligible
     if(state.q){
@@ -514,10 +533,13 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
       });
     }
     var c=$("count");c.innerHTML="";c.appendChild(el("b",null,String(shown.length)));
-    c.appendChild(document.createTextNode((shown.length===1?" job":" jobs")+(close?" — showing close matches":"")));
+    c.appendChild(document.createTextNode((shown.length===1?" job":" jobs")+(close?" — showing close matches":"")+(state.savedOnly?" saved":"")));
+    updateSavedUI();
     var list=$("list");list.innerHTML="";limit=PAGE;
     if(!shown.length){var e=el("div","empty");
-      e.innerHTML='No jobs match that yet. Try another filter, or check back soon.<br/>Follow <a href="https://instagram.com/vamshi.indianabroad" target="_blank" rel="noopener">@vamshi.indianabroad</a> to get them first.';
+      e.innerHTML=state.savedOnly
+        ? 'No saved jobs yet. Tap <b style="color:var(--rose)">♡ Save</b> on any job to keep it here and apply later — your list stays on this device.'
+        : 'No jobs match that yet. Try another filter, or check back soon.<br/>Follow <a href="https://instagram.com/vamshi.indianabroad" target="_blank" rel="noopener">@vamshi.indianabroad</a> to get them first.';
       list.appendChild(e);$("more").hidden=true;return}
     page();
   }
@@ -595,6 +617,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
     $("fSort").onchange=function(){state.sort=this.value;render();track("filter/sort/"+this.value)};
     var t,tq;$("fQ").oninput=function(){var v=this.value;clearTimeout(t);t=setTimeout(function(){state.q=v.trim().toLowerCase();state.qToks=words(v);render()},150);
       clearTimeout(tq);tq=setTimeout(function(){var q=v.trim().toLowerCase();if(q.length>=2)track("search/"+slug(q).slice(0,48),{title:"search: "+q})},1500)};
+    $("savedTog").onclick=function(){state.savedOnly=!state.savedOnly;render();track("view/saved/"+(state.savedOnly?"on":"off"))};
     $("more").onclick=page;if(autoMore)autoMore.observe($("more"));
   }
   function paintState(msg){var l=$("list");if(l)l.innerHTML='<div class="empty">'+msg+'</div>';var m=$("more");if(m)m.hidden=true;}
