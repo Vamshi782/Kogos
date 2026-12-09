@@ -15,9 +15,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Hanken+Grotesk:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
-<!-- CLICK TRACKING: paste the GoatCounter line here once the account exists, e.g.
+<!-- CLICK TRACKING — GoatCounter (privacy-friendly, cookieless, no consent banner needed).
+     Goes live the moment the kogos.goatcounter.com site is registered; until then the
+     count beacon simply 404s (harmless). Auto-counts page views; Apply / Search / Share /
+     Partner / Filter taps are recorded as named events via track() below. -->
 <script data-goatcounter="https://kogos.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-Every Apply tap is then counted as an event named apply/<company>/<role>. -->
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 :root{
@@ -295,7 +297,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
 
   function track(name,data){
     try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:name,title:data&&data.title||name,event:true})}catch(e){}
-    try{if(window.gtag)gtag("event","job_apply",data||{})}catch(e){}
+    try{if(window.gtag){var g=data||{};g.event_label=name;gtag("event",(String(name).split("/")[0]||"event"),g)}}catch(e){}
   }
   function slug(s){return String(s).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}
   function payNum(s){var re=/([\d][\d,.]*)\s*([kKmM])?/g,str=String(s||""),mm,last=null;
@@ -517,7 +519,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
       if(t[0]!=="all"&&!n)return;
       var b=el("button","tchip");b.type="button";b.setAttribute("aria-pressed",String(state.type===t[0]));
       b.appendChild(el("b",null,t[1]+" · "+n));b.appendChild(el("span",null,t[2]));
-      b.onclick=function(){state.type=t[0];writeHash();renderTypes();render()};
+      b.onclick=function(){state.type=t[0];writeHash();renderTypes();render();track("filter/type/"+t[0])};
       box.appendChild(b);
     });
   }
@@ -576,13 +578,14 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
     var vt={};jobs.forEach(function(j){(j.visaTypes||[]).forEach(function(v){vt[v]=(vt[v]||0)+1})});
     var vk=Object.keys(vt).sort();if(vk.length){$("visaWrap").hidden=false;
       fill($("fVisa"),[["any","Any visa"]].concat(vk.map(function(v){return [v,v]})),state.visa,function(k){return k==="any"?jobs.filter(function(j){return (j.visaTypes||[]).length}).length:vt[k]})}
-    $("fYears").onchange=function(){state.years=this.value;writeHash();render()};
-    $("fVisa").onchange=function(){state.visa=this.value;render()};
-    $("fCat").onchange=function(){state.cat=this.value;writeHash();render()};
-    $("fFrom").onchange=function(){state.from=this.value;writeHash();render()};
-    $("fPosted").onchange=function(){state.posted=this.value;writeHash();render()};
-    $("fSort").onchange=function(){state.sort=this.value;render()};
-    var t;$("fQ").oninput=function(){var v=this.value;clearTimeout(t);t=setTimeout(function(){state.q=v.trim().toLowerCase();state.qToks=words(v);render()},150)};
+    $("fYears").onchange=function(){state.years=this.value;writeHash();render();track("filter/experience/"+this.value)};
+    $("fVisa").onchange=function(){state.visa=this.value;render();track("filter/visa/"+slug(this.value))};
+    $("fCat").onchange=function(){state.cat=this.value;writeHash();render();track("filter/field/"+this.value)};
+    $("fFrom").onchange=function(){state.from=this.value;writeHash();render();track("filter/apply-from/"+this.value)};
+    $("fPosted").onchange=function(){state.posted=this.value;writeHash();render();track("filter/posted/"+this.value)};
+    $("fSort").onchange=function(){state.sort=this.value;render();track("filter/sort/"+this.value)};
+    var t,tq;$("fQ").oninput=function(){var v=this.value;clearTimeout(t);t=setTimeout(function(){state.q=v.trim().toLowerCase();state.qToks=words(v);render()},150);
+      clearTimeout(tq);tq=setTimeout(function(){var q=v.trim().toLowerCase();if(q.length>=2)track("search/"+slug(q).slice(0,48),{title:"search: "+q})},1500)};
     $("more").onclick=page;if(autoMore)autoMore.observe($("more"));
   }
   function paintState(msg){var l=$("list");if(l)l.innerHTML='<div class="empty">'+msg+'</div>';var m=$("more");if(m)m.hidden=true;}
