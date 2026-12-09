@@ -990,6 +990,7 @@ select.ff{cursor:pointer}
 <nav id="nav">
   <span class="logo" onclick="go('home')">KO<b>G</b>OS</span>
   <div class="nav-links">
+    <a href="/jobs/" class="nav-cta" data-nav="jobs" style="margin-right:6px">Jobs</a>
     <a onclick="go('about')" data-nav="about">About</a>
     <a onclick="go('resources')" data-nav="resources">Free Guides</a>
     <a onclick="go('opportunities')" data-nav="opportunities">Opportunities</a>
@@ -1004,6 +1005,7 @@ select.ff{cursor:pointer}
   <div class="nav-ham" onclick="toggleMob()"><span></span><span></span><span></span></div>
 </nav>
 <div id="mob">
+  <a href="/jobs/" data-nav="jobs" style="color:#f6d27e;font-weight:700">Jobs — roles that pay in $ &amp; €</a>
   <a onclick="go('about');toggleMob()" data-nav="about">About</a>
   <a onclick="go('resources');toggleMob()" data-nav="resources">Free Guides</a>
   <a onclick="go('opportunities');toggleMob()" data-nav="opportunities">Opportunities</a>
@@ -1035,7 +1037,8 @@ select.ff{cursor:pointer}
       <h1 class="h1">Find Your<br/>Country.<em>Build Your Life.</em></h1>
       <p class="hp">Choosing where to live, study, or work abroad is one of the most important decisions of your life. We make sure you make it with clarity - not confusion.</p>
       <div class="hbtns">
-        <button class="btn bg btn-sig" onclick="document.getElementById('cgsec').scrollIntoView({behavior:'smooth'})">Explore Countries</button>
+        <button class="btn bg btn-sig" onclick="location.href='/jobs/'">Find Jobs that Pay in $ &amp; € →</button>
+        <button class="btn bo" onclick="document.getElementById('cgsec').scrollIntoView({behavior:'smooth'})">Explore Countries</button>
         <button class="btn bo" onclick="go('resources')">Browse Free Guides</button>
       </div>
       <div class="htrust"><span class="hstars">★★★★★</span> <b>43,700+</b> people already using our portal for career enhancement</div>
