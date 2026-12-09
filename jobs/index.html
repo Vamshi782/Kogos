@@ -209,7 +209,7 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
   <h1><span class="line"><span>Jobs that pay</span></span><span class="line"><span>in <span class="shimmer">dollars</span></span></span><span class="line"><span class="shimmer">&amp; euros</span></span></h1>
   <p class="sub">Everything for your career in one place: remote gigs, real jobs and visa-sponsored roles. Open it every day, pick your field and where you live, and apply in minutes.</p>
 
-  <div class="trust"><i>✓</i><div>100% free for job seekers. We never charge you anything. Apply free, get hired free.<small>Some employers and platforms pay KOGOS a small referral fee.</small></div></div>
+  <div class="trust"><i>✓</i><div>100% free for job seekers. You never pay us anything — apply free, get hired free.<small>Some employers and platforms pay KOGOS when you're hired, at no cost to you.</small></div></div>
 
   <div class="stats">
     <div class="stat"><b id="sJobs">0</b><small>Open jobs</small></div>
@@ -236,7 +236,7 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
         <select id="fYears"><option value="any">Any experience</option><option value="0">No experience (0–1 yr)</option><option value="2">2–4 years</option><option value="5">5–7 years</option><option value="8">8+ years</option></select></div>
       <div class="field sel" id="visaWrap" hidden><label for="fVisa">Visa type</label><select id="fVisa"></select></div>
       <div class="field sel"><label for="fSort">Sort by</label>
-        <select id="fSort"><option value="new">Newest first</option><option value="pay">Highest pay</option></select></div>
+        <select id="fSort"><option value="featured">Featured</option><option value="pay">Highest pay</option><option value="new">Newest first</option></select></div>
       <div class="field wide"><label for="fQ">Search</label><input id="fQ" type="search" placeholder="Role, skill, place or language — e.g. data analyst, pharmacist UK, hindi remote" autocomplete="off"/></div>
     </div>
   </div>
@@ -244,6 +244,11 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
   <p class="count" id="count"></p>
   <div class="list" id="list" aria-live="polite"></div>
   <button class="loadmore" id="more" type="button" hidden>Show more jobs</button>
+
+  <section class="picks" style="margin-top:36px">
+    <div class="picks-h"><h2>More remote AI-training work</h2><span style="font-size:12.5px;color:var(--muted)">Sign up once · get matched to projects</span></div>
+    <div class="prow" id="partners"></div>
+  </section>
 
   <div class="cta">
     <h2>Get new jobs first</h2>
@@ -262,14 +267,21 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
 setTimeout(function(){document.documentElement.classList.add("done")},1600);
 (function(){
   var CATS=[["all","All fields"],["pharma","Pharma QA/QC & Pharmacist"],["data","Data & Tech"],["engineering","Engineering"],["health","Healthcare"],["creative","Creative: video, photo, audio, language"],["hr","HR & Business"],["general","Other"]];
-  var TYPES=[["all","All work","Everything"],["gig","Gigs","Talk to AI, photos, videos"],["job","Jobs","Full-time & contract"],["visa","Visa-sponsored","Company says it sponsors"],["bounty","Big startup jobs","Top startups hiring"]];
+  var TYPES=[["all","All work","Everything"],["gig","Gigs","Talk to AI, photos, videos"],["job","Jobs","Full-time & contract"],["visa","Visa-sponsored","Company says it sponsors"]];
+  // General sign-up partners (not per-job). Add more as real links arrive:
+  // Turing, Simplify, Mindrift, hackajob, Alignerr. (Not Outlier.) Referral codes stay in the URL only.
+  var PARTNERS=[
+    {name:"Handshake AI",tag:"AI-training projects for experts",pay:"Paid hourly",
+     note:"Work on AI data & training tasks, paid by the hour. One sign-up, matched to projects.",
+     cta:"Join free →",link:"https://joinhandshake.com/move-program/referral?referralCode=C37FB7&utm_source=referral"}
+  ];
   var FROMS=[["any","Anywhere"],["india","India"],["usa","USA"],["europe","Europe"]];
   var WHO={india:"Open to people in India",usa:"For people in the USA",europe:"For people in Europe",anywhere:"Open worldwide",check:"See who can apply on the listing"};
   var EU=["austria","belgium","bulgaria","croatia","cyprus","czechia","czech republic","denmark","estonia","finland","france","germany","greece","hungary","ireland","italy","latvia","lithuania","luxembourg","malta","netherlands","poland","portugal","romania","slovakia","slovenia","spain","sweden","norway","switzerland","united kingdom","uk","iceland",
             "at","be","bg","hr","cy","cz","dk","ee","fi","fr","de","gr","hu","ie","it","lv","lt","lu","mt","nl","pl","pt","ro","sk","si","es","se","no","ch","gb","is"];
   var PER={hour:"hr",month:"month",year:"year",task:"task"};
   var PAGE=24;
-  var state={cat:"all",type:"all",from:"any",posted:"any",years:"any",visa:"any",sort:"new",q:"",qToks:[]},jobs=[],shown=[],limit=PAGE,updated="";
+  var state={cat:"all",type:"all",from:"any",posted:"any",years:"any",visa:"any",sort:"featured",q:"",qToks:[]},jobs=[],shown=[],limit=PAGE,updated="";
   var $=function(id){return document.getElementById(id)};
 
   function track(name,data){
@@ -279,6 +291,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
   function slug(s){return String(s).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}
   function topPay(j){var m=String(j.pay||"").match(/[\d,.]+/g);if(!m)return 0;var n=parseFloat(m[m.length-1].replace(/,/g,""));
     return j.payPeriod==="year"?n/2080:j.payPeriod==="month"?n/173:j.payPeriod==="task"?0:n}
+  function prio(j){var n=Number(j.priority);return isNaN(n)?0:n}
   function when(j){var t=Date.parse(j.posted||j.checked);return isNaN(t)?0:t}
   function d0(x){var t=Date.parse(x);return isNaN(t)?"":new Date(t).toLocaleDateString("en-US",{month:"short",day:"numeric",timeZone:"UTC"})}
   function ageDays(j){var t=when(j);return t?(Date.now()-t)/864e5:999}
@@ -426,10 +439,14 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
       base.forEach(function(j){var sc=0,mc=0;for(var i=0;i<nt;i++){var w=tokWeight(j,toks[i]);if(w>0){mc++;sc+=w}}if(mc>0){j._mc=mc;j._sc=sc;scored.push(j)}});
       var full=[];for(var i=0;i<scored.length;i++)if(scored[i]._mc===nt)full.push(scored[i]);
       var pool=full.length?full:scored;close=!full.length&&scored.length>0;
-      pool.sort(function(a,b){return (b._mc-a._mc)||(b._sc-a._sc)||tieMoney(a,b)||(when(b)-when(a))});
+      pool.sort(function(a,b){return (b._mc-a._mc)||(b._sc-a._sc)||(prio(b)-prio(a))||tieMoney(a,b)||(when(b)-when(a))});
       shown=pool;
     }else{
-      shown=base.sort(function(a,b){return state.sort==="pay"?topPay(b)-topPay(a):when(b)-when(a)});
+      shown=base.sort(function(a,b){
+        if(state.sort==="pay")return (topPay(b)-topPay(a))||(prio(b)-prio(a))||(when(b)-when(a));
+        if(state.sort==="new")return (when(b)-when(a))||(prio(b)-prio(a));
+        return (prio(b)-prio(a))||(topPay(b)-topPay(a))||(when(b)-when(a)); // featured (default)
+      });
     }
     var c=$("count");c.innerHTML="";c.appendChild(el("b",null,String(shown.length)));
     c.appendChild(document.createTextNode((shown.length===1?" job":" jobs")+(close?" — showing close matches":"")));
@@ -471,7 +488,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
   function picks(){
     var open=jobs.filter(function(j){return canApply(j,"india")&&j.whoCanApply!=="check"&&langOk(j)&&ageDays(j)<=7&&topPay(j)>0});
     if(open.length<3)open=jobs.filter(function(j){return canApply(j,"india")&&j.whoCanApply!=="check"&&langOk(j)&&topPay(j)>0});
-    open.sort(function(a,b){var d=Math.round(topPay(b)/10)-Math.round(topPay(a)/10);return d||((b.bounty?1:0)-(a.bounty?1:0))||(when(b)-when(a))});
+    open.sort(function(a,b){return (prio(b)-prio(a))||(topPay(b)-topPay(a))||(when(b)-when(a))});
     var seen={},cat={},top=[];open.forEach(function(j){var k=(j.employer||j.company)+"|"+j.role,c=j.category||"x";if(!seen[k]&&(cat[c]||0)<2&&top.length<8){seen[k]=1;cat[c]=(cat[c]||0)+1;top.push(j)}});
     if(!top.some(function(j){return j.languageReq})){var il=jobs.filter(function(j){return j.languageReq&&INDIC.test(j.languageReq)&&canApply(j,"india")&&topPay(j)>0}).sort(function(a,b){var r=function(j){return /telugu/i.test(j.languageReq)?2:/hindi/i.test(j.languageReq)?1:0};return (topPay(b)-topPay(a))||(r(b)-r(a))})[0];if(il){if(top.length>=8)top.pop();top.splice(Math.min(2,top.length),0,il)}}
     if(!top.length)return;var row=$("prow");row.innerHTML="";
@@ -482,6 +499,21 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
       a.addEventListener("click",function(){track("apply/"+slug(j.company)+"/"+slug(j.role),{title:"pick · "+j.company+" · "+j.role})});
       row.appendChild(a)});
     $("picks").hidden=false;
+  }
+  function renderPartners(){
+    var row=$("partners");if(!row)return;var sec=row.parentNode;
+    if(!PARTNERS.length){if(sec)sec.hidden=true;return}
+    row.innerHTML="";
+    PARTNERS.forEach(function(p){
+      var a=el("a","pick");a.href=p.link;a.target="_blank";a.rel="noopener sponsored";
+      a.appendChild(el("span","pc",p.name));
+      a.appendChild(el("span","pr",p.tag));
+      var pp=el("span","pp",p.pay);pp.style.fontSize="18px";a.appendChild(pp);
+      if(p.note)a.appendChild(el("span","pn",p.note));
+      a.appendChild(el("span","pa",p.cta||"Sign up free →"));
+      a.addEventListener("click",function(){track("partner/"+slug(p.name),{title:"partner "+p.name})});
+      row.appendChild(a);
+    });
   }
   function wire(){
     var counts=function(k){return jobs.filter(function(j){return k==="all"||j.category===k}).length};
@@ -499,7 +531,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
     var t;$("fQ").oninput=function(){var v=this.value;clearTimeout(t);t=setTimeout(function(){state.q=v.trim().toLowerCase();state.qToks=words(v);render()},150)};
     $("more").onclick=page;if(autoMore)autoMore.observe($("more"));
   }
-  readHash();
+  readHash();renderPartners();
   fetch("jobs.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){
     jobs=(d.jobs||[]).filter(function(j){return j&&j.link&&j.role});jobs.forEach(buildIx);updated=d.updated||"";wire();renderTypes();hero();picks();render();
   }).catch(function(){$("list").innerHTML='<div class="empty">Jobs could not load. Please refresh.</div>'});
