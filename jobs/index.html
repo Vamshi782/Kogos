@@ -237,7 +237,7 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
       <div class="field sel" id="visaWrap" hidden><label for="fVisa">Visa type</label><select id="fVisa"></select></div>
       <div class="field sel"><label for="fSort">Sort by</label>
         <select id="fSort"><option value="new">Newest first</option><option value="pay">Highest pay</option></select></div>
-      <div class="field wide"><label for="fQ">Search</label><input id="fQ" type="search" placeholder="Skill, tool, role or company (e.g. SQL, GMP, Telugu)" autocomplete="off"/></div>
+      <div class="field wide"><label for="fQ">Search</label><input id="fQ" type="search" placeholder="Role, skill, place or language — e.g. data analyst, pharmacist UK, hindi remote" autocomplete="off"/></div>
     </div>
   </div>
 
@@ -269,7 +269,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
             "at","be","bg","hr","cy","cz","dk","ee","fi","fr","de","gr","hu","ie","it","lv","lt","lu","mt","nl","pl","pt","ro","sk","si","es","se","no","ch","gb","is"];
   var PER={hour:"hr",month:"month",year:"year",task:"task"};
   var PAGE=24;
-  var state={cat:"all",type:"all",from:"any",posted:"any",years:"any",visa:"any",sort:"new",q:""},jobs=[],shown=[],limit=PAGE,updated="";
+  var state={cat:"all",type:"all",from:"any",posted:"any",years:"any",visa:"any",sort:"new",q:"",qToks:[]},jobs=[],shown=[],limit=PAGE,updated="";
   var $=function(id){return document.getElementById(id)};
 
   function track(name,data){
@@ -315,6 +315,37 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
       o.textContent=it[1]+(counts?" ("+counts(it[0])+")":"");if(it[0]===val)o.selected=true;sel.appendChild(o)});
     if(!sel.value){sel.selectedIndex=0}
   }
+  // ---------- smart search: multi-field, typo/plural tolerant, relevance-ranked ----------
+  // Each word in the query can match any field, in any order (role, company, keywords,
+  // needs, where, who-can-apply, language, visa). We score every job by how many words
+  // hit and how important the field is (role > company/keywords > needs/where/category),
+  // then rank best-first. If nothing matches every word we fall back to the closest
+  // partial matches instead of a dead end.
+  function norm(s){return String(s==null?"":s).toLowerCase().replace(/[^a-z0-9+#]+/g," ").trim()}
+  function words(s){var a=norm(s).split(/\s+/),o=[];for(var i=0;i<a.length;i++)if(a[i])o.push(a[i]);return o}
+  function stem(w){var sf=["ing","ers","er","ed","es","s"];for(var i=0;i<sf.length;i++){var s=sf[i];if(w.length>s.length+2&&w.slice(-s.length)===s){w=w.slice(0,-s.length);break}}if(w.length>3&&w.charAt(w.length-1)==="e")w=w.slice(0,-1);return w}
+  function wordObj(s){var a=s.split(" "),stems={},list=[],seen={};for(var i=0;i<a.length;i++){var w=a[i];if(!w)continue;if(!seen[w]){seen[w]=1;list.push(w)}stems[stem(w)]=1}return {list:list,stems:stems}}
+  function lev1(a,b){if(a===b)return true;var la=a.length,lb=b.length;if(Math.abs(la-lb)>1)return false;var i,d=0;
+    if(la===lb){for(i=0;i<la;i++){if(a.charAt(i)!==b.charAt(i)&&++d>1)return false}return d===1}
+    if(la>lb){var t=a;a=b;b=t;t=la;la=lb;lb=t}i=0;var j=0;while(i<la&&j<lb){if(a.charAt(i)===b.charAt(j)){i++;j++}else{if(++d>1)return false;j++}}return true}
+  function buildIx(j){
+    var role=norm(j.role);
+    var t2=[norm(j.company),norm(j.employer),norm(j.languageReq),norm(j.type)].join(" ")+" "+(j.keywords||[]).map(norm).join(" ");
+    var visa=(j.type==="visa"||j.visa==="sponsors"||(j.visaTypes&&j.visaTypes.length))?" visa sponsorship sponsor sponsored":"";
+    var who=Array.isArray(j.whoCanApply)?j.whoCanApply.join(" "):j.whoCanApply;
+    var t3=[norm(j.needs),norm(j.where),norm(who),norm(j.category)].join(" ")+visa;
+    j._ix=[[role,6],[t2,3],[t3,1]];j._iw=[wordObj(role),wordObj(t2),wordObj(t3)];
+  }
+  function tokWeight(j,tok){var st=stem(tok),best=0,ix=j._ix,iw=j._iw;
+    for(var t=0;t<3;t++){var wt=ix[t][1];if(wt<=best)continue;
+      if(ix[t][0].indexOf(tok)>-1){best=wt;continue}
+      if(iw[t].stems[st]){best=wt;continue}
+      if(tok.length>=4){var l=iw[t].list;for(var k=0;k<l.length;k++){if(lev1(tok,l[k])){best=wt;break}}}
+    }return best}
+  function regionRank(j){var w=Array.isArray(j.whoCanApply)?j.whoCanApply.join(" ").toLowerCase():String(j.whoCanApply||"").toLowerCase();
+    return (w.indexOf("anywhere")>-1||w.indexOf("worldwide")>-1||w.indexOf("india")>-1)?0:1}
+  function tieMoney(a,b){var p=topPay(b)-topPay(a),r=regionRank(a)-regionRank(b);return state.sort==="pay"?(p||r):(r||p)}
+
   function fits(j){
     if(state.cat!=="all"&&j.category!==state.cat)return false;
     if(state.type!=="all"&&(j.type||"job")!==state.type)return false;
@@ -323,8 +354,6 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
     if(state.years!=="any"){var y=Number(j.years);if(isNaN(y)||j.years===""||j.years==null)return false;
       var lo=Number(state.years),hi={0:1,2:4,5:7,8:99}[lo];if(y<lo&&!(lo===0)||y>hi)return false}
     if(state.visa!=="any"&&(j.visaTypes||[]).indexOf(state.visa)<0)return false;
-    if(state.q){var hay=(j.company+" "+(j.employer||"")+" "+j.role+" "+(j.needs||"")+" "+(j.keywords||[]).join(" ")+" "+(j.languageReq||"")).toLowerCase();
-      if(!state.q.split(/\s+/).every(function(w){return hay.indexOf(w)>-1}))return false}
     return true;
   }
   function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=String(text).replace(/\s*\u2014\s*/g,": ");return e}
@@ -391,8 +420,19 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
     limit+=PAGE;
   }
   function render(){
-    shown=jobs.filter(fits).sort(function(a,b){return state.sort==="pay"?topPay(b)-topPay(a):when(b)-when(a)});
-    var c=$("count");c.innerHTML="";c.appendChild(el("b",null,String(shown.length)));c.appendChild(document.createTextNode(shown.length===1?" job":" jobs"));
+    var base=jobs.filter(fits),close=false;
+    if(state.q){
+      var toks=state.qToks||[],nt=toks.length,scored=[];
+      base.forEach(function(j){var sc=0,mc=0;for(var i=0;i<nt;i++){var w=tokWeight(j,toks[i]);if(w>0){mc++;sc+=w}}if(mc>0){j._mc=mc;j._sc=sc;scored.push(j)}});
+      var full=[];for(var i=0;i<scored.length;i++)if(scored[i]._mc===nt)full.push(scored[i]);
+      var pool=full.length?full:scored;close=!full.length&&scored.length>0;
+      pool.sort(function(a,b){return (b._mc-a._mc)||(b._sc-a._sc)||tieMoney(a,b)||(when(b)-when(a))});
+      shown=pool;
+    }else{
+      shown=base.sort(function(a,b){return state.sort==="pay"?topPay(b)-topPay(a):when(b)-when(a)});
+    }
+    var c=$("count");c.innerHTML="";c.appendChild(el("b",null,String(shown.length)));
+    c.appendChild(document.createTextNode((shown.length===1?" job":" jobs")+(close?" — showing close matches":"")));
     var list=$("list");list.innerHTML="";limit=PAGE;
     if(!shown.length){var e=el("div","empty");
       e.innerHTML='No jobs match that yet. Try another filter, or check back soon.<br/>Follow <a href="https://instagram.com/vamshi.indianabroad" target="_blank" rel="noopener">@vamshi.indianabroad</a> to get them first.';
@@ -456,12 +496,12 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
     $("fFrom").onchange=function(){state.from=this.value;writeHash();render()};
     $("fPosted").onchange=function(){state.posted=this.value;writeHash();render()};
     $("fSort").onchange=function(){state.sort=this.value;render()};
-    var t;$("fQ").oninput=function(){var v=this.value;clearTimeout(t);t=setTimeout(function(){state.q=v.trim().toLowerCase();render()},150)};
+    var t;$("fQ").oninput=function(){var v=this.value;clearTimeout(t);t=setTimeout(function(){state.q=v.trim().toLowerCase();state.qToks=words(v);render()},150)};
     $("more").onclick=page;if(autoMore)autoMore.observe($("more"));
   }
   readHash();
   fetch("jobs.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){
-    jobs=(d.jobs||[]).filter(function(j){return j&&j.link&&j.role});updated=d.updated||"";wire();renderTypes();hero();picks();render();
+    jobs=(d.jobs||[]).filter(function(j){return j&&j.link&&j.role});jobs.forEach(buildIx);updated=d.updated||"";wire();renderTypes();hero();picks();render();
   }).catch(function(){$("list").innerHTML='<div class="empty">Jobs could not load. Please refresh.</div>'});
 })();
 </script>
