@@ -118,8 +118,8 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
 .mono{width:26px;height:26px;border-radius:7px;display:grid;place-items:center;background:rgba(224,138,51,.12);color:var(--teal);font-weight:600;font-size:12px}
 .hot{font-size:10px;letter-spacing:1px;color:#0b0907;background:var(--green);border-radius:4px;padding:2px 6px}
 .role{font-size:19px;font-weight:600;color:var(--white);line-height:1.3}
-.pay{text-align:right;flex-shrink:0}
-.pay b{display:block;font-family:var(--serif);font-size:34px;font-weight:700;color:var(--gold);line-height:.95}
+.pay{text-align:right;flex-shrink:1;min-width:0;max-width:46%}
+.pay b{display:block;font-family:var(--serif);font-size:34px;font-weight:700;color:var(--gold);line-height:.95;overflow-wrap:anywhere;word-break:break-word}
 .pay b.seelist{font-size:16px;font-family:var(--sans);color:var(--text);font-weight:600}
 .pay small{font-family:var(--mono);font-size:10.5px;color:var(--muted)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
@@ -253,7 +253,7 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
   <button class="loadmore" id="more" type="button" hidden>Show more jobs</button>
 
   <section class="picks" style="margin-top:36px">
-    <div class="picks-h"><h2>More remote AI-training work</h2><span style="font-size:12.5px;color:var(--muted)">Sign up once · get matched to projects</span></div>
+    <div class="picks-h"><h2>More ways to get matched &amp; hired</h2><span style="font-size:12.5px;color:var(--muted)">One free sign-up each · they bring the jobs to you</span></div>
     <div class="prow" id="partners"></div>
   </section>
 
@@ -284,7 +284,10 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
      cta:"Join free →",link:"https://joinhandshake.com/move-program/referral?referralCode=C37FB7&utm_source=referral"},
     {name:"Standout",tag:"Get introduced to startup founders",pay:"US / EU startups",
      note:"A free AI talent agent that finds startup roles and intros you to founders. Best for experienced tech, product & GTM.",
-     cta:"Get represented free →",link:"https://standout.work/?intro=864DF638"}
+     cta:"Get represented free →",link:"https://standout.work/?intro=864DF638"},
+    {name:"hackajob",tag:"UK, US & India tech jobs find you",pay:"Engineering · data · product",
+     note:"Build one profile and get matched to vetted tech roles — companies apply to you. Rewards for UK, US and India.",
+     cta:"Create free profile →",link:"https://refer.hackajob.com/r/vamshi-ryfs"}
   ];
   var FROMS=[["india","India"],["usa","USA"],["europe","Europe"],["any","Anywhere (show all)"]];
   var WHO={india:"Open to people in India",usa:"For people in the USA",europe:"For people in Europe",anywhere:"Open worldwide",check:"See who can apply on the listing"};
@@ -310,6 +313,12 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
     if(p==="year")return v>900000;if(p==="month")return v>80000;if(p==="hour")return v>1000;return v>2000000}
   function topPay(j){if(badPay(j))return 0;var m=String(j.pay||"").match(/[\d,.]+/g);if(!m)return 0;var n=parseFloat(m[m.length-1].replace(/,/g,""));
     return j.payPeriod==="year"?n/2080:j.payPeriod==="month"?n/173:j.payPeriod==="task"?0:n}
+  // Compact pay for display only (raw j.pay still drives sorting/guards). Prevents
+  // long GBP/EUR ranges overflowing narrow cards: "£41,957–£58,787" -> "£42K–£59K".
+  function fmtPay(s){return String(s==null?"":s).replace(/\d[\d,]*\.?\d*/g,function(m){
+    var n=parseFloat(m.replace(/,/g,""));if(isNaN(n))return m;
+    if(n>=1e6)return String(Math.round(n/1e5)/10).replace(/\.0$/,"")+"M";
+    if(n>=1e4)return Math.round(n/1e3)+"K";return m})}
   function prio(j){var n=Number(j.priority);return isNaN(n)?0:n}
   function when(j){var t=Date.parse(j.posted||j.checked);return isNaN(t)?0:t}
   function d0(x){var t=Date.parse(x);return isNaN(t)?"":new Date(t).toLocaleDateString("en-US",{month:"short",day:"numeric",timeZone:"UTC"})}
@@ -432,7 +441,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
     var age=ageDays(j);if(age<1)co.appendChild(el("span","hot just","JUST POSTED"));else if(age<=3)co.appendChild(el("span","hot","NEW"));
     left.appendChild(co);left.appendChild(el("div","role",j.role));
     var pay=el("div","pay"),showPay=j.pay&&!badPay(j);
-    if(showPay){pay.appendChild(el("b",null,j.pay));pay.appendChild(el("small",null,(j.currency||"USD")+" / "+(PER[j.payPeriod]||j.payPeriod||"hr")));}
+    if(showPay){pay.appendChild(el("b",null,fmtPay(j.pay)));pay.appendChild(el("small",null,(j.currency||"USD")+" / "+(PER[j.payPeriod]||j.payPeriod||"hr")));}
     else{pay.appendChild(el("b","seelist","See listing"));}
     top.appendChild(left);top.appendChild(pay);d.appendChild(top);
 
@@ -536,7 +545,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
     
     var esc=function(s){return String(s).replace(/[<>&"]/g,function(c){return {"<":"&lt;",">":"&gt;","&":"&amp;",'"':"&quot;"}[c]})};
     var picks=jobs.slice().sort(function(a,b){return when(b)-when(a)}).slice(0,20);
-    var items=picks.map(function(j){return "<span>"+esc(j.company)+" · "+esc(String(j.role).split(/[,(]/)[0].trim())+((j.pay&&!badPay(j))?" · <b>"+esc(j.pay)+"/"+esc(PER[j.payPeriod]||j.payPeriod||"hr")+"</b>":"")+"</span>"});
+    var items=picks.map(function(j){return "<span>"+esc(j.company)+" · "+esc(String(j.role).split(/[,(]/)[0].trim())+((j.pay&&!badPay(j))?" · <b>"+esc(fmtPay(j.pay))+"/"+esc(PER[j.payPeriod]||j.payPeriod||"hr")+"</b>":"")+"</span>"});
     $("track").innerHTML=items.concat(items).join("");
   }
   var INDIC=/hindi|telugu|tamil|kannada|malayalam|marathi|gujarati|punjabi|bengali|bangla|urdu|odia|oriya|assamese|indian english|india/i;
@@ -550,7 +559,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
     if(!top.length)return;var row=$("prow");row.innerHTML="";
     top.forEach(function(j){var a=el("a","pick");a.href=j.link;a.target="_blank";a.rel="noopener sponsored";
       a.appendChild(el("span","pc",j.employer||j.company));a.appendChild(el("span","pr",j.role));
-      a.appendChild(el("span","pp",(j.pay&&!badPay(j))?(j.pay+"/"+(PER[j.payPeriod]||j.payPeriod||"hr")):"See listing"));
+      a.appendChild(el("span","pp",(j.pay&&!badPay(j))?(fmtPay(j.pay)+"/"+(PER[j.payPeriod]||j.payPeriod||"hr")):"See listing"));
       a.appendChild(el("span","pw",eligBadge(j)[0]));if(j.needs)a.appendChild(el("span","pn",j.needs.length>70?j.needs.slice(0,68)+"…":j.needs));a.appendChild(el("span","pa","Apply free →"));
       a.addEventListener("click",function(){track("apply/"+slug(j.company)+"/"+slug(j.role),{title:"pick · "+j.company+" · "+j.role})});
       row.appendChild(a)});
