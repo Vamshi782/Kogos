@@ -123,6 +123,10 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
 .tag{font-size:12px;border-radius:6px;padding:5px 9px;background:var(--s1);border:1px solid var(--ring)}
 .tag.ok{color:var(--green);border-color:rgba(92,191,138,.35)}
 .tag.warn{color:#d1ab55;border-color:rgba(237,186,84,.25)}
+.tag.elig{font-weight:700;font-size:12.5px;padding:6px 11px;border-width:1.5px}
+.tag.elig.ok{color:var(--green);border-color:rgba(92,191,138,.55);background:rgba(92,191,138,.12)}
+.tag.elig.warn{color:var(--gold2);border-color:rgba(237,186,84,.5);background:rgba(237,186,84,.12)}
+.tag.elig.na{color:var(--text);border-color:var(--ring2);background:var(--s1)}
 .needs{font-size:13.5px;line-height:1.5;margin:-4px 0 14px}
 .needs b{color:var(--white);font-weight:600}
 .more{overflow:hidden;max-height:0;transition:max-height .45s var(--ease)}
@@ -229,7 +233,7 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
   <div class="bar">
     <div class="bar-in">
       <div class="field sel"><label for="fCat">Your field</label><select id="fCat"></select></div>
-      <div class="field sel"><label for="fFrom">You live in</label><select id="fFrom"></select></div>
+      <div class="field sel"><label for="fFrom">Roles I can apply from</label><select id="fFrom"></select></div>
       <div class="field sel"><label for="fPosted">Posted</label>
         <select id="fPosted"><option value="any">Any time</option><option value="1">Last 24 hours</option><option value="3">Last 3 days</option><option value="7">Last 7 days</option></select></div>
       <div class="field sel"><label for="fYears">Experience</label>
@@ -273,15 +277,18 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
   var PARTNERS=[
     {name:"Handshake AI",tag:"AI-training projects for experts",pay:"Paid hourly",
      note:"Work on AI data & training tasks, paid by the hour. One sign-up, matched to projects.",
-     cta:"Join free →",link:"https://joinhandshake.com/move-program/referral?referralCode=C37FB7&utm_source=referral"}
+     cta:"Join free →",link:"https://joinhandshake.com/move-program/referral?referralCode=C37FB7&utm_source=referral"},
+    {name:"Standout",tag:"Get introduced to startup founders",pay:"US / EU startups",
+     note:"A free AI talent agent that finds startup roles and intros you to founders. Best for experienced tech, product & GTM.",
+     cta:"Get represented free →",link:"https://standout.work/?intro=864DF638"}
   ];
-  var FROMS=[["any","Anywhere"],["india","India"],["usa","USA"],["europe","Europe"]];
+  var FROMS=[["india","India"],["usa","USA"],["europe","Europe"],["any","Anywhere (show all)"]];
   var WHO={india:"Open to people in India",usa:"For people in the USA",europe:"For people in Europe",anywhere:"Open worldwide",check:"See who can apply on the listing"};
   var EU=["austria","belgium","bulgaria","croatia","cyprus","czechia","czech republic","denmark","estonia","finland","france","germany","greece","hungary","ireland","italy","latvia","lithuania","luxembourg","malta","netherlands","poland","portugal","romania","slovakia","slovenia","spain","sweden","norway","switzerland","united kingdom","uk","iceland",
             "at","be","bg","hr","cy","cz","dk","ee","fi","fr","de","gr","hu","ie","it","lv","lt","lu","mt","nl","pl","pt","ro","sk","si","es","se","no","ch","gb","is"];
   var PER={hour:"hr",month:"month",year:"year",task:"task"};
   var PAGE=24;
-  var state={cat:"all",type:"all",from:"any",posted:"any",years:"any",visa:"any",sort:"featured",q:"",qToks:[]},jobs=[],shown=[],limit=PAGE,updated="";
+  var state={cat:"all",type:"all",from:"india",posted:"any",years:"any",visa:"any",sort:"featured",q:"",qToks:[]},jobs=[],shown=[],limit=PAGE,updated="";
   var $=function(id){return document.getElementById(id)};
 
   function track(name,data){
@@ -310,6 +317,39 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
       if(w.length<=3)return [(india?"Open to India":"Open in")+(india&&w.length===1?"":(india?" + ":" ")+w.filter(function(c){return !/^(india|in)$/i.test(c)}).join(", ")),"ok"];
       return [(india?"Open to India + ":"Open in ")+(india?w.length-1:w.length)+" countries","ok"]}
     return [WHO[w]||WHO.check,w==="check"||!w?"warn":"ok"];
+  }
+  // ---------- eligibility badge + ranking tier (driven by whoCanApply) ----------
+  var CO={us:["🇺🇸","US"],usa:["🇺🇸","US"],"united states":["🇺🇸","US"],uk:["🇬🇧","UK"],"united kingdom":["🇬🇧","UK"],gb:["🇬🇧","UK"],germany:["🇩🇪","Germany"],de:["🇩🇪","Germany"],france:["🇫🇷","France"],fr:["🇫🇷","France"],"south korea":["🇰🇷","South Korea"],canada:["🇨🇦","Canada"],ca:["🇨🇦","Canada"],japan:["🇯🇵","Japan"],spain:["🇪🇸","Spain"],switzerland:["🇨🇭","Switzerland"],ireland:["🇮🇪","Ireland"],australia:["🇦🇺","Australia"],india:["🇮🇳","India"],"in":["🇮🇳","India"],mexico:["🇲🇽","Mexico"],belgium:["🇧🇪","Belgium"],portugal:["🇵🇹","Portugal"],singapore:["🇸🇬","Singapore"],brazil:["🇧🇷","Brazil"],denmark:["🇩🇰","Denmark"],finland:["🇫🇮","Finland"],netherlands:["🇳🇱","Netherlands"],norway:["🇳🇴","Norway"],sweden:["🇸🇪","Sweden"],"south africa":["🇿🇦","South Africa"]};
+  function coName(c){c=String(c).toLowerCase().trim();if(CO[c])return CO[c];return ["",c.replace(/\b\w/g,function(m){return m.toUpperCase()})]}
+  function eligBadge(j){
+    var w=j.whoCanApply,arr=Array.isArray(w)?w.slice():(w==null?[]:[String(w)]);
+    var l=arr.map(function(x){return String(x).toLowerCase().trim()});
+    if(l.indexOf("anywhere")>-1||l.indexOf("worldwide")>-1)return ["🌍 Open worldwide","elig ok"];
+    var cs=[];for(var i=0;i<l.length;i++){var c=l[i];if(c&&c!=="anywhere"&&c!=="worldwide")cs.push(c)}
+    if(!cs.length||(cs.length===1&&(cs[0]==="check"||cs[0]==="see listing")))return ["Country not stated: check before applying","elig na"];
+    if(cs.length===1&&cs[0]==="europe")return ["🇪🇺 Europe only","elig warn"];
+    if(cs.length===1){
+      if(cs[0]==="us"||cs[0]==="usa"||cs[0]==="united states")return ["🇺🇸 US residents only","elig warn"];
+      var m=coName(cs[0]);return [(m[0]?m[0]+" ":"")+m[1]+" only","elig warn"];
+    }
+    var names=cs.map(function(c){return c==="europe"?"Europe":coName(c)[1]});
+    return ["Open to: "+names.join(", "),"elig warn"];
+  }
+  function regionMatch(l,from){
+    if(from==="india")return l.indexOf("india")>-1||l.indexOf("in")>-1;
+    if(from==="usa")return l.indexOf("us")>-1||l.indexOf("usa")>-1||l.indexOf("united states")>-1;
+    if(from==="europe")return l.indexOf("europe")>-1||l.some(function(c){return EU.indexOf(c)>-1});
+    return false;
+  }
+  // 0 = eligible (anywhere/worldwide or your region) · 1 = country not stated · 2 = clearly ineligible
+  function eligTier(j,from){
+    var w=j.whoCanApply,arr=Array.isArray(w)?w:(w==null?[]:[String(w)]);
+    var l=arr.map(function(x){return String(x).toLowerCase().trim()});
+    if(l.indexOf("anywhere")>-1||l.indexOf("worldwide")>-1)return 0;
+    var cs=l.filter(function(c){return c&&c!=="anywhere"&&c!=="worldwide"});
+    if(!cs.length||(cs.length===1&&(cs[0]==="check"||cs[0]==="see listing")))return 1;
+    if(from==="any")return 0;
+    return regionMatch(cs,from)?0:2;
   }
 
   function readHash(){
@@ -362,7 +402,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
   function fits(j){
     if(state.cat!=="all"&&j.category!==state.cat)return false;
     if(state.type!=="all"&&(j.type||"job")!==state.type)return false;
-    if(!canApply(j,state.from))return false;
+    // Region is a ranking lens, not a hide: ineligible roles stay visible but sort last (see eligTier).
     if(state.posted!=="any"&&ageDays(j)>Number(state.posted))return false;
     if(state.years!=="any"){var y=Number(j.years);if(isNaN(y)||j.years===""||j.years==null)return false;
       var lo=Number(state.years),hi={0:1,2:4,5:7,8:99}[lo];if(y<lo&&!(lo===0)||y>hi)return false}
@@ -385,7 +425,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
 
     var tags=el("div","tags");
     if(j.where)tags.appendChild(el("span","tag",j.where));
-    var wt=whoText(j);tags.appendChild(el("span","tag "+wt[1],wt[0]));
+    var eb=eligBadge(j);tags.appendChild(el("span","tag "+eb[1],eb[0]));
     if(j.years===0)tags.appendChild(el("span","tag ok","No experience needed"));else if(j.years>0)tags.appendChild(el("span","tag",j.years+"+ years"));
     if(j.languageReq)tags.appendChild(el("span","tag"+(INDIC.test(j.languageReq)?" ok":""),"Language: "+j.languageReq));
     if(j.commitment)tags.appendChild(el("span","tag",j.commitment.charAt(0).toUpperCase()+j.commitment.slice(1)));
@@ -434,18 +474,21 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
   }
   function render(){
     var base=jobs.filter(fits),close=false;
+    base.forEach(function(j){j._et=eligTier(j,state.from)}); // 0 eligible · 1 not stated · 2 ineligible
     if(state.q){
       var toks=state.qToks||[],nt=toks.length,scored=[];
       base.forEach(function(j){var sc=0,mc=0;for(var i=0;i<nt;i++){var w=tokWeight(j,toks[i]);if(w>0){mc++;sc+=w}}if(mc>0){j._mc=mc;j._sc=sc;scored.push(j)}});
       var full=[];for(var i=0;i<scored.length;i++)if(scored[i]._mc===nt)full.push(scored[i]);
       var pool=full.length?full:scored;close=!full.length&&scored.length>0;
-      pool.sort(function(a,b){return (b._mc-a._mc)||(b._sc-a._sc)||(prio(b)-prio(a))||tieMoney(a,b)||(when(b)-when(a))});
+      // relevance first, then eligibility, then priority, then pay
+      pool.sort(function(a,b){return (b._mc-a._mc)||(b._sc-a._sc)||(a._et-b._et)||(prio(b)-prio(a))||tieMoney(a,b)||(when(b)-when(a))});
       shown=pool;
     }else{
       shown=base.sort(function(a,b){
-        if(state.sort==="pay")return (topPay(b)-topPay(a))||(prio(b)-prio(a))||(when(b)-when(a));
-        if(state.sort==="new")return (when(b)-when(a))||(prio(b)-prio(a));
-        return (prio(b)-prio(a))||(regionRank(a)-regionRank(b))||(topPay(b)-topPay(a))||(when(b)-when(a)); // featured: payout first, then region-fit, then pay
+        if(state.sort==="pay")return (topPay(b)-topPay(a))||(a._et-b._et)||(prio(b)-prio(a))||(when(b)-when(a));
+        if(state.sort==="new")return (when(b)-when(a))||(a._et-b._et)||(prio(b)-prio(a));
+        // featured (default): eligible-from-your-region first, then priority, then pay
+        return (a._et-b._et)||(prio(b)-prio(a))||(topPay(b)-topPay(a))||(when(b)-when(a));
       });
     }
     var c=$("count");c.innerHTML="";c.appendChild(el("b",null,String(shown.length)));
@@ -495,7 +538,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
     top.forEach(function(j){var a=el("a","pick");a.href=j.link;a.target="_blank";a.rel="noopener sponsored";
       a.appendChild(el("span","pc",j.employer||j.company));a.appendChild(el("span","pr",j.role));
       a.appendChild(el("span","pp",(j.pay||"")+(j.pay?"/"+(PER[j.payPeriod]||j.payPeriod||"hr"):"")));
-      a.appendChild(el("span","pw",whoText(j)[0]));if(j.needs)a.appendChild(el("span","pn",j.needs.length>70?j.needs.slice(0,68)+"…":j.needs));a.appendChild(el("span","pa","Apply free →"));
+      a.appendChild(el("span","pw",eligBadge(j)[0]));if(j.needs)a.appendChild(el("span","pn",j.needs.length>70?j.needs.slice(0,68)+"…":j.needs));a.appendChild(el("span","pa","Apply free →"));
       a.addEventListener("click",function(){track("apply/"+slug(j.company)+"/"+slug(j.role),{title:"pick · "+j.company+" · "+j.role})});
       row.appendChild(a)});
     $("picks").hidden=false;
