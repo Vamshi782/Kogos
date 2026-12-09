@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:49-06:00",
+ "updated": "2026-12-08T22:17-06:00",
  "jobs": [
   {
    "company": "micro1",
@@ -8583,8 +8583,8 @@
     "expert",
     "latam"
    ],
-   "languageReq": "Spanish (LATAM)",
-   "priority": 58
+   "priority": 58,
+   "languageReq": "Spanish (LATAM)"
   },
   {
    "company": "micro1",
@@ -20694,6 +20694,3910 @@
     "Role"
    ],
    "priority": 80
+  },
+  {
+   "company": "DocuSign",
+   "role": "Account Executive, Enterprise (Healthcare & Life Sciences)",
+   "category": "health",
+   "type": "job",
+   "pay": "$145K–$280K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "8+ years of direct enterprise-level software sales experience in a quota-carrying role Preferred 15+ years of enterprise-level SaaS sales experience",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/account-executive-enterprise-healthcare-life-sciences-at-docusign-2?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-07",
+   "years": 8,
+   "keywords": [
+    "account",
+    "executive",
+    "enterprise",
+    "healthcare",
+    "life",
+    "sciences"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Trellis AI",
+   "role": "Account Executive, Specialty Pharmacy & Infusion",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$250K–$300K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "San Francisco, Remote (US) (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "5+ years of B2B sales experience, including 3+ years as a quota-carrying AE closing new business Experience selling into specialty pharmacies, infus",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/account-executive-specialty-pharmacy-infusion-at-trellis-ai?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-11",
+   "years": 5,
+   "keywords": [
+    "account",
+    "executive",
+    "specialty",
+    "pharmacy",
+    "infusion"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Cityblock Health",
+   "role": "Ambulatory Care Clinical Pharmacist - HYBRID - Charlotte, NC OR Fayetteville, NC",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$140K–$145K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "North Carolina (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "2 years of experience as a clinical pharmacist in an ambulatory care setting The Ambulatory Care Clinical Pharmacist is responsible for the promoti",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/ambulatory-care-clinical-pharmacist-hybrid-charlotte-nc-or-f-at-cityblock-health?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-11",
+   "years": 2,
+   "keywords": [
+    "ambulatory",
+    "care",
+    "clinical",
+    "pharmacist",
+    "hybrid",
+    "charlotte"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Atoms",
+   "role": "Analytics Engineer",
+   "category": "data",
+   "type": "job",
+   "pay": "$137K–$174K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Seattle (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "4+ years of experience in analytics engineering or data engineering, ideally at a growing startup",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/analytics-engineer-at-atoms?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-01",
+   "years": 4,
+   "keywords": [
+    "analytics",
+    "engineer"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Stripe",
+   "role": "Analytics Engineer",
+   "category": "data",
+   "type": "job",
+   "pay": "$115K–$195K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "New York, San Francisco (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "5+ years in an analytics engineering or data analyst role, preferably in a SaaS or developer tools environment",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/analytics-engineer-at-stripe-3?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-30",
+   "years": 5,
+   "keywords": [
+    "analytics",
+    "engineer"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Rain",
+   "role": "Analytics Engineer, Finance",
+   "category": "data",
+   "type": "job",
+   "pay": "$150K–$200K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "New York, USA (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "3 years of experience in analytics engineering, software engineering, or analytics with a strong data modeling focus",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/analytics-engineer-finance-at-rain-2?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-12",
+   "years": 3,
+   "keywords": [
+    "analytics",
+    "engineer",
+    "finance"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Vinted",
+   "role": "Analytics Engineer, Finance Systems & Data",
+   "category": "data",
+   "type": "job",
+   "pay": "€41K–€56K",
+   "payPeriod": "year",
+   "currency": "EUR",
+   "where": "Vilnius (Lithuania)",
+   "whoCanApply": [
+    "Lithuania"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "2+ years), or an equivalent field, owning production pipelines",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/analytics-engineer-finance-systems-data-at-vinted-3?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-02",
+   "years": 2,
+   "keywords": [
+    "analytics",
+    "engineer",
+    "finance",
+    "systems",
+    "data"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "SpaceX",
+   "role": "Analytics Engineer (X)",
+   "category": "data",
+   "type": "job",
+   "pay": "$140K–$225K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Palo Alto (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "2+ years of experience building production data pipelines and infrastructure at scale Experience in Python, SQL, and distributed computing framework",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/analytics-engineer-x-at-spacex?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-30",
+   "years": 2,
+   "keywords": [
+    "analytics",
+    "engineer"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "xAI",
+   "role": "Analytics Engineer (X)",
+   "category": "data",
+   "type": "job",
+   "pay": "$140K–$225K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Palo Alto (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "2+ years of experience building production data pipelines and infrastructure at scale Experience in Python, SQL, and distributed computing framework",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/analytics-engineer-x-at-xai?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-05",
+   "years": 2,
+   "keywords": [
+    "analytics",
+    "engineer"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Overview",
+   "role": "Application Engineer, Bengaluru",
+   "category": "general",
+   "type": "job",
+   "pay": "$10K–$30K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (India only)",
+   "whoCanApply": [
+    "India"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "3+ years of experience in automation, ideally with experience across multiple PLC systems Practical experience troubleshooting electrical circuits u",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/application-engineer-bengaluru-at-overview?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-03-23",
+   "years": 3,
+   "keywords": [
+    "application",
+    "engineer",
+    "bengaluru"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Obsidian Therapeutics",
+   "role": "Associate Director, Process Data Analytics",
+   "category": "data",
+   "type": "job",
+   "pay": "$198K–$242K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Bedford (MA (HYBRID))",
+   "whoCanApply": [
+    "MA (HYBRID)"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "10+ years of progressive experience in biopharma, including 5+ in process data analytics supporting late-stage drug deve",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/associate-director-process-data-analytics-at-obsidian-therapeutics?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-07",
+   "years": 10,
+   "keywords": [
+    "associate",
+    "director",
+    "process",
+    "data",
+    "analytics"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "E2B",
+   "role": "Business Analytics Engineer",
+   "category": "data",
+   "type": "job",
+   "pay": "$200K–$250K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "San Francisco (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "5+ years in analytics engineering, data analytics, or data science",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/business-analytics-engineer-at-e2b?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-26",
+   "years": 5,
+   "keywords": [
+    "business",
+    "analytics",
+    "engineer"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Decagon",
+   "role": "Business Development, Healthcare",
+   "category": "health",
+   "type": "job",
+   "pay": "$240K–$300K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "San Francisco, New York (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "8–10 years of experience in healthcare, health technology, strategic growth, business development, or partnerships, with a track record of driving com",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/business-development-healthcare-at-decagon?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-23",
+   "years": 10,
+   "keywords": [
+    "business",
+    "development",
+    "healthcare"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Overview",
+   "role": "Business Development Representative",
+   "category": "general",
+   "type": "job",
+   "pay": "$80K–$140K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/business-development-representative-at-overview-2?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-27",
+   "years": null,
+   "keywords": [
+    "business",
+    "development",
+    "representative"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Swiftkey",
+   "role": "Business Operations Data Center Program Manager",
+   "category": "data",
+   "type": "job",
+   "pay": "$84K–$169K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Dallas (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "2+ years experience supporting IT equipment or related technology or delivering server and network deployment projects in large-scale environments O",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/business-operations-data-center-program-manager-at-swiftkey?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-02",
+   "years": 2,
+   "keywords": [
+    "business",
+    "operations",
+    "data",
+    "center",
+    "program",
+    "manager"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "House Rx",
+   "role": "Care Coordinator (Specialty Pharmacy) - Cincinnati, OH",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$46K–$67K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Cincinnati (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/care-coordinator-specialty-pharmacy-cincinnati-oh-at-house-rx?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-15",
+   "years": null,
+   "keywords": [
+    "care",
+    "coordinator",
+    "specialty",
+    "pharmacy",
+    "cincinnati"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "PeopleOne Health",
+   "role": "Clinical Pharmacist - Outpatient Primary Care",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$113K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Polk County FL 33881 USA (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "3-5 years of pharmacist experience or completion of PGY1 Pharmacy Residency Program Ambulatory Care Pharmacy Experience preferred PHYSICAL REQUIREMEN",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/clinical-pharmacist-outpatient-primary-care-at-peopleone-health?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-02",
+   "years": 5,
+   "keywords": [
+    "clinical",
+    "pharmacist",
+    "outpatient",
+    "primary",
+    "care"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Ro",
+   "role": "Compounding Pharmacist - Romeoville, IL",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$130K–$138K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Romeoville (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "2 years of experience in a compounding pharmacy Background in sterile compounding preferred Ability to work in a high volume fast paced environment",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/compounding-pharmacist-romeoville-il-at-ro?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2025-06-17",
+   "years": 2,
+   "keywords": [
+    "compounding",
+    "pharmacist",
+    "romeoville"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Guidehouse",
+   "role": "Credit Balance Specialist - Physician Healthcare Claims",
+   "category": "health",
+   "type": "job",
+   "pay": "$38K–$64K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "3 years of relevant equivalent experience in lieu of diploma / GED",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/credit-balance-specialist-physician-healthcare-claims-at-guidehouse?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-08-21",
+   "years": 3,
+   "keywords": [
+    "credit",
+    "balance",
+    "specialist",
+    "physician",
+    "healthcare",
+    "claims"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Whatnot",
+   "role": "Customer Experience Team Lead (Weekend), International",
+   "category": "general",
+   "type": "job",
+   "pay": "€50K–€70K",
+   "payPeriod": "year",
+   "currency": "EUR",
+   "where": "Remote (Ireland only)",
+   "whoCanApply": [
+    "Ireland"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "5+ years of support operations experience managing support KPIs such as CSAT), plus: Experience as a leader with a strong desire and natural ability",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/customer-experience-team-lead-weekend-international-at-whatnot-2?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2025-08-20",
+   "years": 5,
+   "keywords": [
+    "customer",
+    "experience",
+    "team",
+    "lead",
+    "weekend",
+    "international"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Whatnot",
+   "role": "Customer Experience Team Lead (Weekend), International",
+   "category": "general",
+   "type": "job",
+   "pay": "$50K–$70K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (Ireland only)",
+   "whoCanApply": [
+    "Ireland"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "5+ years of support operations experience managing support KPIs such as CSAT), plus: Experience as a leader with a strong desire and natural ability",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/customer-experience-team-lead-weekend-international-at-whatnot-3?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-08",
+   "years": 5,
+   "keywords": [
+    "customer",
+    "experience",
+    "team",
+    "lead",
+    "weekend",
+    "international"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Anthropic",
+   "role": "Data Center Architect, CSA",
+   "category": "data",
+   "type": "job",
+   "pay": "$115K–$220K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Sydney (Australia)",
+   "whoCanApply": [
+    "Australia"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "10+ years delivering mission-critical facility infrastructure, with at least 6 years directly in hyperscale or large-scale data center CSA design Dee",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/data-center-architect-csa-at-anthropic?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-02",
+   "years": 10,
+   "keywords": [
+    "data",
+    "center",
+    "architect",
+    "csa"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "IEX",
+   "role": "Data Center Engineer",
+   "category": "data",
+   "type": "job",
+   "pay": "$90K–$120K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Secaucus (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/data-center-engineer-at-iex?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-03",
+   "years": null,
+   "keywords": [
+    "data",
+    "center",
+    "engineer"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "IFS",
+   "role": "Data Engineer",
+   "category": "data",
+   "type": "job",
+   "pay": "£80K–£100K",
+   "payPeriod": "year",
+   "currency": "GBP",
+   "where": "United Kingdom, Dubai (UK, United Arab Emirates)",
+   "whoCanApply": [
+    "UK",
+    "United Arab Emirates"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/data-engineer-at-ifs?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-02",
+   "years": null,
+   "keywords": [
+    "data",
+    "engineer"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Podium",
+   "role": "Data Engineer",
+   "category": "data",
+   "type": "job",
+   "pay": "$115K–$195K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (Open to Remote only)",
+   "whoCanApply": [
+    "Open to Remote"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "3-5 years of experience in data engineering or a related field Strong SQL skills and experience with query optimization Proficiency in Python (or a s",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/data-engineer-at-podium?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-03",
+   "years": 5,
+   "keywords": [
+    "data",
+    "engineer"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Mirakl",
+   "role": "Data & People analytics Intern - January 2027",
+   "category": "data",
+   "type": "job",
+   "pay": "$10K–$20K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Paris (France)",
+   "whoCanApply": [
+    "France"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/data-people-analytics-intern-january-2027-at-mirakl?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-08",
+   "years": null,
+   "keywords": [
+    "data",
+    "people",
+    "analytics",
+    "intern",
+    "january",
+    "2027"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Thumbtack",
+   "role": "Data Scientist II, Business Analytics",
+   "category": "data",
+   "type": "job",
+   "pay": "C$150K–C$195K",
+   "payPeriod": "year",
+   "currency": "CAD",
+   "where": "Remote (Canada only)",
+   "whoCanApply": [
+    "Canada"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "4+ years of professional experience Advanced command of SQL Experience with data visualization tools Ability to develop compelling written narrative",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/data-scientist-ii-business-analytics-at-thumbtack?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-03",
+   "years": 4,
+   "keywords": [
+    "data",
+    "scientist",
+    "business",
+    "analytics"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Thumbtack",
+   "role": "Data Scientist II, Business Analytics",
+   "category": "data",
+   "type": "job",
+   "pay": "$140K–$213K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "4+ years of professional experience Advanced command of SQL Experience with data visualization tools Ability to develop compelling written narrative",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/data-scientist-ii-business-analytics-at-thumbtack-2?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-03",
+   "years": 4,
+   "keywords": [
+    "data",
+    "scientist",
+    "business",
+    "analytics"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Hi Marley",
+   "role": "Director, Data Analytics",
+   "category": "data",
+   "type": "job",
+   "pay": "$139K–$219K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Hybrid - Boston (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/director-data-analytics-at-hi-marley-2?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-26",
+   "years": null,
+   "keywords": [
+    "director",
+    "data",
+    "analytics"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Traba",
+   "role": "Director of Analytics & Data",
+   "category": "data",
+   "type": "job",
+   "pay": "$200K–$230K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "New York (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "8+ years in analytics or data science, including 5+ years leading a team of five or more",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/director-of-analytics-data-at-traba-2?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-07",
+   "years": 8,
+   "keywords": [
+    "director",
+    "analytics",
+    "data"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Netskope",
+   "role": "Director, Regional Sales - Healthcare West",
+   "category": "health",
+   "type": "job",
+   "pay": "$350K–$425K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Colorado (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "20+ years experience working within a Sales organization 10+ years sales leadership experience, 4 yrs at a Director level capacity Successful track r",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/director-regional-sales-healthcare-west-at-netskope-2?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-02",
+   "years": 20,
+   "keywords": [
+    "director",
+    "regional",
+    "sales",
+    "healthcare",
+    "west"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Netskope",
+   "role": "Director, Regional Sales - Healthcare West",
+   "category": "health",
+   "type": "job",
+   "pay": "$350K–$425K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Santa Clara (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "20+ years experience working within a Sales organization 10+ years sales leadership experience, 4 yrs at a Director level capacity Successful track r",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/director-regional-sales-healthcare-west-at-netskope-3?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-02",
+   "years": 20,
+   "keywords": [
+    "director",
+    "regional",
+    "sales",
+    "healthcare",
+    "west"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Netskope",
+   "role": "Director, Regional Sales - Healthcare West",
+   "category": "health",
+   "type": "job",
+   "pay": "$350K–$425K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Washington (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "20+ years experience working within a Sales organization 10+ years sales leadership experience, 4 yrs at a Director level capacity Successful track r",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/director-regional-sales-healthcare-west-at-netskope-4?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-02",
+   "years": 20,
+   "keywords": [
+    "director",
+    "regional",
+    "sales",
+    "healthcare",
+    "west"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Ping Identity",
+   "role": "Director, Sales - Healthcare",
+   "category": "health",
+   "type": "job",
+   "pay": "$180K–$205K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "8+ years of enterprise software, SaaS, cybersecurity, identity, cloud, or infrastructure sales experience, including 3–5 years leading quota-carryin",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/director-sales-healthcare-at-ping-identity?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-07",
+   "years": 8,
+   "keywords": [
+    "director",
+    "sales",
+    "healthcare"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "REVOLUTION Medicines",
+   "role": "Director, US GI Analytics",
+   "category": "data",
+   "type": "job",
+   "pay": "$211K–$264K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/director-us-gi-analytics-at-revolution-medicines?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-09-14",
+   "years": null,
+   "keywords": [
+    "director",
+    "analytics"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Concurrence",
+   "role": "Enterprise Account Executive - Healthcare AI",
+   "category": "data",
+   "type": "job",
+   "pay": "$150K–$200K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "San Francisco, New York (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/enterprise-account-executive-healthcare-ai-at-concurrence?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-02",
+   "years": null,
+   "keywords": [
+    "enterprise",
+    "account",
+    "executive",
+    "healthcare"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Anthropic",
+   "role": "Enterprise Account Executive, Pharma, Healthcare & Life Science",
+   "category": "pharma",
+   "type": "job",
+   "pay": "€265K–€310K",
+   "payPeriod": "year",
+   "currency": "EUR",
+   "where": "Munich (Germany)",
+   "whoCanApply": [
+    "Germany"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "7+ years of B2B sales experience in enterprise technology, preferably pharmaceuticals, healthcare or life sciences A track record of managing comple",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/enterprise-account-executive-pharma-healthcare-life-science-at-anthropic?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-01",
+   "years": 7,
+   "keywords": [
+    "enterprise",
+    "account",
+    "executive",
+    "pharma",
+    "healthcare",
+    "life"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Qualtrics",
+   "role": "Enterprise Provider Healthcare 2nd Line Sales Leader (Central U.S.)",
+   "category": "health",
+   "type": "job",
+   "pay": "$175K–$220K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/enterprise-provider-healthcare-2nd-line-sales-leader-central-at-qualtrics?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-25",
+   "years": null,
+   "keywords": [
+    "enterprise",
+    "provider",
+    "healthcare",
+    "2nd",
+    "line",
+    "sales"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Curri",
+   "role": "Enterprise Sales Director, Medical and Healthcare",
+   "category": "health",
+   "type": "job",
+   "pay": "$150K–$200K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "5+ years of enterprise sales experience with a track record of managing and growing $1B+ revenue accounts",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/enterprise-sales-director-medical-and-healthcare-at-curri-3?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-09-11",
+   "years": 5,
+   "keywords": [
+    "enterprise",
+    "sales",
+    "director",
+    "medical",
+    "and",
+    "healthcare"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "OpenAI",
+   "role": "Enterprise Sales Manager, Healthcare & Life Sciences",
+   "category": "health",
+   "type": "job",
+   "pay": "$500K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "San Francisco, New York (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "15+ years of enterprise sales, go-to-market, or sales leadership experience, including significant experience leading teams selling into large health",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/enterprise-sales-manager-healthcare-life-sciences-at-openai?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-14",
+   "years": 15,
+   "keywords": [
+    "enterprise",
+    "sales",
+    "manager",
+    "healthcare",
+    "life",
+    "sciences"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Overview",
+   "role": "Events & Partnerships Lead",
+   "category": "general",
+   "type": "job",
+   "pay": "$90K–$120K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/events-partnerships-lead-at-overview-2?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-08-04",
+   "years": null,
+   "keywords": [
+    "events",
+    "partnerships",
+    "lead"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "REVOLUTION Medicines",
+   "role": "Executive Director, US Portfolio Analytics",
+   "category": "data",
+   "type": "job",
+   "pay": "$265K–$331K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Redwood City (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/executive-director-us-portfolio-analytics-at-revolution-medicines?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-09-24",
+   "years": null,
+   "keywords": [
+    "executive",
+    "director",
+    "portfolio",
+    "analytics"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "SpaceX",
+   "role": "Field Engineer (Developer Platform), Healthcare",
+   "category": "health",
+   "type": "job",
+   "pay": "$196K–$310K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "New York City (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "3+ years in a customer-facing technical role (Field Engineering, Solutions Engineering or Architecture, pre-sales, forward deployed engineering, or",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/field-engineer-developer-platform-healthcare-at-spacex?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-30",
+   "years": 3,
+   "keywords": [
+    "field",
+    "engineer",
+    "developer",
+    "platform",
+    "healthcare"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Covera",
+   "role": "Founding Business Development Representative (US)",
+   "category": "general",
+   "type": "job",
+   "pay": "$60K–$70K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "7 years ago, then built and sold their previous company",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/founding-business-development-representative-us-at-covera?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-08",
+   "years": 7,
+   "keywords": [
+    "founding",
+    "business",
+    "development",
+    "representative"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Solum Health",
+   "role": "Founding Forward Deployed Engineer (FDE) - Healthcare Operations",
+   "category": "health",
+   "type": "job",
+   "pay": "$120K–$180K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "3+ years in software engineering, solutions engineering, or integration work, with systems you took live yourself",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/founding-forward-deployed-engineer-fde-healthcare-operations-at-solum-health?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-18",
+   "years": 3,
+   "keywords": [
+    "founding",
+    "forward",
+    "deployed",
+    "engineer",
+    "fde",
+    "healthcare"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Planet",
+   "role": "Geospatial Data Scientist",
+   "category": "data",
+   "type": "job",
+   "pay": "$127K–$159K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Arlington (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "6+ years of relevant experience, including 5+ years of experience in computer vision machine learning Extensive experience training, evaluating, and",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/geospatial-data-scientist-at-planet?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-01",
+   "years": 6,
+   "keywords": [
+    "geospatial",
+    "data",
+    "scientist"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Overview",
+   "role": "Global HR Operations & Compliance Lead",
+   "category": "hr",
+   "type": "job",
+   "pay": "$105K–$150K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "5+ years in HR, with hands-on ownership of compliance and HR operations",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/global-hr-operations-compliance-lead-at-overview?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-21",
+   "years": 5,
+   "keywords": [
+    "global",
+    "operations",
+    "compliance",
+    "lead"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Elise AI",
+   "role": "Growth Strategy, Senior Associate | Healthcare",
+   "category": "health",
+   "type": "job",
+   "pay": "$130K–$180K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "New York (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/growth-strategy-senior-associate-healthcare-at-eliseai?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-21",
+   "years": null,
+   "keywords": [
+    "growth",
+    "strategy",
+    "senior",
+    "associate",
+    "healthcare"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Candid Health",
+   "role": "GTM Analytics Engineering Lead",
+   "category": "data",
+   "type": "job",
+   "pay": "$160K–$200K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "San Francisco, Denver, New York City (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "4+ years in a data/analytics role at a fast-moving, results-oriented company, with deep SQL expertise and real experience designing ETL pipelines on",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/gtm-analytics-engineering-lead-at-candid-health?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-28",
+   "years": 4,
+   "keywords": [
+    "gtm",
+    "analytics",
+    "engineering",
+    "lead"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "FullStory",
+   "role": "GTM Engineer, Revenue Operations",
+   "category": "hr",
+   "type": "job",
+   "pay": "$120K–$135K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Atlanta (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "3+ years building and running automation in a go-to-market technology stack, including Salesforce configuration or development (flows, Apex, or inte",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/gtm-engineer-revenue-operations-at-fullstory?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-02",
+   "years": 3,
+   "keywords": [
+    "gtm",
+    "engineer",
+    "revenue",
+    "operations"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Fleek",
+   "role": "Principal Data Scientist",
+   "category": "data",
+   "type": "job",
+   "pay": "$120K–$150K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "London (UK)",
+   "whoCanApply": [
+    "UK"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "5 years of experience working in data science or data engineering",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/head-of-data-at-fleek?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-03",
+   "years": 5,
+   "keywords": [
+    "principal",
+    "data",
+    "scientist"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Numen",
+   "role": "Healthcare Integrations Engineer",
+   "category": "health",
+   "type": "job",
+   "pay": "$130K–$175K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "San Francisco (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "3+ years owning end-to-end software integrations with EHR systems at hospital or health system scale, with practical experience building and debuggi",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/healthcare-integrations-engineer-at-numen?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-28",
+   "years": 3,
+   "keywords": [
+    "healthcare",
+    "integrations",
+    "engineer"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Simile",
+   "role": "Healthcare Market Researcher (Contract)",
+   "category": "health",
+   "type": "job",
+   "pay": "$140K–$200K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/healthcare-market-researcher-contract-at-simile?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-03",
+   "years": null,
+   "keywords": [
+    "healthcare",
+    "market",
+    "researcher",
+    "contract"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Qualtrics",
+   "role": "Healthcare Program Manager",
+   "category": "health",
+   "type": "job",
+   "pay": "$122K–$148K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Chicago (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "8+ years of program, project, or client delivery management experience (preferably within healthcare, health tech, or enterprise SaaS environments)",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/healthcare-program-manager-at-qualtrics?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-28",
+   "years": 8,
+   "keywords": [
+    "healthcare",
+    "program",
+    "manager"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Qualtrics",
+   "role": "Healthcare Provider Account Management Front Line Leader - Corporate Sales (East Market)",
+   "category": "health",
+   "type": "job",
+   "pay": "$140K–$175K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/healthcare-provider-account-management-front-line-leader-cor-at-qualtrics?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-27",
+   "years": null,
+   "keywords": [
+    "healthcare",
+    "provider",
+    "account",
+    "management",
+    "front",
+    "line"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Qualtrics",
+   "role": "Healthcare Provider Account Management Front Line Leader - Corporate Sales (West Market)",
+   "category": "health",
+   "type": "job",
+   "pay": "$140K–$175K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/healthcare-provider-account-management-front-line-leader-cor-at-qualtrics-2?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-18",
+   "years": null,
+   "keywords": [
+    "healthcare",
+    "provider",
+    "account",
+    "management",
+    "front",
+    "line"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Overview",
+   "role": "HR & Admin Manager, China",
+   "category": "hr",
+   "type": "job",
+   "pay": "CNY 18K–CNY 25K",
+   "payPeriod": "year",
+   "currency": "CNY",
+   "where": "Remote (People's Republic of China only)",
+   "whoCanApply": [
+    "People's Republic of China"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "5+ years in HR and office administration",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/hr-admin-manager-china-at-overview?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-27",
+   "years": 5,
+   "keywords": [
+    "admin",
+    "manager",
+    "china"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Marshmallow",
+   "role": "Junior Pricing Data Scientist",
+   "category": "data",
+   "type": "job",
+   "pay": "$100K–$180K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (UK only)",
+   "whoCanApply": [
+    "UK"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "10 years we’ll grow exponentially, not only by scaling our existing products, but also by building new ones · No visa sponsorship (stated in posting)",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/junior-pricing-data-scientist-at-marshmallow?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-02",
+   "years": 10,
+   "keywords": [
+    "junior",
+    "pricing",
+    "data",
+    "scientist"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "OpenLoop",
+   "role": "Lead Pharmacist, Pharmacy Compliance",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$90K–$205K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Stockton (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "3+ years of hands-on experience in sterile compounding operations or pharmaceutical QA at a licensed 503A facility or 5+ years in pharmaceutical qua",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/lead-pharmacist-pharmacy-compliance-at-openloop?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-09-02",
+   "years": 3,
+   "keywords": [
+    "lead",
+    "pharmacist",
+    "pharmacy",
+    "compliance"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "ACV Auctions",
+   "role": "Machine Learning Engineer IV - AI , Data",
+   "category": "data",
+   "type": "job",
+   "pay": "$80K–$180K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Toronto (Canada)",
+   "whoCanApply": [
+    "Canada"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/machine-learning-engineer-iv-ai-data-at-acv-auctions?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-02",
+   "years": null,
+   "keywords": [
+    "machine",
+    "learning",
+    "engineer",
+    "data"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Veriti",
+   "role": "Major Account Manager, Healthcare",
+   "category": "health",
+   "type": "job",
+   "pay": "$140K–$210K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Philadelphia (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "5+ years of B2B sales experience (2+ years in cyber security) Proven ability to build and sustain trusted relationships with C-level healthcare exec · No visa sponsorship (stated in posting)",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/major-account-manager-healthcare-at-veriti-2?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-06",
+   "years": 5,
+   "keywords": [
+    "major",
+    "account",
+    "manager",
+    "healthcare"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Veriti",
+   "role": "Major Account Manager, Healthcare",
+   "category": "health",
+   "type": "job",
+   "pay": "$140K–$165K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Boston (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "5+ years of B2B sales experience (2+ years in cyber security) Proven ability to build and sustain trusted relationships with C-level healthcare exec · No visa sponsorship (stated in posting)",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/major-account-manager-healthcare-at-veriti-3?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-02",
+   "years": 5,
+   "keywords": [
+    "major",
+    "account",
+    "manager",
+    "healthcare"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Anthropic",
+   "role": "Manager, Enterprise Sales - Pharma",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$450K–$700K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "San Francisco, New York (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "10+ years of experience in life sciences, with at least 5 years specifically selling into or working within pharma or biotech organizations (R&D, cli",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/manager-enterprise-sales-pharma-at-anthropic?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-28",
+   "years": 10,
+   "keywords": [
+    "manager",
+    "enterprise",
+    "sales",
+    "pharma"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Wonder",
+   "role": "Manager, Real Estate Strategy & Analytics",
+   "category": "data",
+   "type": "job",
+   "pay": "$128K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "New York, United States of America (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "4-6 years of experience in Real Estate Strategy, Analytics, or Management Consulting within a high growth environment · No visa sponsorship (stated in posting)",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/manager-real-estate-strategy-analytics-at-wonder-2?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-11",
+   "years": 6,
+   "keywords": [
+    "manager",
+    "real",
+    "estate",
+    "strategy",
+    "analytics"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Saronic Technologies",
+   "role": "Data Visualization Engineer",
+   "category": "data",
+   "type": "job",
+   "pay": "$95K–$165K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Austin (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "3+ years of experience working with MES, ERP, and/or MRP systems in a manufacturing environment",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/manufacturing-systems-engineer-at-saronic-technologies-4?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-03",
+   "years": 3,
+   "keywords": [
+    "data",
+    "visualization",
+    "engineer"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Optimizely",
+   "role": "Marketing Analytics Lead",
+   "category": "data",
+   "type": "job",
+   "pay": "$35K–$220K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "London (UK)",
+   "whoCanApply": [
+    "UK"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "5+ Years of professional experience",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/marketing-analytics-lead-at-optimizely?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-10",
+   "years": 5,
+   "keywords": [
+    "marketing",
+    "analytics",
+    "lead"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Pismo",
+   "role": "NA Healthcare Solutioning",
+   "category": "health",
+   "type": "job",
+   "pay": "$154K–$289K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "San Francisco, Austin (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "8 or more years of relevant work experience with a Bachelor's Degree or at least 5 years of experience with an Advanced Degree (e",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/na-healthcare-solutioning-at-pismo?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-20",
+   "years": 8,
+   "keywords": [
+    "healthcare",
+    "solutioning"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Cortex by Palo Alto Networks",
+   "role": "Named Account Manager - Healthcare",
+   "category": "health",
+   "type": "job",
+   "pay": "$272K–$374K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "St. Louis, Kansas City (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "No visa sponsorship (stated in posting)",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/named-account-manager-healthcare-at-cortex-by-palo-alto-networks-2?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-02",
+   "years": null,
+   "keywords": [
+    "named",
+    "account",
+    "manager",
+    "healthcare"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Elise AI",
+   "role": "Partner Development Manager | Healthcare",
+   "category": "health",
+   "type": "job",
+   "pay": "$120K–$160K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "New York (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "2+ years in a fast-paced, startup GTM motion: sales, partnerships, alliances, or GTM strategy and operations Demonstrated ability to drive revenue t",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/partner-development-manager-healthcare-at-eliseai?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-17",
+   "years": 2,
+   "keywords": [
+    "partner",
+    "development",
+    "manager",
+    "healthcare"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Pharmacy1st Health",
+   "role": "Pharmacist",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$135K–$141K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Anamosa, monticello, Dyersville, Gutenberg (Germany, US)",
+   "whoCanApply": [
+    "Germany",
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/pharmacist-at-pharmacy1st-health?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-03",
+   "years": null,
+   "keywords": [
+    "pharmacist"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Pharmacy1st Health",
+   "role": "Pharmacist",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$125K–$146K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Phillips (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "1 year of community or retail pharmacy experience preferred",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/pharmacist-at-pharmacy1st-health-2?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-03",
+   "years": null,
+   "keywords": [
+    "pharmacist"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Pharmacy1st Health",
+   "role": "Pharmacist",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$125K–$146K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Anamosa, monticello, Dyersville, Gutenberg (Germany, US)",
+   "whoCanApply": [
+    "Germany",
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/pharmacist-at-pharmacy1st-health-3?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-03",
+   "years": null,
+   "keywords": [
+    "pharmacist"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Pharmacy1st Health",
+   "role": "Pharmacist in Charge",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$135K–$156K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "San Augustine (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "1 year of community or retail pharmacy experience preferred",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/pharmacist-in-charge-at-pharmacy1st-health?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-03",
+   "years": null,
+   "keywords": [
+    "pharmacist",
+    "charge"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Pharmacy1st Health",
+   "role": "Pharmacist in Charge",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$135K–$146K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Battle Mountain (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "2 years of community or retail pharmacy experience preferred",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/pharmacist-in-charge-at-pharmacy1st-health-2?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-03",
+   "years": 2,
+   "keywords": [
+    "pharmacist",
+    "charge"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Pharmacy1st Health",
+   "role": "Pharmacist in Charge",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$156K–$166K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Anderson (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "2 years of community or retail pharmacy experience preferred",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/pharmacist-in-charge-at-pharmacy1st-health-3?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-03",
+   "years": 2,
+   "keywords": [
+    "pharmacist",
+    "charge"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Pharmacy1st Health",
+   "role": "Pharmacist in Charge",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$135K–$146K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Waldorf (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "2 years of community or retail pharmacy experience preferred",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/pharmacist-in-charge-at-pharmacy1st-health-6?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-03",
+   "years": 2,
+   "keywords": [
+    "pharmacist",
+    "charge"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "House Rx",
+   "role": "Pharmacist In Charge (Specialty) - Asheville, NC",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$140K–$180K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Asheville (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/pharmacist-in-charge-specialty-asheville-nc-at-house-rx?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-03",
+   "years": null,
+   "keywords": [
+    "pharmacist",
+    "charge",
+    "specialty",
+    "asheville"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "House Rx",
+   "role": "Pharmacist In Charge (Specialty) - El Paso, TX",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$140K–$180K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "El Paso (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/pharmacist-in-charge-specialty-el-paso-tx-at-house-rx?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-28",
+   "years": null,
+   "keywords": [
+    "pharmacist",
+    "charge",
+    "specialty",
+    "paso"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Vetsource",
+   "role": "Pharmacist (Mail-Order)",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$60–$65",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Northlake, United States of America (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "1+ year working as a licensed pharmacist Thorough knowledge of state and federal pharmacy laws and regulations Ability to work in a fast-paced, rap",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/pharmacist-mail-order-at-vetsource?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-01",
+   "years": null,
+   "keywords": [
+    "pharmacist",
+    "mail",
+    "order"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Judi Health",
+   "role": "Pharmacy Audit Lead",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$92K–$138K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Colorado, Charlotte, New York, Denver (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/pharmacy-audit-lead-at-judi-health?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-15",
+   "years": null,
+   "keywords": [
+    "pharmacy",
+    "audit",
+    "lead"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "OpenLoop",
+   "role": "Pharmacy & Clinical Systems Engineer",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$95K–$200K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/pharmacy-clinical-systems-engineer-at-openloop?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-04",
+   "years": null,
+   "keywords": [
+    "pharmacy",
+    "clinical",
+    "systems",
+    "engineer"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Devoted Health",
+   "role": "Pharmacy Coordinator Medicare Part D",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$48K–$64K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/pharmacy-coordinator-medicare-part-d-at-devoted-health?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-21",
+   "years": null,
+   "keywords": [
+    "pharmacy",
+    "coordinator",
+    "medicare",
+    "part"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Marshmallow",
+   "role": "Pricing Data Scientist",
+   "category": "data",
+   "type": "job",
+   "pay": "$100K–$180K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (UK only)",
+   "whoCanApply": [
+    "UK"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "10 years we’ll grow exponentially, not only by scaling our existing products, but also by building new ones · No visa sponsorship (stated in posting)",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/pricing-data-scientist-at-marshmallow?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-27",
+   "years": 10,
+   "keywords": [
+    "pricing",
+    "data",
+    "scientist"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Tennr",
+   "role": "Principal Account Executive, Pharma",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$400K–$450K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "7+ years of software sales closing experience preferred, with experience selling complex solutions into pharmaceutical organizations No less than 1",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/principal-account-executive-pharma-at-tennr?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-09-15",
+   "years": 7,
+   "keywords": [
+    "principal",
+    "account",
+    "executive",
+    "pharma"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Xaira Therapeutics",
+   "role": "Principal Scientist, Target Discovery & Portfolio Strategy",
+   "category": "data",
+   "type": "job",
+   "pay": "$164K–$205K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "South San Francisco (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "6+ years of industry experience in drug discovery, target discovery, preclinical drug development, or translational drug development",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/principal-scientist-target-discovery-portfolio-strategy-at-xaira-therapeutics?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-13",
+   "years": 6,
+   "keywords": [
+    "principal",
+    "scientist",
+    "target",
+    "discovery",
+    "portfolio",
+    "strategy"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "DocuSign",
+   "role": "Principal Solution Architect, Healthcare and Life Sciences",
+   "category": "health",
+   "type": "job",
+   "pay": "$158K–$266K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/principal-solution-architect-healthcare-and-life-sciences-at-docusign?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-20",
+   "years": null,
+   "keywords": [
+    "principal",
+    "solution",
+    "architect",
+    "healthcare",
+    "and",
+    "life"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Material Depot",
+   "role": "Product Data & Operations Analyst",
+   "category": "data",
+   "type": "job",
+   "pay": "$1000K–$1500K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Bengaluru (India)",
+   "whoCanApply": [
+    "India"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/product-data-operations-analyst-at-material-depot?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-05",
+   "years": null,
+   "keywords": [
+    "product",
+    "data",
+    "operations",
+    "analyst"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "OpenAI",
+   "role": "Product Manager, Healthcare",
+   "category": "health",
+   "type": "job",
+   "pay": "$401K–$510K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "San Francisco (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/product-manager-healthcare-at-openai?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-02",
+   "years": null,
+   "keywords": [
+    "product",
+    "manager",
+    "healthcare"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Swiftkey",
+   "role": "Research Intern - Machine Learning for Biology and Healthcare",
+   "category": "data",
+   "type": "job",
+   "pay": "£58K",
+   "payPeriod": "year",
+   "currency": "GBP",
+   "where": "Cambridge (UK)",
+   "whoCanApply": [
+    "UK"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/research-intern-machine-learning-for-biology-and-healthcare-at-swiftkey?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-20",
+   "years": null,
+   "keywords": [
+    "research",
+    "intern",
+    "machine",
+    "learning",
+    "for",
+    "biology"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Isomorphic Labs",
+   "role": "Research Leader / Senior Scientist (In vivo Pharmacology & Translational Sciences), Cambridge, MA",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$100K–$245K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Cambridge (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/research-leader-senior-scientist-in-vivo-pharmacology-transl-at-isomorphic-labs?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-08-11",
+   "years": null,
+   "keywords": [
+    "research",
+    "leader",
+    "senior",
+    "scientist",
+    "vivo",
+    "pharmacology"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "DocuSign",
+   "role": "Sales Compensation Intern - Business Process Agentification & Reporting Analytics",
+   "category": "data",
+   "type": "job",
+   "pay": "$22–$28",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "San Francisco (California)",
+   "whoCanApply": [
+    "California"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/sales-compensation-intern-business-process-agentification-re-at-docusign?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-02",
+   "years": null,
+   "keywords": [
+    "sales",
+    "compensation",
+    "intern",
+    "business",
+    "process",
+    "agentification"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Constructor",
+   "role": "Sales Development Representative, Iberia",
+   "category": "hr",
+   "type": "job",
+   "pay": "$80K–$120K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (Germany only)",
+   "whoCanApply": [
+    "Germany"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "1+ year(s) experience in sales or sales development",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/sales-development-representative-iberia-at-constructor?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-07",
+   "years": null,
+   "keywords": [
+    "sales",
+    "development",
+    "representative",
+    "iberia"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Veriti",
+   "role": "Security Sales Engineer, Healthcare",
+   "category": "health",
+   "type": "job",
+   "pay": "$160K–$190K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Boston (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "8+ years of engineering and pre-sales experience Deep understanding of healthcare security and technology ecosystems, with the ability to connect cu",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/security-sales-engineer-healthcare-at-veriti?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-11",
+   "years": 8,
+   "keywords": [
+    "security",
+    "sales",
+    "engineer",
+    "healthcare"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Veriti",
+   "role": "Security Sales Engineer, Healthcare",
+   "category": "health",
+   "type": "job",
+   "pay": "$160K–$190K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "New York (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "8+ years of engineering and pre-sales experience Deep understanding of healthcare security and technology ecosystems, with the ability to connect cu",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/security-sales-engineer-healthcare-at-veriti-2?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-11",
+   "years": 8,
+   "keywords": [
+    "security",
+    "sales",
+    "engineer",
+    "healthcare"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "AssemblyAI",
+   "role": "Senior Analytics Engineer, AI & Agents",
+   "category": "data",
+   "type": "job",
+   "pay": "$180K–$230K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "San Francisco, New York (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/senior-analytics-engineer-ai-agents-at-assemblyai?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-25",
+   "years": null,
+   "keywords": [
+    "senior",
+    "analytics",
+    "engineer",
+    "agents"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "GlossGenius",
+   "role": "Senior Analytics Engineer",
+   "category": "data",
+   "type": "job",
+   "pay": "$175K–$205K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "5+ years of experience as an analytics engineer, data engineer, or reporting engineer, with 2+ years of hands-on dbt development You've built AI-ass",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/senior-analytics-engineer-at-glossgenius?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-06",
+   "years": 5,
+   "keywords": [
+    "senior",
+    "analytics",
+    "engineer"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Mercury",
+   "role": "Senior Analytics Engineer - Marketing",
+   "category": "data",
+   "type": "job",
+   "pay": "$167K–$208K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (New York, NY, Portland, OR, US only)",
+   "whoCanApply": [
+    "New York, NY, Portland, OR",
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "4+ years of Analytics or Data Engineering experience Have expertise working in a full modern data stack including Fivetran / Airflow / Snowflake / d",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/senior-analytics-engineer-marketing-at-mercury?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-09-16",
+   "years": 4,
+   "keywords": [
+    "senior",
+    "analytics",
+    "engineer",
+    "marketing"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Carwow",
+   "role": "Senior BI Analytics Engineer",
+   "category": "data",
+   "type": "job",
+   "pay": "$65K–$175K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (UK only)",
+   "whoCanApply": [
+    "UK"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/senior-bi-analytics-engineer-at-carwow-2?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-21",
+   "years": null,
+   "keywords": [
+    "senior",
+    "analytics",
+    "engineer"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Crunchbase",
+   "role": "Senior Business Development Manager - Data Licensing",
+   "category": "data",
+   "type": "job",
+   "pay": "$205K–$245K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "San Francisco, New York (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "6+ years of relevant ex",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/senior-business-development-manager-data-licensing-at-crunchbase?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-02",
+   "years": 6,
+   "keywords": [
+    "senior",
+    "business",
+    "development",
+    "manager",
+    "data",
+    "licensing"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Swiftkey",
+   "role": "Senior Business Planner, Dataverse",
+   "category": "data",
+   "type": "job",
+   "pay": "$106K–$204K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Redmond (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "4+ years product management, strategy consulting, finance, business/corporate development, or related experience Bachelor's Degree in Engineering/Co",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/senior-business-planner-dataverse-at-swiftkey?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-07",
+   "years": 4,
+   "keywords": [
+    "senior",
+    "business",
+    "planner",
+    "dataverse"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Luxury Presence",
+   "role": "Senior Data Analyst, GTM Analytics - Austin TX (Hybrid)",
+   "category": "data",
+   "type": "job",
+   "pay": "$145K–$175K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Austin (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "5+ years in analytics/BI, with meaningful time supporting Sales, Marketing, or Customer Success functions at a fast-growing company",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/senior-data-analyst-gtm-analytics-austin-tx-hybrid-at-luxury-presence?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-23",
+   "years": 5,
+   "keywords": [
+    "senior",
+    "data",
+    "analyst",
+    "gtm",
+    "analytics",
+    "austin"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Komodo Health",
+   "role": "Senior Data Platform Engineer",
+   "category": "data",
+   "type": "job",
+   "pay": "$170K–$230K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "San Francisco (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/senior-data-platform-engineer-at-komodo-health-2?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-03",
+   "years": null,
+   "keywords": [
+    "senior",
+    "data",
+    "platform",
+    "engineer"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Radiant",
+   "role": "Senior Data Platform Engineer, Enterprise Data",
+   "category": "data",
+   "type": "job",
+   "pay": "$146K–$200K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "El Segundo (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "20 year operating life",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/senior-data-platform-engineer-enterprise-data-at-radiant?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-02",
+   "years": 5,
+   "keywords": [
+    "senior",
+    "data",
+    "platform",
+    "engineer",
+    "enterprise",
+    "data"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Quizlet",
+   "role": "Senior Data Scientist",
+   "category": "data",
+   "type": "job",
+   "pay": "$207K–$235K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "San Franciso (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "3 years of experience in Data Science at a consumer-facing technology company, with a focus on digital products (web or mobile applications)",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/senior-data-scientist-at-quizlet?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-02",
+   "years": 3,
+   "keywords": [
+    "senior",
+    "data",
+    "scientist"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Strava",
+   "role": "Senior Data Scientist",
+   "category": "data",
+   "type": "job",
+   "pay": "$205K–$225K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "4+ years of experience in data science or a related quantitative domain, with hands-on ownership of predictive models that informed business decisio",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/senior-data-scientist-at-strava?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-03",
+   "years": 4,
+   "keywords": [
+    "senior",
+    "data",
+    "scientist"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Oscar Health",
+   "role": "Senior Data Scientist, Pharmacy",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$164K–$215K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "New York (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "6+ years of industry or educational experience in a technical field",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/senior-data-scientist-pharmacy-at-oscar-health?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-22",
+   "years": 6,
+   "keywords": [
+    "senior",
+    "data",
+    "scientist",
+    "pharmacy"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Bain Capital Ventures",
+   "role": "Senior Finance Associate - Global Private Equity Analytics",
+   "category": "data",
+   "type": "job",
+   "pay": "$95K–$110K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Boston, United States of America (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "2–6 years of experience A genuine hard worker who wants to understand why, not just execute a task — someone who works proactively rather than waitin",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/senior-finance-associate-global-private-equity-analytics-at-bain-capital-ventures?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-21",
+   "years": 6,
+   "keywords": [
+    "senior",
+    "finance",
+    "associate",
+    "global",
+    "private",
+    "equity"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Grafana Labs",
+   "role": "Senior Full-Stack Engineer - Grafana Analytics| USA | Remote",
+   "category": "data",
+   "type": "job",
+   "pay": "$154K–$185K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/senior-full-stack-engineer-grafana-analytics-usa-remote-at-grafana-labs?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-20",
+   "years": null,
+   "keywords": [
+    "senior",
+    "full",
+    "stack",
+    "engineer",
+    "grafana",
+    "analytics"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Paradigm",
+   "role": "Senior Inside Sales Manager - CRO / Pharma",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$100K–$130K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/senior-inside-sales-manager-cro-pharma-at-paradigm?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-13",
+   "years": null,
+   "keywords": [
+    "senior",
+    "inside",
+    "sales",
+    "manager",
+    "cro",
+    "pharma"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Rally",
+   "role": "Senior Platform Engineer",
+   "category": "general",
+   "type": "job",
+   "pay": "$190K–$210K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "6+ years building and operating complex backend systems in production, ideally at a startup or high-ownership environment",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/senior-platform-engineer-at-rally?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-08",
+   "years": 6,
+   "keywords": [
+    "senior",
+    "platform",
+    "engineer"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Anduril",
+   "role": "Senior Product Analyst, Data & Analytics",
+   "category": "data",
+   "type": "job",
+   "pay": "$147K–$196K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Boston, Costa Mesa (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "5-7+ years of progressive experience in People Analytics, Business Intelligence, Product Analytics, or a related role, with demonstrated strategic imp",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/senior-product-analyst-data-analytics-at-anduril-industries?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-02",
+   "years": 7,
+   "keywords": [
+    "senior",
+    "product",
+    "analyst",
+    "data",
+    "analytics"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Rally",
+   "role": "Senior Product Engineer",
+   "category": "general",
+   "type": "job",
+   "pay": "$180K–$200K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "6+ years of experience architecting, building, and sustaining complex, production-grade web applications",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/senior-product-engineer-at-rally?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-08",
+   "years": 6,
+   "keywords": [
+    "senior",
+    "product",
+    "engineer"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Profluent",
+   "role": "Senior Research Associate II, In Vivo Pharmacology",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$114K–$121K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Emeryville (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "6+ years of hands-on in vivo rodent research in industry or a CRO",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/senior-research-associate-ii-in-vivo-pharmacology-at-profluent?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-24",
+   "years": 6,
+   "keywords": [
+    "senior",
+    "research",
+    "associate",
+    "vivo",
+    "pharmacology"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Instacart",
+   "role": "Senior Software Engineer II, Ads Data Solutions Engineering",
+   "category": "data",
+   "type": "job",
+   "pay": "$192K–$242K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "8+ years of software engineering experience (typically 10+ for this level) delivering and operating large‑scale backend/data systems; led cross‑team",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/senior-software-engineer-ii-ads-data-solutions-engineering-at-instacart-4?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-02",
+   "years": 8,
+   "keywords": [
+    "senior",
+    "software",
+    "engineer",
+    "ads",
+    "data",
+    "solutions"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Instacart",
+   "role": "Senior Software Engineer II, Ads Data Solutions Engineering",
+   "category": "data",
+   "type": "job",
+   "pay": "$192K–$242K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "8+ years of software engineering experience (typically 10+ for this level) delivering and operating large‑scale backend/data systems; led cross‑team",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/senior-software-engineer-ii-ads-data-solutions-engineering-at-instacart-5?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-03",
+   "years": 8,
+   "keywords": [
+    "senior",
+    "software",
+    "engineer",
+    "ads",
+    "data",
+    "solutions"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Coalition",
+   "role": "Senior Software Engineer, Scanning Engine",
+   "category": "general",
+   "type": "job",
+   "pay": "C$135K–C$150K",
+   "payPeriod": "year",
+   "currency": "CAD",
+   "where": "Remote (Canada only)",
+   "whoCanApply": [
+    "Canada"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/senior-software-engineer-scanning-engine-at-coalition-3?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-03",
+   "years": null,
+   "keywords": [
+    "senior",
+    "software",
+    "engineer",
+    "scanning",
+    "engine"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Coalition",
+   "role": "Senior Software Engineer, Scanning Engine",
+   "category": "general",
+   "type": "job",
+   "pay": "$130K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/senior-software-engineer-scanning-engine-at-coalition-4?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-03",
+   "years": null,
+   "keywords": [
+    "senior",
+    "software",
+    "engineer",
+    "scanning",
+    "engine"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Fivetran",
+   "role": "Senior Web Growth & Analytics Manager",
+   "category": "data",
+   "type": "job",
+   "pay": "$145K–$182K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Oakland (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/senior-web-growth-analytics-manager-at-fivetran?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-03",
+   "years": null,
+   "keywords": [
+    "senior",
+    "web",
+    "growth",
+    "analytics",
+    "manager"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Fivetran",
+   "role": "Senior Web Growth & Analytics Manager",
+   "category": "data",
+   "type": "job",
+   "pay": "$136K–$171K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Denver (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/senior-web-growth-analytics-manager-at-fivetran-2?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-03",
+   "years": null,
+   "keywords": [
+    "senior",
+    "web",
+    "growth",
+    "analytics",
+    "manager"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Cobot",
+   "role": "Site Operations Lead, AI Data Collection",
+   "category": "data",
+   "type": "job",
+   "pay": "$135K–$150K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Santa Clara (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "3+ years running operations in a 24/7 or multi-shift environment, such as a warehouse, lab, manufacturing floor, data center or event operations, in",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/site-operations-lead-ai-data-collection-at-cobot?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-04",
+   "years": 3,
+   "keywords": [
+    "site",
+    "operations",
+    "lead",
+    "data",
+    "collection"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Sierra",
+   "role": "Software Engineer, Agent - Healthcare",
+   "category": "health",
+   "type": "job",
+   "pay": "$180K–$390K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "New York, San Francisco (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "20 years ago",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/software-engineer-agent-healthcare-at-sierra-2?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-02-13",
+   "years": 20,
+   "keywords": [
+    "software",
+    "engineer",
+    "agent",
+    "healthcare"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "House Rx",
+   "role": "Specialty Pharmacist - Miami, FL",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$137K–$166K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Miami (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/specialty-pharmacist-miami-fl-at-house-rx-2?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-02",
+   "years": null,
+   "keywords": [
+    "specialty",
+    "pharmacist",
+    "miami"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Simility, a Paypal Service",
+   "role": "Sr Data Scientist",
+   "category": "data",
+   "type": "job",
+   "pay": "$144K–$213K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "New York, Chicago (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "25 years",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/sr-data-scientist-at-simility-a-paypal-service-16?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-02",
+   "years": null,
+   "keywords": [
+    "data",
+    "scientist"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Superluminal Medicines",
+   "role": "Sr. Scientist, In-Vivo Pharmacology",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$149K–$169K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Boston (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "5+ years of relevant experience",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/sr-scientist-in-vivo-pharmacology-at-superluminal-medicines?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-08",
+   "years": 5,
+   "keywords": [
+    "scientist",
+    "vivo",
+    "pharmacology"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Judi Health",
+   "role": "Staff Analyst, Analytics - Pharmacy Payment Integrity & Analytics",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$111K–$188K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Colorado, Charlotte, New York, Denver (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "4-6 years of experience in healthcare analytics, pharmacy analytics, PBM operations, claims auditing, or a related field",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/staff-analyst-analytics-pharmacy-payment-integrity-analytics-at-judi-health?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-14",
+   "years": 6,
+   "keywords": [
+    "staff",
+    "analyst",
+    "analytics",
+    "pharmacy",
+    "payment",
+    "integrity"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Radiant",
+   "role": "Staff Data Platform Engineer, Enterprise Data",
+   "category": "data",
+   "type": "job",
+   "pay": "$180K–$275K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "El Segundo (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "20 year operating life",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/staff-data-platform-engineer-enterprise-data-at-radiant-2?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-02",
+   "years": 10,
+   "keywords": [
+    "staff",
+    "data",
+    "platform",
+    "engineer",
+    "enterprise",
+    "data"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Abby Care",
+   "role": "Staff Healthcare Analyst",
+   "category": "data",
+   "type": "job",
+   "pay": "$180K–$220K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "San Francisco (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "5+ years of experience in healthcare/clinical analytics, health economics and outcomes research (HEOR), actuarial analytics, biostatistics, or popul",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/staff-healthcare-analyst-at-abby-care?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-10",
+   "years": 5,
+   "keywords": [
+    "staff",
+    "healthcare",
+    "analyst"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Teladoc Health",
+   "role": "Staff, Registered Dietitian (Full Time) - 100% Remote",
+   "category": "health",
+   "type": "job",
+   "pay": "$70K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "1 years of experience as licensed RD/RDN working independently · No visa sponsorship (stated in posting)",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/staff-registered-dietitian-full-time-100-remote-at-teladoc-health?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-08",
+   "years": 1,
+   "keywords": [
+    "staff",
+    "registered",
+    "dietitian",
+    "full",
+    "time",
+    "100"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Sierra",
+   "role": "Strategist, Agent Development - Healthcare",
+   "category": "health",
+   "type": "job",
+   "pay": "$200K–$290K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "San Francisco, New York (US)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "20 years ago",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/strategist-agent-development-healthcare-at-sierra-2?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-09-23",
+   "years": 20,
+   "keywords": [
+    "strategist",
+    "agent",
+    "development",
+    "healthcare"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Wonderful",
+   "role": "Vertical PM - Healthcare",
+   "category": "health",
+   "type": "job",
+   "pay": "$140K–$225K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Tel Aviv, London (Israel, UK)",
+   "whoCanApply": [
+    "Israel",
+    "UK"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "5+ years of product management, solutions or strategy experience in B2B or enterprise software",
+   "perk": "Full-time startup role",
+   "link": "https://standout.work/jobs/vertical-pm-healthcare-at-wonderful?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-10-08",
+   "years": 5,
+   "keywords": [
+    "vertical",
+    "healthcare"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Recursion",
+   "role": "Vice President, Clinical Pharmacology & Pharmacometrics",
+   "category": "pharma",
+   "type": "job",
+   "pay": "$354K–$443K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (New York only)",
+   "whoCanApply": [
+    "New York"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "15+ years of biotech or pharmaceutical industry experience, including significant leadership experience in Clinical Pharmacology, Pharmacometrics, Qu",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/vice-president-clinical-pharmacology-pharmacometrics-at-recursion?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-11-10",
+   "years": 15,
+   "keywords": [
+    "vice",
+    "president",
+    "clinical",
+    "pharmacology",
+    "pharmacometrics"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Elisity",
+   "role": "View role: Product Marketing Manager",
+   "category": "hr",
+   "type": "job",
+   "pay": "$100K–$150K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "5+ years in B2B product marketing, including hands-on time at a cybersecurity vendor",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/view-role-product-marketing-manager-at-elisity?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-12-07",
+   "years": 5,
+   "keywords": [
+    "view",
+    "role",
+    "product",
+    "marketing",
+    "manager"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Overview",
+   "role": "Vision Sales Engineer - San Francisco",
+   "category": "hr",
+   "type": "job",
+   "pay": "$90K–$140K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/vision-sales-engineer-san-francisco-at-overview-2?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-02-25",
+   "years": null,
+   "keywords": [
+    "vision",
+    "sales",
+    "engineer",
+    "san",
+    "francisco"
+   ],
+   "priority": 100
+  },
+  {
+   "company": "Overview",
+   "role": "Vision Sales Engineer (U.S. – Expansion)",
+   "category": "hr",
+   "type": "job",
+   "pay": "$250K",
+   "payPeriod": "year",
+   "currency": "USD",
+   "where": "Remote (US only)",
+   "whoCanApply": [
+    "US"
+   ],
+   "visa": "unknown",
+   "visaSource": "",
+   "needs": "See listing",
+   "perk": "Remote · Full-time startup role",
+   "link": "https://standout.work/jobs/vision-sales-engineer-u-s-expansion-at-overview?intro=864DF638",
+   "bounty": true,
+   "checked": "2026-12-08",
+   "posted": "2026-04-27",
+   "years": null,
+   "keywords": [
+    "vision",
+    "sales",
+    "engineer",
+    "expansion"
+   ],
+   "priority": 100
   }
  ]
 }
