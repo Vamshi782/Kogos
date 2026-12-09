@@ -118,7 +118,8 @@ h1 .line:nth-child(3)>span{animation-delay:.24s}
 .list{display:flex;flex-direction:column;gap:14px}
 .job{position:relative;background:linear-gradient(180deg,var(--s3),var(--s2));border:1px solid var(--ring2);border-radius:16px;padding:20px;overflow:hidden;
   opacity:0;transform:translateY(24px);transition:opacity .6s var(--ease),transform .6s var(--ease),border-color .3s,box-shadow .3s}
-.job.in{opacity:1;transform:none}
+.job.in,.job.now{opacity:1;transform:none}
+.job.now{transition:none}
 .job::before{content:'';position:absolute;inset:0;border-radius:16px;padding:1px;pointer-events:none;opacity:0;transition:opacity .4s;
   background:linear-gradient(130deg,var(--gold),transparent 40%,transparent 60%,var(--teal));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
 .job::after{content:'';position:absolute;width:260px;height:260px;border-radius:50%;left:var(--mx,50%);top:var(--my,0);transform:translate(-50%,-50%);
@@ -523,8 +524,8 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
   var autoMore="IntersectionObserver" in window?new IntersectionObserver(function(es){if(es[0].isIntersecting&&!$("more").hidden)page()},{rootMargin:"600px"}):null;
 
   function page(){
-    var list=$("list"),from=list.querySelectorAll(".job").length,to=Math.min(limit,shown.length);
-    for(var i=from;i<to;i++){var c=card(shown[i],i);list.appendChild(c);if(io)io.observe(c);else c.classList.add("in")}
+    var list=$("list"),from=list.querySelectorAll(".job").length,to=Math.min(limit,shown.length),first=from===0;
+    for(var i=from;i<to;i++){var c=card(shown[i],i);list.appendChild(c);if(first)c.classList.add("now");else if(io)io.observe(c);else c.classList.add("in")}
     $("more").hidden=to>=shown.length;
     limit+=PAGE;
   }
