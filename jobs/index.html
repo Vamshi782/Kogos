@@ -445,7 +445,7 @@ setTimeout(function(){document.documentElement.classList.add("done")},1600);
       shown=base.sort(function(a,b){
         if(state.sort==="pay")return (topPay(b)-topPay(a))||(prio(b)-prio(a))||(when(b)-when(a));
         if(state.sort==="new")return (when(b)-when(a))||(prio(b)-prio(a));
-        return (prio(b)-prio(a))||(topPay(b)-topPay(a))||(when(b)-when(a)); // featured (default)
+        return (prio(b)-prio(a))||(regionRank(a)-regionRank(b))||(topPay(b)-topPay(a))||(when(b)-when(a)); // featured: payout first, then region-fit, then pay
       });
     }
     var c=$("count");c.innerHTML="";c.appendChild(el("b",null,String(shown.length)));
