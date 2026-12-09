@@ -2,3 +2,7 @@ github-recovery-codes.txt
 *recovery-codes*
 *.recovery
 .claude/
+
+# macOS junk
+.DS_Store
+**/.DS_Store
