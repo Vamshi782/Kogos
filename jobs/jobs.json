@@ -16,7 +16,8 @@
    "checked": "2026-12-07",
    "needs": "Must be based in the US · US work authorization",
    "perk": "Work from home · flexible hours",
-   "posted": "2026-12-07"
+   "posted": "2026-12-07",
+   "priority": 0
   },
   {
    "company": "micro1",
@@ -33,7 +34,8 @@
    "checked": "2026-12-07",
    "needs": "US JD + active US bar license, 3–15 years · US work authorization",
    "perk": "Work from home · flexible hours",
-   "posted": "2026-12-07"
+   "posted": "2026-12-07",
+   "priority": 0
   },
   {
    "company": "micro1",
@@ -50,7 +52,8 @@
    "checked": "2026-12-07",
    "needs": "US legal research + Bluebook citation skills · US work authorization",
    "perk": "Work from home · flexible hours",
-   "posted": "2026-12-07"
+   "posted": "2026-12-07",
+   "priority": 0
   },
   {
    "company": "trivago",
@@ -80,7 +83,8 @@
     "marketing"
    ],
    "currency": "EUR",
-   "checked": "2026-12-07"
+   "checked": "2026-12-07",
+   "priority": 0
   },
   {
    "company": "HelloFresh",
@@ -106,7 +110,8 @@
     "data analyst"
    ],
    "currency": "EUR",
-   "checked": "2026-12-07"
+   "checked": "2026-12-07",
+   "priority": 0
   },
   {
    "company": "Ashford & St. Peter's Hospitals NHS",
@@ -136,7 +141,8 @@
     "NHS"
    ],
    "currency": "GBP",
-   "checked": "2026-12-07"
+   "checked": "2026-12-07",
+   "priority": 0
   },
   {
    "company": "Nottingham University Hospitals NHS",
@@ -166,7 +172,8 @@
     "NHS"
    ],
    "currency": "GBP",
-   "checked": "2026-12-07"
+   "checked": "2026-12-07",
+   "priority": 0
   },
   {
    "company": "Merck & Co. (MSD)",
@@ -197,7 +204,8 @@
     "statistical programming",
     "oncology"
    ],
-   "checked": "2026-12-07"
+   "checked": "2026-12-07",
+   "priority": 0
   },
   {
    "company": "Merck & Co. (MSD)",
@@ -227,7 +235,8 @@
     "foundation model",
     "PhD"
    ],
-   "checked": "2026-12-07"
+   "checked": "2026-12-07",
+   "priority": 0
   },
   {
    "company": "Merck & Co. (MSD)",
@@ -257,7 +266,8 @@
     "statistical programming",
     "clinical trials"
    ],
-   "checked": "2026-12-07"
+   "checked": "2026-12-07",
+   "priority": 0
   },
   {
    "company": "micro1",
@@ -284,7 +294,8 @@
     "signal processing",
     "machine learning",
     "biomedical"
-   ]
+   ],
+   "priority": 0
   },
   {
    "company": "micro1",
@@ -312,7 +323,8 @@
     "MSA",
     "NDA",
     "legal"
-   ]
+   ],
+   "priority": 0
   },
   {
    "company": "micro1",
@@ -339,7 +351,8 @@
     "graphic design",
     "photo editing",
     "image evaluation"
-   ]
+   ],
+   "priority": 0
   },
   {
    "company": "micro1",
@@ -366,7 +379,8 @@
     "cnc",
     "fusion 360",
     "manufacturing"
-   ]
+   ],
+   "priority": 0
   },
   {
    "company": "micro1",
@@ -393,7 +407,8 @@
     "cnc",
     "fusion 360",
     "multi-axis"
-   ]
+   ],
+   "priority": 0
   },
   {
    "company": "micro1",
@@ -420,7 +435,8 @@
     "5-axis",
     "mill-turn",
     "fusion 360"
-   ]
+   ],
+   "priority": 0
   },
   {
    "company": "micro1",
@@ -447,7 +463,8 @@
     "cam",
     "cnc",
     "fusion 360"
-   ]
+   ],
+   "priority": 0
   },
   {
    "company": "micro1",
@@ -473,7 +490,8 @@
     "lean 4",
     "mathematics",
     "theorem proving"
-   ]
+   ],
+   "priority": 0
   },
   {
    "company": "micro1",
@@ -500,7 +518,8 @@
     "mathlib",
     "mathematics",
     "theorem proving"
-   ]
+   ],
+   "priority": 0
   },
   {
    "company": "micro1",
@@ -527,7 +546,8 @@
     "pathologist",
     "medical annotation",
     "physician"
-   ]
+   ],
+   "priority": 0
   },
   {
    "company": "micro1",
@@ -556,7 +576,8 @@
     "physician",
     "internal medicine",
     "locum tenens"
-   ]
+   ],
+   "priority": 0
   },
   {
    "company": "micro1",
@@ -588,7 +609,8 @@
     "sales",
     "marketing",
     "business"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -617,7 +639,8 @@
     "teacher",
     "can",
     "based"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -647,7 +670,8 @@
     "professional",
     "domain",
     "expert"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -679,7 +703,8 @@
     "services",
     "professional",
     "domain"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -704,7 +729,8 @@
    "keywords": [
     "operations",
     "engineer"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -731,7 +757,8 @@
     "deos",
     "com",
     "smartphone"
-   ]
+   ],
+   "priority": 41
   },
   {
    "company": "micro1",
@@ -756,7 +783,8 @@
    "keywords": [
     "pharmacovigilance",
     "expert"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -782,7 +810,8 @@
     "regulatory",
     "affairs",
     "specialist"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -806,7 +835,8 @@
    "years": 5,
    "keywords": [
     "biostatistician"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -830,7 +860,8 @@
    "years": null,
    "keywords": [
     "architect"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -859,7 +890,8 @@
     "mandarin",
     "chinese",
     "speaking"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -888,7 +920,8 @@
     "expert",
     "russian",
     "speaking"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -916,7 +949,8 @@
     "expert",
     "portuguese",
     "speaking"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -944,7 +978,8 @@
     "expert",
     "polish",
     "speaking"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -972,7 +1007,8 @@
     "expert",
     "japanese",
     "speaking"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1000,7 +1036,8 @@
     "expert",
     "spanish",
     "speaking"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1028,7 +1065,8 @@
     "expert",
     "portuguese",
     "speaking"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1056,7 +1094,8 @@
     "expert",
     "polish",
     "speaking"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1084,7 +1123,8 @@
     "expert",
     "japanese",
     "speaking"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1112,7 +1152,8 @@
     "expert",
     "spanish",
     "speaking"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1140,7 +1181,8 @@
     "expert",
     "russian",
     "speaking"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1170,7 +1212,8 @@
     "expert",
     "french",
     "speaking"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1201,7 +1244,8 @@
     "expert",
     "french",
     "speaking"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1227,7 +1271,8 @@
     "senior",
     "webflow",
     "developer"
-   ]
+   ],
+   "priority": 83
   },
   {
    "company": "micro1",
@@ -1256,7 +1301,8 @@
     "engineer",
     "web",
     "marketing"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -1283,7 +1329,8 @@
     "engineer",
     "web",
     "marketing"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -1310,7 +1357,8 @@
     "medicine",
     "physician",
     "geriatrician"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1334,7 +1382,8 @@
    "years": 3,
    "keywords": [
     "rheumatologist"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1360,7 +1409,8 @@
     "otolaryngologist",
     "ent",
     "physician"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1385,7 +1435,8 @@
    "keywords": [
     "video",
     "evaluator"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -1411,7 +1462,8 @@
     "military",
     "operations",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1438,7 +1490,8 @@
     "intelligence",
     "surveillance",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1462,7 +1515,8 @@
    "years": 3,
    "keywords": [
     "lawyer"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1487,7 +1541,8 @@
    "keywords": [
     "derivatives",
     "counsel"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1515,7 +1570,8 @@
     "talent",
     "acquisition",
     "specialist"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -1540,7 +1596,8 @@
    "keywords": [
     "orthopedic",
     "surgery"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1567,7 +1624,8 @@
     "civil",
     "litigation",
     "attorney"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1593,7 +1651,8 @@
     "godot",
     "game",
     "developer"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -1619,7 +1678,8 @@
     "senior",
     "software",
     "engineer"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1647,7 +1707,8 @@
     "remote",
     "licensed",
     "therapist"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -1673,7 +1734,8 @@
     "protective",
     "coatings",
     "inspector"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1700,7 +1762,8 @@
     "damage",
     "claims",
     "examiner"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1727,7 +1790,8 @@
     "and",
     "escalator",
     "adjuster"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1756,7 +1820,8 @@
     "expert",
     "allied",
     "government"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1783,7 +1848,8 @@
    "keywords": [
     "grc",
     "engineer"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -1809,7 +1875,8 @@
     "senior",
     "book",
     "editor"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -1835,7 +1902,8 @@
     "computational",
     "neuroscientist",
     "training"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1862,7 +1930,8 @@
     "and",
     "integrations",
     "swe"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1890,7 +1959,8 @@
     "and",
     "frameworks",
     "swe"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1916,7 +1986,8 @@
     "materials",
     "science",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1941,7 +2012,8 @@
    "keywords": [
     "trainer",
     "swe"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -1970,7 +2042,8 @@
     "model",
     "training",
     "post"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -1999,7 +2072,8 @@
     "model",
     "training",
     "applied"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -2028,7 +2102,8 @@
     "model",
     "training",
     "infra"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -2056,7 +2131,8 @@
     "inpatient",
     "medical",
     "coder"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2086,7 +2162,8 @@
     "advisor",
     "south",
     "korea"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2113,7 +2190,8 @@
     "health",
     "domain",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2138,7 +2216,8 @@
    "keywords": [
     "general",
     "surgeon"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2165,7 +2244,8 @@
     "care",
     "physician",
     "intensivist"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2192,7 +2272,8 @@
     "marketing",
     "design",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2217,7 +2298,8 @@
    "keywords": [
     "software",
     "engineer"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2242,7 +2324,8 @@
    "keywords": [
     "data",
     "scientist"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2272,7 +2355,8 @@
     "expert",
     "south",
     "korea"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2303,7 +2387,8 @@
     "intelligence",
     "expert",
     "south"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2329,7 +2414,8 @@
     "military",
     "operations",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2356,7 +2442,8 @@
     "intelligence",
     "surveillance",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2382,7 +2469,8 @@
     "intelligence",
     "agency",
     "officer"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2409,7 +2497,8 @@
     "operations",
     "collection",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2435,7 +2524,8 @@
     "humanitarian",
     "aid",
     "representative"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2460,7 +2550,8 @@
    "keywords": [
     "defense",
     "analyst"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2488,7 +2579,8 @@
     "military",
     "operations",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2514,7 +2606,8 @@
     "irregular",
     "warfare",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2542,7 +2635,8 @@
     "intelligence",
     "sigint",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2568,7 +2662,8 @@
     "military",
     "legal",
     "advisor"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2594,7 +2689,8 @@
     "geopolitical",
     "risk",
     "advisor"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2622,7 +2718,8 @@
     "and",
     "readiness",
     "advisor"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2651,7 +2748,8 @@
     "intelligence",
     "surveillance",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2676,7 +2774,8 @@
    "keywords": [
     "procurement",
     "clerk"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -2705,7 +2804,8 @@
     "liability",
     "and",
     "property"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2735,7 +2835,8 @@
     "and",
     "disaster",
     "inspector"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2764,7 +2865,8 @@
     "specialist",
     "south",
     "korea"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2792,7 +2894,8 @@
     "equipment",
     "auction",
     "inspector"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2820,7 +2923,8 @@
     "and",
     "cargo",
     "inspector"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2848,7 +2952,8 @@
     "and",
     "quoting",
     "specialist"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -2873,7 +2978,8 @@
    "keywords": [
     "marketing",
     "director"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -2899,7 +3005,8 @@
     "marketing",
     "analytics",
     "lead"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -2925,7 +3032,8 @@
     "growth",
     "marketing",
     "manager"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -2952,7 +3060,8 @@
     "and",
     "community",
     "lead"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -2980,7 +3089,8 @@
     "commercial",
     "marketing",
     "lead"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -3009,7 +3119,8 @@
     "and",
     "pre",
     "incident"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -3038,7 +3149,8 @@
     "foreman",
     "and",
     "estimator"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -3062,7 +3174,8 @@
    "years": null,
    "keywords": [
     "generalist"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -3090,7 +3203,8 @@
     "dashcam",
     "event",
     "reviewer"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -3117,7 +3231,8 @@
     "field",
     "service",
     "technician"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -3144,7 +3259,8 @@
     "security",
     "technology",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -3169,7 +3285,8 @@
    "keywords": [
     "travel",
     "agent"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -3198,7 +3315,8 @@
     "citation",
     "review",
     "specialist"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -3225,7 +3343,8 @@
     "delivery",
     "claims",
     "specialist"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -3252,7 +3371,8 @@
     "stack",
     "software",
     "engineer"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -3277,7 +3397,8 @@
    "keywords": [
     "head",
     "communications"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -3304,7 +3425,8 @@
     "electronics",
     "quality",
     "engineer"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -3331,7 +3453,8 @@
     "metallurgist",
     "welding",
     "inspector"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -3358,7 +3481,8 @@
     "aviation",
     "maintenance",
     "inspector"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -3387,7 +3511,8 @@
     "field",
     "ops",
     "lead"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -3412,7 +3537,8 @@
    "keywords": [
     "source",
     "inspection"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -3441,7 +3567,8 @@
     "expert",
     "liability",
     "property"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -3470,7 +3597,8 @@
     "and",
     "draft",
     "surveyor"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -3499,7 +3627,8 @@
     "and",
     "condition",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -3528,7 +3657,8 @@
     "and",
     "evidence",
     "review"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -3557,7 +3687,8 @@
     "and",
     "imaging",
     "specialist"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -3586,7 +3717,8 @@
     "and",
     "maintenance",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -3613,7 +3745,8 @@
     "flight",
     "operations",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -3639,7 +3772,8 @@
     "grocery",
     "store",
     "associate"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -3665,7 +3799,8 @@
     "electronics",
     "sales",
     "associate"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -3690,7 +3825,8 @@
    "keywords": [
     "defense",
     "analyst"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -3720,7 +3856,8 @@
     "federal",
     "state",
     "remote"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -3751,7 +3888,8 @@
     "claims",
     "specialist",
     "remote"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -3782,7 +3920,8 @@
     "opportunity",
     "eeo",
     "specialist"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -3811,7 +3950,8 @@
     "procurement",
     "specialist",
     "remote"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -3837,7 +3977,8 @@
     "domain",
     "researcher",
     "finance"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -3865,7 +4006,8 @@
     "staff",
     "data",
     "engineering"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -3895,7 +4037,8 @@
     "deployed",
     "engineer",
     "government"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -3922,7 +4065,8 @@
     "technical",
     "staff",
     "infrastructure"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -3951,7 +4095,8 @@
     "ready",
     "assets",
     "digital"
-   ]
+   ],
+   "priority": 71
   },
   {
    "company": "micro1",
@@ -3976,7 +4121,8 @@
    "keywords": [
     "data",
     "annotator"
-   ]
+   ],
+   "priority": 41
   },
   {
    "company": "micro1",
@@ -4000,7 +4146,8 @@
    "years": 2,
    "keywords": [
     "attorney"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4025,7 +4172,8 @@
    "keywords": [
     "legal",
     "counsel"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4051,7 +4199,8 @@
     "junior",
     "transactional",
     "attorney"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4075,7 +4224,8 @@
    "years": 4,
    "keywords": [
     "oncologist"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4101,7 +4251,8 @@
     "investment",
     "funds",
     "attorney"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4127,7 +4278,8 @@
     "internal",
     "medicine",
     "physician"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4153,7 +4305,8 @@
     "product",
     "manager",
     "enterprise"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -4180,7 +4333,8 @@
    "keywords": [
     "inpatient",
     "coder"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4209,7 +4363,8 @@
     "inpatient",
     "medical",
     "coder"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -4235,7 +4390,8 @@
     "infectious",
     "disease",
     "physician"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4263,7 +4419,8 @@
     "gynecology",
     "gyn",
     "physician"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4291,7 +4448,8 @@
     "marketing",
     "operations",
     "lead"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -4320,7 +4478,8 @@
     "calibration",
     "sim",
     "real"
-   ]
+   ],
+   "priority": 71
   },
   {
    "company": "micro1",
@@ -4352,7 +4511,8 @@
     "individual",
     "income",
     "tax"
-   ]
+   ],
+   "priority": 71
   },
   {
    "company": "micro1",
@@ -4383,7 +4543,8 @@
     "senior",
     "corporate",
     "counsel"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -4409,7 +4570,8 @@
     "physician",
     "expert",
     "panel"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4433,7 +4595,8 @@
    "years": 3,
    "keywords": [
     "endocrinologist"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4457,7 +4620,8 @@
    "years": 3,
    "keywords": [
     "ophthalmologist"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4481,7 +4645,8 @@
    "years": 3,
    "keywords": [
     "nephrologist"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4507,7 +4672,8 @@
     "forward",
     "deployed",
     "engineer"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4531,7 +4697,8 @@
    "years": 3,
    "keywords": [
     "dermatologist"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4557,7 +4724,8 @@
    "years": null,
    "keywords": [
     "macroeconomist"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -4583,7 +4751,8 @@
     "special",
     "forces",
     "operator"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4609,7 +4778,8 @@
     "weapons",
     "systems",
     "operator"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4636,7 +4806,8 @@
     "combat",
     "operations",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4664,7 +4835,8 @@
     "analyst",
     "national",
     "security"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4691,7 +4863,8 @@
     "operations",
     "ihl",
     "expert"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -4715,7 +4888,8 @@
    "years": 3,
    "keywords": [
     "lawyer"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4740,7 +4914,8 @@
    "keywords": [
     "general",
     "counsel"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4765,7 +4940,8 @@
    "keywords": [
     "transactional",
     "attorney"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4790,7 +4966,8 @@
    "keywords": [
     "fighter",
     "pilot"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4817,7 +4994,8 @@
     "architect",
     "backend",
     "developer"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4843,7 +5021,8 @@
     "human",
     "data",
     "manager"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4872,7 +5051,8 @@
     "senior",
     "tax",
     "reviewer"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4900,7 +5080,8 @@
     "toast",
     "pos",
     "user"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4927,7 +5108,8 @@
     "natural",
     "sweetener",
     "discovery"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4955,7 +5137,8 @@
     "plastics",
     "additives",
     "formulation"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -4983,7 +5166,8 @@
     "consumer",
     "household",
     "products"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -5009,7 +5193,8 @@
     "trainer",
     "life",
     "sciences"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -5034,7 +5219,8 @@
    "keywords": [
     "radiation",
     "oncologist"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -5060,7 +5246,8 @@
     "military",
     "operations",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -5089,7 +5276,8 @@
     "learning",
     "assessment",
     "specialist"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -5116,7 +5304,8 @@
     "analyst",
     "drone",
     "maritime"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -5142,7 +5331,8 @@
    "years": null,
    "keywords": [
     "lawyer"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -5169,7 +5359,8 @@
    "keywords": [
     "law",
     "student"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -5194,7 +5385,8 @@
    "keywords": [
     "junior",
     "lawyer"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -5223,7 +5415,8 @@
     "robotics",
     "cnc",
     "parts"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -5252,7 +5445,8 @@
     "precision",
     "cnc",
     "parts"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -5281,7 +5475,8 @@
     "semiconductor",
     "vacuum",
     "hardware"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -5307,7 +5502,8 @@
     "forward",
     "deployed",
     "engineer"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -5336,7 +5532,8 @@
     "science",
     "computational",
     "physics"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -5362,7 +5559,8 @@
     "domain",
     "researcher",
     "medical"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -5388,7 +5586,8 @@
     "domain",
     "researcher",
     "finance"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -5414,7 +5613,8 @@
     "domain",
     "researcher",
     "legal"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -5442,7 +5642,8 @@
     "federal",
     "budget",
     "analyst"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -5470,7 +5671,8 @@
     "federal",
     "grants",
     "specialist"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -5498,7 +5700,8 @@
     "federal",
     "special",
     "agent"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -5527,7 +5730,8 @@
     "specialist",
     "security",
     "systems"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -5555,7 +5759,8 @@
     "claims",
     "specialist",
     "remote"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -5586,7 +5791,8 @@
     "federal",
     "regulatory",
     "analyst"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -5614,7 +5820,8 @@
     "federal",
     "government",
     "auditor"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -5644,7 +5851,8 @@
     "federal",
     "agency",
     "experience"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -5674,7 +5882,8 @@
     "contributor",
     "college",
     "students"
-   ]
+   ],
+   "priority": 41
   },
   {
    "company": "micro1",
@@ -5700,7 +5909,8 @@
     "gravador",
     "deos",
     "casa"
-   ]
+   ],
+   "priority": 41
   },
   {
    "company": "micro1",
@@ -5727,7 +5937,8 @@
     "researcher",
     "research",
     "program"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -5757,7 +5968,8 @@
     "employee",
     "relations",
     "specialist"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -5787,7 +5999,8 @@
     "claims",
     "specialist",
     "remote"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -5818,7 +6031,8 @@
     "opportunity",
     "eeo",
     "specialist"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -5843,7 +6057,8 @@
    "keywords": [
     "contract",
     "attorney"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -5870,7 +6085,8 @@
     "counsel",
     "isda",
     "specialist"
-   ]
+   ],
+   "priority": 100
   },
   {
    "company": "micro1",
@@ -5897,7 +6113,8 @@
    "keywords": [
     "contracts",
     "attorney"
-   ]
+   ],
+   "priority": 100
   },
   {
    "company": "micro1",
@@ -5924,7 +6141,8 @@
    "keywords": [
     "commercial",
     "attorney"
-   ]
+   ],
+   "priority": 100
   },
   {
    "company": "micro1",
@@ -5950,7 +6168,8 @@
     "saas",
     "contracts",
     "counsel"
-   ]
+   ],
+   "priority": 100
   },
   {
    "company": "micro1",
@@ -5979,7 +6198,8 @@
     "aerospace",
     "cnc",
     "parts"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -6009,7 +6229,8 @@
     "consumer",
     "safety",
     "security"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -6035,7 +6256,8 @@
     "humanitarian",
     "aid",
     "representative"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -6061,7 +6283,8 @@
     "military",
     "legal",
     "advisor"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -6090,7 +6313,8 @@
     "parcel",
     "claims",
     "examiner"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -6119,7 +6343,8 @@
     "mental",
     "health",
     "clinician"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -6146,7 +6371,8 @@
    "keywords": [
     "clinical",
     "psychologist"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -6172,7 +6398,8 @@
    "years": null,
    "keywords": [
     "psychiatrist"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -6199,7 +6426,8 @@
    "keywords": [
     "registered",
     "nurse"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -6227,7 +6455,8 @@
     "inpatient",
     "medical",
     "coder"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -6255,7 +6484,8 @@
     "certified",
     "inpatient",
     "coder"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -6283,7 +6513,8 @@
     "inpatient",
     "coder",
     "ccs"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -6312,7 +6543,8 @@
     "coder",
     "ccs",
     "cic"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -6339,7 +6571,8 @@
    "keywords": [
     "medical",
     "coder"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -6367,7 +6600,8 @@
     "inpatient",
     "care",
     "physician"
-   ]
+   ],
+   "priority": 95
   },
   {
    "company": "micro1",
@@ -6392,7 +6626,8 @@
    "keywords": [
     "hospitalist",
     "physician"
-   ]
+   ],
+   "priority": 95
   },
   {
    "company": "micro1",
@@ -6420,7 +6655,8 @@
     "family",
     "medicine",
     "physician"
-   ]
+   ],
+   "priority": 95
   },
   {
    "company": "micro1",
@@ -6444,7 +6680,8 @@
    "years": null,
    "keywords": [
     "statistician"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -6469,7 +6706,8 @@
    "keywords": [
     "mechanical",
     "engineer"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -6496,7 +6734,8 @@
     "sciences",
     "research",
     "assistant"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -6522,7 +6761,8 @@
     "finance",
     "accounting",
     "expert"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -6550,7 +6790,8 @@
     "tax",
     "expert",
     "cpa"
-   ]
+   ],
+   "priority": 71
   },
   {
    "company": "micro1",
@@ -6575,7 +6816,8 @@
    "keywords": [
     "lean",
     "developer"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -6600,7 +6842,8 @@
    "keywords": [
     "mathematics",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -6626,7 +6869,8 @@
    "years": null,
    "keywords": [
     "psychiatrist"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -6653,7 +6897,8 @@
    "keywords": [
     "psychology",
     "phd"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -6679,7 +6924,8 @@
     "inpatient",
     "facility",
     "coder"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -6710,7 +6956,8 @@
     "legal",
     "product",
     "lead"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -6736,7 +6983,8 @@
     "talent",
     "support",
     "specialist"
-   ]
+   ],
+   "priority": 83
   },
   {
    "company": "micro1",
@@ -6766,7 +7014,8 @@
     "collection",
     "specialist",
     "based"
-   ]
+   ],
+   "priority": 41
   },
   {
    "company": "micro1",
@@ -6796,7 +7045,8 @@
     "physician",
     "mexico",
     "only"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -6823,7 +7073,8 @@
     "programming",
     "software",
     "engineer"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -6849,7 +7100,8 @@
     "cuda",
     "engineering",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -6874,7 +7126,8 @@
    "keywords": [
     "music",
     "teacher"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -6901,7 +7154,8 @@
     "customer",
     "support",
     "specialist"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -6928,7 +7182,8 @@
     "customer",
     "support",
     "specialist"
-   ]
+   ],
+   "priority": 71
   },
   {
    "company": "micro1",
@@ -6955,7 +7210,8 @@
     "customer",
     "service",
     "specialist"
-   ]
+   ],
+   "priority": 71
   },
   {
    "company": "micro1",
@@ -6981,7 +7237,8 @@
     "research",
     "marketing",
     "lead"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -7009,7 +7266,8 @@
     "and",
     "defense",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -7038,7 +7296,8 @@
     "a7r",
     "remote",
     "project"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -7066,7 +7325,8 @@
     "home",
     "video",
     "recorder"
-   ]
+   ],
+   "priority": 41
   },
   {
    "company": "micro1",
@@ -7093,7 +7353,8 @@
     "video",
     "recorder",
     "latam"
-   ]
+   ],
+   "priority": 41
   },
   {
    "company": "micro1",
@@ -7121,7 +7382,8 @@
     "home",
     "video",
     "recorder"
-   ]
+   ],
+   "priority": 41
   },
   {
    "company": "micro1",
@@ -7152,7 +7414,8 @@
     "strategic",
     "competition",
     "advisor"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -7178,7 +7441,8 @@
     "travel",
     "operations",
     "specialist"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -7207,7 +7471,8 @@
     "sme",
     "evaluation",
     "contract"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -7235,7 +7500,8 @@
     "home",
     "video",
     "recorder"
-   ]
+   ],
+   "priority": 41
   },
   {
    "company": "micro1",
@@ -7264,7 +7530,8 @@
     "video",
     "generalist",
     "based"
-   ]
+   ],
+   "priority": 41
   },
   {
    "company": "micro1",
@@ -7292,7 +7559,8 @@
     "smartphone",
     "video",
     "recorder"
-   ]
+   ],
+   "priority": 41
   },
   {
    "company": "micro1",
@@ -7316,7 +7584,8 @@
    "years": 3,
    "keywords": [
     "designer"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -7344,7 +7613,8 @@
     "entry",
     "specialist",
     "latam"
-   ]
+   ],
+   "priority": 41
   },
   {
    "company": "micro1",
@@ -7371,7 +7641,8 @@
     "video",
     "recorder",
     "latam"
-   ]
+   ],
+   "priority": 41
   },
   {
    "company": "micro1",
@@ -7398,7 +7669,8 @@
     "deos",
     "com",
     "smartphone"
-   ]
+   ],
+   "priority": 41
   },
   {
    "company": "micro1",
@@ -7424,7 +7696,8 @@
     "customer",
     "experience",
     "specialist"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -7449,7 +7722,8 @@
    "keywords": [
     "professional",
     "shopper"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -7474,7 +7748,8 @@
    "keywords": [
     "category",
     "manager"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -7500,7 +7775,8 @@
     "data",
     "partnerships",
     "manager"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -7525,7 +7801,8 @@
    "keywords": [
     "product",
     "owner"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -7551,7 +7828,8 @@
     "quantitative",
     "rates",
     "researcher"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -7576,7 +7854,8 @@
    "keywords": [
     "rates",
     "trader"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -7604,7 +7883,8 @@
     "visual",
     "content",
     "evaluator"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -7632,7 +7912,8 @@
     "deployed",
     "engineer",
     "afde"
-   ]
+   ],
+   "priority": 83
   },
   {
    "company": "micro1",
@@ -7658,7 +7939,8 @@
     "veterans",
     "intelligence",
     "expert"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -7687,7 +7969,8 @@
     "human",
     "rights",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -7712,7 +7995,8 @@
    "keywords": [
     "veterans",
     "program"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -7738,7 +8022,8 @@
     "referral",
     "partnerships",
     "manager"
-   ]
+   ],
+   "priority": 83
   },
   {
    "company": "micro1",
@@ -7763,7 +8048,8 @@
    "keywords": [
     "stem",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -7789,7 +8075,8 @@
     "mechanical",
     "engineering",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -7814,7 +8101,8 @@
    "keywords": [
     "hardware",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -7839,7 +8127,8 @@
    "keywords": [
     "aerodynamics",
     "expert"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -7866,7 +8155,8 @@
     "data",
     "scientist",
     "kaggle"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -7890,7 +8180,8 @@
    "years": null,
    "keywords": [
     "engineer"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -7923,7 +8214,8 @@
     "and",
     "switzerland"
    ],
-   "languageReq": "French (Belgium and Switzerland)"
+   "languageReq": "French (Belgium and Switzerland)",
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -7948,7 +8240,8 @@
    "keywords": [
     "litigation",
     "attorney"
-   ]
+   ],
+   "priority": 100
   },
   {
    "company": "micro1",
@@ -7972,7 +8265,8 @@
    "years": 3,
    "keywords": [
     "attorney"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -7997,7 +8291,8 @@
    "keywords": [
     "legal",
     "counsel"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -8025,7 +8320,8 @@
     "personal",
     "injury",
     "lawyer"
-   ]
+   ],
+   "priority": 100
   },
   {
    "company": "micro1",
@@ -8052,7 +8348,8 @@
    "keywords": [
     "employment",
     "lawyer"
-   ]
+   ],
+   "priority": 100
   },
   {
    "company": "micro1",
@@ -8079,7 +8376,8 @@
    "keywords": [
     "tax",
     "attorney"
-   ]
+   ],
+   "priority": 100
   },
   {
    "company": "micro1",
@@ -8105,7 +8403,8 @@
    "years": 3,
    "keywords": [
     "lawyer"
-   ]
+   ],
+   "priority": 100
   },
   {
    "company": "micro1",
@@ -8135,7 +8434,8 @@
     "expert",
     "canada"
    ],
-   "languageReq": "French (Canada)"
+   "languageReq": "French (Canada)",
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -8165,7 +8465,8 @@
     "expert",
     "france"
    ],
-   "languageReq": "French (France)"
+   "languageReq": "French (France)",
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -8195,7 +8496,8 @@
     "expert",
     "portugal"
    ],
-   "languageReq": "Portuguese (Portugal)"
+   "languageReq": "Portuguese (Portugal)",
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -8221,7 +8523,8 @@
     "unreal",
     "engine",
     "developer"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -8251,7 +8554,8 @@
     "expert",
     "brazil"
    ],
-   "languageReq": "Portuguese (Brazil)"
+   "languageReq": "Portuguese (Brazil)",
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -8279,7 +8583,8 @@
     "expert",
     "latam"
    ],
-   "languageReq": "Spanish (LATAM)"
+   "languageReq": "Spanish (LATAM)",
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -8309,7 +8614,8 @@
     "expert",
     "mexico"
    ],
-   "languageReq": "Spanish (Mexico)"
+   "languageReq": "Spanish (Mexico)",
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -8334,7 +8640,8 @@
    "keywords": [
     "agent",
     "tester"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -8360,7 +8667,8 @@
     "machine",
     "learning",
     "researcher"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -8387,7 +8695,8 @@
     "scientists",
     "machine",
     "learning"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -8415,7 +8724,8 @@
     "expert",
     "spain"
    ],
-   "languageReq": "Spanish (Spain)"
+   "languageReq": "Spanish (Spain)",
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -8441,7 +8751,8 @@
     "commerce",
     "simulation",
     "expert"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -8468,7 +8779,8 @@
     "data",
     "catalog",
     "specialist"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -8494,7 +8806,8 @@
     "legal",
     "research",
     "attorney"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -8520,7 +8833,8 @@
     "engineer",
     "internal",
     "platforms"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -8548,7 +8862,8 @@
     "gravity",
     "and",
     "holography"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -8577,7 +8892,8 @@
     "optics",
     "and",
     "atomic"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -8604,7 +8920,8 @@
     "expert",
     "phd",
     "postdoc"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -8632,7 +8949,8 @@
     "360",
     "video",
     "recorder"
-   ]
+   ],
+   "priority": 41
   },
   {
    "company": "micro1",
@@ -8660,7 +8978,8 @@
     "expert",
     "philippines"
    ],
-   "languageReq": "English (Philippines)"
+   "languageReq": "English (Philippines)",
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -8690,7 +9009,8 @@
     "new",
     "zealand"
    ],
-   "languageReq": "English (Australia & New Zealand)"
+   "languageReq": "English (Australia & New Zealand)",
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -8718,7 +9038,8 @@
     "expert",
     "nigeria"
    ],
-   "languageReq": "English (Nigeria)"
+   "languageReq": "English (Nigeria)",
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -8746,7 +9067,8 @@
     "expert",
     "india"
    ],
-   "languageReq": "Indian English"
+   "languageReq": "Indian English",
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -8775,7 +9097,8 @@
     "south",
     "africa"
    ],
-   "languageReq": "English (South Africa)"
+   "languageReq": "English (South Africa)",
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -8805,7 +9128,8 @@
     "expert",
     "canada"
    ],
-   "languageReq": "English (Canada)"
+   "languageReq": "English (Canada)",
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -8833,7 +9157,8 @@
     "expert",
     "ireland"
    ],
-   "languageReq": "English (Ireland)"
+   "languageReq": "English (Ireland)",
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -8864,7 +9189,8 @@
     "united",
     "states"
    ],
-   "languageReq": "English (United States)"
+   "languageReq": "English (United States)",
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -8893,7 +9219,8 @@
     "great",
     "britain"
    ],
-   "languageReq": "English (Great Britain)"
+   "languageReq": "English (Great Britain)",
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -8920,7 +9247,8 @@
    "keywords": [
     "hematology",
     "physician"
-   ]
+   ],
+   "priority": 98
   },
   {
    "company": "micro1",
@@ -8949,7 +9277,8 @@
     "forward",
     "deployed",
     "gov"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -8975,7 +9304,8 @@
     "passport",
     "acceptance",
     "agent"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -9001,7 +9331,8 @@
     "medicare",
     "enrollment",
     "specialist"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -9027,7 +9358,8 @@
     "ship",
     "medicare",
     "counselor"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -9052,7 +9384,8 @@
    "keywords": [
     "passport",
     "specialist"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -9077,7 +9410,8 @@
    "keywords": [
     "eligibility",
     "specialist"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -9103,7 +9437,8 @@
     "veterans",
     "service",
     "officer"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -9129,7 +9464,8 @@
     "financial",
     "aid",
     "advisor"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -9158,7 +9494,8 @@
     "financial",
     "platform",
     "infra"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -9185,7 +9522,8 @@
     "credit",
     "research",
     "expert"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -9211,7 +9549,8 @@
     "investment",
     "banking",
     "associate"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -9239,7 +9578,8 @@
     "staff",
     "platform",
     "engineering"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -9266,7 +9606,8 @@
     "engineering",
     "internal",
     "platforms"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "micro1",
@@ -9295,7 +9636,8 @@
     "senior",
     "commercial",
     "underwriter"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -9322,7 +9664,8 @@
     "machine",
     "learning",
     "engineer"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -9350,7 +9693,8 @@
     "student",
     "loan",
     "counselor"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -9376,7 +9720,8 @@
     "prompt",
     "response",
     "evaluator"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -9405,7 +9750,8 @@
     "loan",
     "servicing",
     "specialist"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "micro1",
@@ -9430,7 +9776,8 @@
    "keywords": [
     "medical",
     "doctor"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -9456,7 +9803,8 @@
     "emergency",
     "medicine",
     "physician"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -9482,7 +9830,8 @@
     "software",
     "engineer",
     "backend"
-   ]
+   ],
+   "priority": 100
   },
   {
    "company": "micro1",
@@ -9506,7 +9855,8 @@
    "years": 4,
    "keywords": [
     "radiologist"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -9532,7 +9882,8 @@
     "family",
     "medicine",
     "physician"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -9557,7 +9908,8 @@
    "keywords": [
     "software",
     "engineer"
-   ]
+   ],
+   "priority": 100
   },
   {
    "company": "micro1",
@@ -9585,7 +9937,8 @@
     "open",
     "source",
     "contributions"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -9612,7 +9965,8 @@
    "keywords": [
     "medical",
     "oncologist"
-   ]
+   ],
+   "priority": 98
   },
   {
    "company": "micro1",
@@ -9638,7 +9992,8 @@
    "years": 2,
    "keywords": [
     "hematologist"
-   ]
+   ],
+   "priority": 98
   },
   {
    "company": "micro1",
@@ -9667,7 +10022,8 @@
     "hematology",
     "oncology",
     "physician"
-   ]
+   ],
+   "priority": 98
   },
   {
    "company": "micro1",
@@ -9693,7 +10049,8 @@
     "codeforces",
     "problem",
     "setter"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -9720,7 +10077,8 @@
     "mbse",
     "engineer",
     "sysml"
-   ]
+   ],
+   "priority": 100
   },
   {
    "company": "micro1",
@@ -9748,7 +10106,8 @@
     "music",
     "teacher",
     "musician"
-   ]
+   ],
+   "priority": 58
   },
   {
    "company": "micro1",
@@ -9776,7 +10135,8 @@
     "hematology",
     "oncology",
     "physician"
-   ]
+   ],
+   "priority": 98
   },
   {
    "company": "micro1",
@@ -9802,7 +10162,8 @@
     "engineer",
     "internal",
     "platforms"
-   ]
+   ],
+   "priority": 0
   },
   {
    "company": "micro1",
@@ -9831,7 +10192,8 @@
     "expert",
     "romanian",
     "speaking"
-   ]
+   ],
+   "priority": 0
   },
   {
    "company": "micro1",
@@ -9857,7 +10219,8 @@
     "internal",
     "medicine",
     "hospitalist"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -9883,7 +10246,8 @@
     "family",
     "medicine",
     "hospitalist"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "micro1",
@@ -9913,7 +10277,8 @@
     "enterprise",
     "agent",
     "testing"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "Mercor",
@@ -9945,7 +10310,8 @@
     "Sharing",
     "Your",
     "Fitness"
-   ]
+   ],
+   "priority": 0
   },
   {
    "company": "Mercor",
@@ -9974,7 +10340,8 @@
     "Must",
     "own",
     "MacBook"
-   ]
+   ],
+   "priority": 79
   },
   {
    "company": "Mercor",
@@ -10004,7 +10371,8 @@
     "Parents",
     "Kids",
     "Age"
-   ]
+   ],
+   "priority": 77
   },
   {
    "company": "Mercor",
@@ -10034,7 +10402,8 @@
     "Cloud",
     "Infra",
     "Must"
-   ]
+   ],
+   "priority": 79
   },
   {
    "company": "Mercor",
@@ -10060,7 +10429,8 @@
    "keywords": [
     "Retail",
     "Trader"
-   ]
+   ],
+   "priority": 69
   },
   {
    "company": "Mercor",
@@ -10090,7 +10460,8 @@
     "Must",
     "own",
     "MacBook"
-   ]
+   ],
+   "priority": 79
   },
   {
    "company": "Mercor",
@@ -10118,7 +10489,8 @@
     "Must",
     "own",
     "MacBook"
-   ]
+   ],
+   "priority": 79
   },
   {
    "company": "Mercor",
@@ -10148,7 +10520,8 @@
     "Circuits",
     "Control",
     "Must"
-   ]
+   ],
+   "priority": 79
   },
   {
    "company": "Mercor",
@@ -10178,7 +10551,8 @@
     "Must",
     "own",
     "MacBook"
-   ]
+   ],
+   "priority": 79
   },
   {
    "company": "Mercor",
@@ -10206,7 +10580,8 @@
     "Must",
     "own",
     "MacBook"
-   ]
+   ],
+   "priority": 79
   },
   {
    "company": "Mercor",
@@ -10236,7 +10611,8 @@
     "Must",
     "own",
     "MacBook"
-   ]
+   ],
+   "priority": 79
   },
   {
    "company": "Mercor",
@@ -10265,7 +10641,8 @@
     "Must",
     "own",
     "MacBook"
-   ]
+   ],
+   "priority": 79
   },
   {
    "company": "Mercor",
@@ -10292,7 +10669,8 @@
     "Must",
     "own",
     "MacBook"
-   ]
+   ],
+   "priority": 79
   },
   {
    "company": "Mercor",
@@ -10319,7 +10697,8 @@
     "Must",
     "own",
     "MacBook"
-   ]
+   ],
+   "priority": 79
   },
   {
    "company": "Mercor",
@@ -10349,7 +10728,8 @@
     "Must",
     "own",
     "MacBook"
-   ]
+   ],
+   "priority": 79
   },
   {
    "company": "Mercor",
@@ -10377,7 +10757,8 @@
     "Must",
     "own",
     "MacBook"
-   ]
+   ],
+   "priority": 79
   },
   {
    "company": "Mercor",
@@ -10407,7 +10788,8 @@
     "BIM",
     "PCB",
     "Must"
-   ]
+   ],
+   "priority": 79
   },
   {
    "company": "Mercor",
@@ -10437,7 +10819,8 @@
     "FPGA",
     "Must",
     "own"
-   ]
+   ],
+   "priority": 79
   },
   {
    "company": "Mercor",
@@ -10467,7 +10850,8 @@
     "Must",
     "own",
     "MacBook"
-   ]
+   ],
+   "priority": 79
   },
   {
    "company": "Mercor",
@@ -10497,7 +10881,8 @@
     "Design",
     "Must",
     "own"
-   ]
+   ],
+   "priority": 79
   },
   {
    "company": "Mercor",
@@ -10526,7 +10911,8 @@
     "Must",
     "own",
     "MacBook"
-   ]
+   ],
+   "priority": 79
   },
   {
    "company": "Mercor",
@@ -10549,7 +10935,8 @@
    "years": 3,
    "keywords": [
     "Staffing"
-   ]
+   ],
+   "priority": 75
   },
   {
    "company": "Mercor",
@@ -10577,7 +10964,8 @@
     "Must",
     "own",
     "MacBook"
-   ]
+   ],
+   "priority": 79
   },
   {
    "company": "Mercor",
@@ -10602,7 +10990,8 @@
     "Corporate",
     "Accounting",
     "Reviewer"
-   ]
+   ],
+   "priority": 84
   },
   {
    "company": "Mercor",
@@ -10631,7 +11020,8 @@
     "Contributor",
     "Software",
     "Engineer"
-   ]
+   ],
+   "priority": 95
   },
   {
    "company": "Mercor",
@@ -10662,7 +11052,8 @@
     "Node.js",
     "TypeScript",
     "Rust"
-   ]
+   ],
+   "priority": 89
   },
   {
    "company": "Mercor",
@@ -10688,7 +11079,8 @@
     "Desk",
     "Revenue",
     "Operations"
-   ]
+   ],
+   "priority": 84
   },
   {
    "company": "Mercor",
@@ -10714,7 +11106,8 @@
     "M&A",
     "Legal",
     "Reviewer"
-   ]
+   ],
+   "priority": 0
   },
   {
    "company": "Mercor",
@@ -10738,7 +11131,8 @@
    "keywords": [
     "M&A",
     "Transaction"
-   ]
+   ],
+   "priority": 84
   },
   {
    "company": "Mercor",
@@ -10762,7 +11156,8 @@
    "keywords": [
     "Corporate",
     "Accounting"
-   ]
+   ],
+   "priority": 84
   },
   {
    "company": "Mercor",
@@ -10788,7 +11183,8 @@
     "Production",
     "Slovak"
    ],
-   "languageReq": "Slovak"
+   "languageReq": "Slovak",
+   "priority": 64
   },
   {
    "company": "Mercor",
@@ -10814,7 +11210,8 @@
     "Production",
     "Norwegian"
    ],
-   "languageReq": "Norwegian"
+   "languageReq": "Norwegian",
+   "priority": 72
   },
   {
    "company": "Mercor",
@@ -10840,7 +11237,8 @@
     "Production",
     "Urdu"
    ],
-   "languageReq": "Urdu"
+   "languageReq": "Urdu",
+   "priority": 64
   },
   {
    "company": "Mercor",
@@ -10866,7 +11264,8 @@
     "Production",
     "Hungarian"
    ],
-   "languageReq": "Hungarian"
+   "languageReq": "Hungarian",
+   "priority": 64
   },
   {
    "company": "Mercor",
@@ -10892,7 +11291,8 @@
     "Production",
     "Telugu"
    ],
-   "languageReq": "Telugu"
+   "languageReq": "Telugu",
+   "priority": 64
   },
   {
    "company": "Mercor",
@@ -10918,7 +11318,8 @@
     "Production",
     "Punjabi"
    ],
-   "languageReq": "Punjabi"
+   "languageReq": "Punjabi",
+   "priority": 64
   },
   {
    "company": "Mercor",
@@ -10944,7 +11345,8 @@
     "Production",
     "Hebrew"
    ],
-   "languageReq": "Hebrew"
+   "languageReq": "Hebrew",
+   "priority": 69
   },
   {
    "company": "Mercor",
@@ -10980,7 +11382,8 @@
     "France",
     "Japan",
     "Legal"
-   ]
+   ],
+   "priority": 80
   },
   {
    "company": "Mercor",
@@ -11009,7 +11412,8 @@
     "Cloning",
     "Dutch"
    ],
-   "languageReq": "Dutch"
+   "languageReq": "Dutch",
+   "priority": 80
   },
   {
    "company": "Mercor",
@@ -11038,7 +11442,8 @@
     "Kernels",
     "Profiling",
     "Serving"
-   ]
+   ],
+   "priority": 94
   },
   {
    "company": "Mercor",
@@ -11064,7 +11469,8 @@
     "Production",
     "Thai"
    ],
-   "languageReq": "Thai"
+   "languageReq": "Thai",
+   "priority": 69
   },
   {
    "company": "Mercor",
@@ -11090,7 +11496,8 @@
     "Production",
     "Greek"
    ],
-   "languageReq": "Greek"
+   "languageReq": "Greek",
+   "priority": 64
   },
   {
    "company": "Mercor",
@@ -11119,7 +11526,8 @@
     "VFX",
     "Editing",
     "Performance"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -11145,7 +11553,8 @@
     "Production",
     "Russian"
    ],
-   "languageReq": "Russian"
+   "languageReq": "Russian",
+   "priority": 66
   },
   {
    "company": "Mercor",
@@ -11172,7 +11581,8 @@
     "Mandarin",
     "Chinese"
    ],
-   "languageReq": "Mandarin Chinese"
+   "languageReq": "Mandarin Chinese",
+   "priority": 67
   },
   {
    "company": "Mercor",
@@ -11198,7 +11608,8 @@
     "Production",
     "Vietnamese"
    ],
-   "languageReq": "Vietnamese"
+   "languageReq": "Vietnamese",
+   "priority": 64
   },
   {
    "company": "Mercor",
@@ -11224,7 +11635,8 @@
     "Engineering",
     "Simulation",
     "Hephaestus"
-   ]
+   ],
+   "priority": 74
   },
   {
    "company": "Mercor",
@@ -11250,7 +11662,8 @@
     "Engineering",
     "Simulation",
     "Hephaestus"
-   ]
+   ],
+   "priority": 74
   },
   {
    "company": "Mercor",
@@ -11276,7 +11689,8 @@
     "Engineering",
     "Simulation",
     "Hephaestus"
-   ]
+   ],
+   "priority": 74
   },
   {
    "company": "Mercor",
@@ -11300,7 +11714,8 @@
    "keywords": [
     "Otolaryngologist",
     "ENT"
-   ]
+   ],
+   "priority": 80
   },
   {
    "company": "Mercor",
@@ -11325,7 +11740,8 @@
     "Professional",
     "Video",
     "Editor"
-   ]
+   ],
+   "priority": 66
   },
   {
    "company": "Mercor",
@@ -11348,7 +11764,8 @@
    "years": null,
    "keywords": [
     "Neurologist"
-   ]
+   ],
+   "priority": 84
   },
   {
    "company": "Mercor",
@@ -11371,7 +11788,8 @@
    "years": null,
    "keywords": [
     "Rheumatologist"
-   ]
+   ],
+   "priority": 84
   },
   {
    "company": "Mercor",
@@ -11394,7 +11812,8 @@
    "years": null,
    "keywords": [
     "Ophthalmologist"
-   ]
+   ],
+   "priority": 82
   },
   {
    "company": "Mercor",
@@ -11417,7 +11836,8 @@
    "years": null,
    "keywords": [
     "Geriatrician"
-   ]
+   ],
+   "priority": 80
   },
   {
    "company": "Mercor",
@@ -11442,7 +11862,8 @@
     "Mechanical",
     "Engineering",
     "Writer"
-   ]
+   ],
+   "priority": 72
   },
   {
    "company": "Mercor",
@@ -11465,7 +11886,8 @@
    "years": null,
    "keywords": [
     "Endocrinologist"
-   ]
+   ],
+   "priority": 84
   },
   {
    "company": "Mercor",
@@ -11493,7 +11915,8 @@
     "Genomics",
     "Cell",
     "Biology"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -11522,7 +11945,8 @@
     "Discovery",
     "Pharmacology",
     "ADME/Tox"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -11551,7 +11975,8 @@
     "Synthetic",
     "Analytical",
     "Chemistry"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -11578,7 +12003,8 @@
     "EViews",
     "Windows",
     "STEM"
-   ]
+   ],
+   "priority": 67
   },
   {
    "company": "Mercor",
@@ -11605,7 +12031,8 @@
     "MATLAB",
     "Windows",
     "STEM"
-   ]
+   ],
+   "priority": 67
   },
   {
    "company": "Mercor",
@@ -11632,7 +12059,8 @@
     "Vivado",
     "Windows",
     "STEM"
-   ]
+   ],
+   "priority": 67
   },
   {
    "company": "Mercor",
@@ -11660,7 +12088,8 @@
     "Premium",
     "Windows",
     "STEM"
-   ]
+   ],
+   "priority": 67
   },
   {
    "company": "Mercor",
@@ -11687,7 +12116,8 @@
     "Blender",
     "Windows",
     "Generalist"
-   ]
+   ],
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -11715,7 +12145,8 @@
     "Studio",
     "macOS",
     "Code"
-   ]
+   ],
+   "priority": 69
   },
   {
    "company": "Mercor",
@@ -11743,7 +12174,8 @@
     "Professional",
     "Windows",
     "STEM"
-   ]
+   ],
+   "priority": 67
   },
   {
    "company": "Mercor",
@@ -11768,7 +12200,8 @@
     "Civil",
     "Engineering",
     "Writer"
-   ]
+   ],
+   "priority": 72
   },
   {
    "company": "Mercor",
@@ -11791,7 +12224,8 @@
    "years": null,
    "keywords": [
     "Radiologist"
-   ]
+   ],
+   "priority": 90
   },
   {
    "company": "Mercor",
@@ -11814,7 +12248,8 @@
    "years": null,
    "keywords": [
     "Psychiatrist"
-   ]
+   ],
+   "priority": 80
   },
   {
    "company": "Mercor",
@@ -11837,7 +12272,8 @@
    "years": null,
    "keywords": [
     "Nephrologist"
-   ]
+   ],
+   "priority": 84
   },
   {
    "company": "Mercor",
@@ -11862,7 +12298,8 @@
     "Electrical",
     "Engineering",
     "Writer"
-   ]
+   ],
+   "priority": 72
   },
   {
    "company": "Mercor",
@@ -11886,7 +12323,8 @@
    "keywords": [
     "Obstetrician-Gynecologist",
     "OB/GYN"
-   ]
+   ],
+   "priority": 84
   },
   {
    "company": "Mercor",
@@ -11910,7 +12348,8 @@
    "keywords": [
     "General",
     "Physician"
-   ]
+   ],
+   "priority": 80
   },
   {
    "company": "Mercor",
@@ -11935,7 +12374,8 @@
     "Critical",
     "Care",
     "Physician"
-   ]
+   ],
+   "priority": 84
   },
   {
    "company": "Mercor",
@@ -11960,7 +12400,8 @@
     "Infectious",
     "Disease",
     "Physician"
-   ]
+   ],
+   "priority": 84
   },
   {
    "company": "Mercor",
@@ -11992,7 +12433,8 @@
     "Data",
     "Autonomous",
     "Systems"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "Mercor",
@@ -12023,7 +12465,8 @@
     "Fixed",
     "Assets",
     "Lead"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "Mercor",
@@ -12055,7 +12498,8 @@
     "Lead",
     "FCCS",
     "ARCS"
-   ]
+   ],
+   "priority": 94
   },
   {
    "company": "Mercor",
@@ -12087,7 +12531,8 @@
     "Subscription",
     "Billing",
     "Integration"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -12119,7 +12564,8 @@
     "Record",
     "Report",
     "Accounting"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -12150,7 +12596,8 @@
     "ERP",
     "Integration",
     "Lead"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -12178,7 +12625,8 @@
     "Game",
     "Designer",
     "Prototyping"
-   ]
+   ],
+   "priority": 93
   },
   {
    "company": "Mercor",
@@ -12207,7 +12655,8 @@
     "Technologist",
     "Real-time",
     "Web"
-   ]
+   ],
+   "priority": 93
   },
   {
    "company": "Mercor",
@@ -12236,7 +12685,8 @@
     "Audio",
     "Post",
     "Evaluation"
-   ]
+   ],
+   "priority": 94
   },
   {
    "company": "Mercor",
@@ -12264,7 +12714,8 @@
     "Interior",
     "Visualization",
     "Evaluation"
-   ]
+   ],
+   "priority": 94
   },
   {
    "company": "Mercor",
@@ -12293,7 +12744,8 @@
     "Rigging",
     "Animation",
     "Evaluation"
-   ]
+   ],
+   "priority": 94
   },
   {
    "company": "Mercor",
@@ -12322,7 +12774,8 @@
     "Document",
     "Designer",
     "Evaluation"
-   ]
+   ],
+   "priority": 94
   },
   {
    "company": "Mercor",
@@ -12351,7 +12804,8 @@
     "Art",
     "Director",
     "Evaluation"
-   ]
+   ],
+   "priority": 94
   },
   {
    "company": "Mercor",
@@ -12381,7 +12835,8 @@
     "Creative",
     "Technologist",
     "Evaluation"
-   ]
+   ],
+   "priority": 94
   },
   {
    "company": "Mercor",
@@ -12411,7 +12866,8 @@
     "Post-Production",
     "Lead",
     "Evaluation"
-   ]
+   ],
+   "priority": 94
   },
   {
    "company": "Mercor",
@@ -12437,7 +12893,8 @@
    "keywords": [
     "Electrical",
     "Engineer"
-   ]
+   ],
+   "priority": 94
   },
   {
    "company": "Mercor",
@@ -12460,7 +12917,8 @@
    "years": null,
    "keywords": [
     "Dermatologist"
-   ]
+   ],
+   "priority": 87
   },
   {
    "company": "Mercor",
@@ -12484,7 +12942,8 @@
    "keywords": [
     "General",
     "Surgeon"
-   ]
+   ],
+   "priority": 84
   },
   {
    "company": "Mercor",
@@ -12512,7 +12971,8 @@
     "Systems",
     "Kernel",
     "Engineer"
-   ]
+   ],
+   "priority": 95
   },
   {
    "company": "Mercor",
@@ -12540,7 +13000,8 @@
     "Operations",
     "Knowledge",
     "Work"
-   ]
+   ],
+   "priority": 89
   },
   {
    "company": "Mercor",
@@ -12567,7 +13028,8 @@
     "Clinical",
     "Health",
     "Domain"
-   ]
+   ],
+   "priority": 95
   },
   {
    "company": "Mercor",
@@ -12593,7 +13055,8 @@
    "keywords": [
     "Scientific",
     "Engineer"
-   ]
+   ],
+   "priority": 95
   },
   {
    "company": "Mercor",
@@ -12619,7 +13082,8 @@
    "keywords": [
     "Finance",
     "Domain"
-   ]
+   ],
+   "priority": 94
   },
   {
    "company": "Mercor",
@@ -12646,7 +13110,8 @@
     "Mechanical",
     "CAD",
     "Engineer"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -12673,7 +13138,8 @@
     "Customer",
     "Service",
     "E-commerce"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "Mercor",
@@ -12702,7 +13168,8 @@
     "Lean",
     "Coq",
     "Isabelle"
-   ]
+   ],
+   "priority": 95
   },
   {
    "company": "Mercor",
@@ -12729,7 +13196,8 @@
     "DevOps",
     "Infrastructure",
     "Engineer"
-   ]
+   ],
+   "priority": 94
   },
   {
    "company": "Mercor",
@@ -12755,7 +13223,8 @@
    "keywords": [
     "Responsible",
     "Security"
-   ]
+   ],
+   "priority": 95
   },
   {
    "company": "Mercor",
@@ -12782,7 +13251,8 @@
     "Software",
     "Engineer",
     "Foundational"
-   ]
+   ],
+   "priority": 94
   },
   {
    "company": "Mercor",
@@ -12806,7 +13276,8 @@
    "keywords": [
     "Orthopedic",
     "Surgeon"
-   ]
+   ],
+   "priority": 90
   },
   {
    "company": "Mercor",
@@ -12832,7 +13303,8 @@
     "Test",
     "Automation",
     "Engineer"
-   ]
+   ],
+   "priority": 73
   },
   {
    "company": "Mercor",
@@ -12856,7 +13328,8 @@
    "keywords": [
     "Electrical",
     "Design"
-   ]
+   ],
+   "priority": 73
   },
   {
    "company": "Mercor",
@@ -12882,7 +13355,8 @@
     "Frequency",
     "Electromagnetic",
     "Engineering"
-   ]
+   ],
+   "priority": 74
   },
   {
    "company": "Mercor",
@@ -12912,7 +13386,8 @@
     "Vision",
     "Adversarial",
     "Robustness"
-   ]
+   ],
+   "priority": 77
   },
   {
    "company": "Mercor",
@@ -12936,7 +13411,8 @@
    "keywords": [
     "Sales",
     "Marketing"
-   ]
+   ],
+   "priority": 70
   },
   {
    "company": "Mercor",
@@ -12963,7 +13439,8 @@
     "Lifestyle",
     "Travel",
     "Concierge"
-   ]
+   ],
+   "priority": 69
   },
   {
    "company": "Mercor",
@@ -12992,7 +13469,8 @@
     "Enterprise/B",
     "Software",
     "Pilot"
-   ]
+   ],
+   "priority": 75
   },
   {
    "company": "Mercor",
@@ -13019,7 +13497,8 @@
     "Emergency",
     "Response",
     "Japanese"
-   ]
+   ],
+   "priority": 73
   },
   {
    "company": "Mercor",
@@ -13050,7 +13529,8 @@
     "Clinical",
     "Documentation",
     "Evaluation"
-   ]
+   ],
+   "priority": 83
   },
   {
    "company": "Mercor",
@@ -13077,7 +13557,8 @@
     "Product",
     "Evaluation",
     "Panel"
-   ]
+   ],
+   "priority": 71
   },
   {
    "company": "Mercor",
@@ -13103,7 +13584,8 @@
    "keywords": [
     "Outlook",
     "Services"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -13129,7 +13611,8 @@
    "keywords": [
     "Outlook",
     "Legal"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -13155,7 +13638,8 @@
    "keywords": [
     "Outlook",
     "Finance"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -13181,7 +13665,8 @@
    "keywords": [
     "Outlook",
     "Sales"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -13211,7 +13696,8 @@
     "Reimbursement",
     "Analyst",
     "RCM"
-   ]
+   ],
+   "priority": 74
   },
   {
    "company": "Mercor",
@@ -13241,7 +13727,8 @@
     "Necessity",
     "Reviewer",
     "RN/LPN"
-   ]
+   ],
+   "priority": 70
   },
   {
    "company": "Mercor",
@@ -13269,7 +13756,8 @@
     "Discovery",
     "Translational",
     "Science"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -13296,7 +13784,8 @@
     "Medical",
     "Affairs",
     "Commercial"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -13323,7 +13812,8 @@
     "CMC",
     "Manufacturing",
     "Quality"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -13350,7 +13840,8 @@
     "Pharmacovigilance",
     "Medical",
     "Safety"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -13377,7 +13868,8 @@
     "Clinical",
     "Development",
     "Operations"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -13403,7 +13895,8 @@
    "keywords": [
     "Regulatory",
     "Affairs"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -13429,7 +13922,8 @@
    "keywords": [
     "Program",
     "Lead"
-   ]
+   ],
+   "priority": 88
   },
   {
    "company": "Mercor",
@@ -13456,7 +13950,8 @@
     "Reliability",
     "Engineer",
     "SRE"
-   ]
+   ],
+   "priority": 84
   },
   {
    "company": "Mercor",
@@ -13481,7 +13976,8 @@
     "Audiobook",
     "Italian"
    ],
-   "languageReq": "Italian"
+   "languageReq": "Italian",
+   "priority": 72
   },
   {
    "company": "Mercor",
@@ -13506,7 +14002,8 @@
     "Audiobook",
     "Dutch"
    ],
-   "languageReq": "Dutch"
+   "languageReq": "Dutch",
+   "priority": 72
   },
   {
    "company": "Mercor",
@@ -13532,7 +14029,8 @@
     "Portuguese",
     "Portugal"
    ],
-   "languageReq": "Portuguese (Portugal)"
+   "languageReq": "Portuguese (Portugal)",
+   "priority": 72
   },
   {
    "company": "Mercor",
@@ -13558,7 +14056,8 @@
     "Portuguese",
     "Brazil"
    ],
-   "languageReq": "Portuguese (Brazil)"
+   "languageReq": "Portuguese (Brazil)",
+   "priority": 72
   },
   {
    "company": "Mercor",
@@ -13583,7 +14082,8 @@
     "Audiobook",
     "German"
    ],
-   "languageReq": "German"
+   "languageReq": "German",
+   "priority": 72
   },
   {
    "company": "Mercor",
@@ -13608,7 +14108,8 @@
     "Audiobook",
     "French"
    ],
-   "languageReq": "French"
+   "languageReq": "French",
+   "priority": 72
   },
   {
    "company": "Mercor",
@@ -13634,7 +14135,8 @@
    "keywords": [
     "Audiobook",
     "Spanish"
-   ]
+   ],
+   "priority": 72
   },
   {
    "company": "Mercor",
@@ -13660,7 +14162,8 @@
    "keywords": [
     "Audiobook",
     "English"
-   ]
+   ],
+   "priority": 75
   },
   {
    "company": "Mercor",
@@ -13687,7 +14190,8 @@
     "Linux",
     "Ubuntu",
     "Professionals"
-   ]
+   ],
+   "priority": 70
   },
   {
    "company": "Mercor",
@@ -13714,7 +14218,8 @@
     "macOS",
     "Sonoma",
     "Professionals"
-   ]
+   ],
+   "priority": 70
   },
   {
    "company": "Mercor",
@@ -13741,7 +14246,8 @@
     "Windows",
     "Professional",
     "Professionals"
-   ]
+   ],
+   "priority": 70
   },
   {
    "company": "Mercor",
@@ -13768,7 +14274,8 @@
     "Excel",
     "macOS",
     "Professionals"
-   ]
+   ],
+   "priority": 70
   },
   {
    "company": "Mercor",
@@ -13795,7 +14302,8 @@
     "PowerPoint",
     "Windows",
     "Professionals"
-   ]
+   ],
+   "priority": 70
   },
   {
    "company": "Mercor",
@@ -13822,7 +14330,8 @@
     "Word",
     "macOS",
     "Professionals"
-   ]
+   ],
+   "priority": 70
   },
   {
    "company": "Mercor",
@@ -13849,7 +14358,8 @@
     "Stata",
     "Windows",
     "STEM"
-   ]
+   ],
+   "priority": 67
   },
   {
    "company": "Mercor",
@@ -13876,7 +14386,8 @@
     "Origin",
     "Windows",
     "STEM"
-   ]
+   ],
+   "priority": 67
   },
   {
    "company": "Mercor",
@@ -13903,7 +14414,8 @@
     "AutoCAD",
     "Mechanical",
     "STEM"
-   ]
+   ],
+   "priority": 67
   },
   {
    "company": "Mercor",
@@ -13931,7 +14443,8 @@
     "Resolve",
     "macOS",
     "Generalist"
-   ]
+   ],
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -13959,7 +14472,8 @@
     "Engine",
     "Windows",
     "Generalist"
-   ]
+   ],
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -13987,7 +14501,8 @@
     "Studio",
     "Windows",
     "Generalist"
-   ]
+   ],
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -14015,7 +14530,8 @@
     "Illustrator",
     "Windows",
     "Generalist"
-   ]
+   ],
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -14042,7 +14558,8 @@
     "Premiere",
     "Windows",
     "Generalist"
-   ]
+   ],
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -14069,7 +14586,8 @@
     "Photoshop",
     "Windows",
     "Generalist"
-   ]
+   ],
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -14097,7 +14615,8 @@
     "Fusion",
     "macOS",
     "Code"
-   ]
+   ],
+   "priority": 69
   },
   {
    "company": "Mercor",
@@ -14124,7 +14643,8 @@
     "Quartus",
     "Windows",
     "Code"
-   ]
+   ],
+   "priority": 69
   },
   {
    "company": "Mercor",
@@ -14151,7 +14671,8 @@
     "PyCharm",
     "macOS",
     "Code"
-   ]
+   ],
+   "priority": 69
   },
   {
    "company": "Mercor",
@@ -14180,7 +14701,8 @@
     "Code",
     "macOS",
     "Code"
-   ]
+   ],
+   "priority": 69
   },
   {
    "company": "Mercor",
@@ -14206,7 +14728,8 @@
    "keywords": [
     "Excel",
     "Finance"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -14232,7 +14755,8 @@
    "keywords": [
     "Excel",
     "General"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -14260,7 +14784,8 @@
     "Sales",
     "Operations",
     "Domain"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -14286,7 +14811,8 @@
    "keywords": [
     "Insurance",
     "Domain"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -14313,7 +14839,8 @@
     "Accounting",
     "Audit",
     "Domain"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -14340,7 +14867,8 @@
     "Clinical",
     "Medicine",
     "Domain"
-   ]
+   ],
+   "priority": 93
   },
   {
    "company": "Mercor",
@@ -14367,7 +14895,8 @@
     "Pharmaceutical",
     "R&D",
     "Domain"
-   ]
+   ],
+   "priority": 94
   },
   {
    "company": "Mercor",
@@ -14395,7 +14924,8 @@
     "Life",
     "Sciences",
     "Domain"
-   ]
+   ],
+   "priority": 93
   },
   {
    "company": "Mercor",
@@ -14422,7 +14952,8 @@
     "Materials",
     "Science",
     "Domain"
-   ]
+   ],
+   "priority": 93
   },
   {
    "company": "Mercor",
@@ -14449,7 +14980,8 @@
     "In-house",
     "Drug",
     "Development"
-   ]
+   ],
+   "priority": 79
   },
   {
    "company": "Mercor",
@@ -14477,7 +15009,8 @@
     "Domain",
     "Training",
     "Evaluation"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -14503,7 +15036,8 @@
     "Scientist",
     "Talent",
     "Network"
-   ]
+   ],
+   "priority": 80
   },
   {
    "company": "Mercor",
@@ -14529,7 +15063,8 @@
     "Consultant",
     "Talent",
     "Network"
-   ]
+   ],
+   "priority": 80
   },
   {
    "company": "Mercor",
@@ -14556,7 +15091,8 @@
     "Pediatric",
     "Inpatient",
     "Nurses"
-   ]
+   ],
+   "priority": 69
   },
   {
    "company": "Mercor",
@@ -14584,7 +15120,8 @@
     "Domain",
     "Training",
     "Evaluation"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -14615,7 +15152,8 @@
     "Cloning",
     "English"
    ],
-   "languageReq": "UK English"
+   "languageReq": "UK English",
+   "priority": 75
   },
   {
    "company": "Mercor",
@@ -14643,7 +15181,8 @@
     "Layer",
     "Deposition",
     "ALD"
-   ]
+   ],
+   "priority": 73
   },
   {
    "company": "Mercor",
@@ -14675,7 +15214,8 @@
     "Paid",
     "Research",
     "Interview"
-   ]
+   ],
+   "priority": 69
   },
   {
    "company": "Mercor",
@@ -14705,7 +15245,8 @@
     "Clinical",
     "Documentation",
     "Evaluation"
-   ]
+   ],
+   "priority": 83
   },
   {
    "company": "Mercor",
@@ -14732,7 +15273,8 @@
     "Engineering",
     "Software",
     "Domain"
-   ]
+   ],
+   "priority": 93
   },
   {
    "company": "Mercor",
@@ -14755,7 +15297,8 @@
    "years": null,
    "keywords": [
     "Finance"
-   ]
+   ],
+   "priority": 80
   },
   {
    "company": "Mercor",
@@ -14784,7 +15327,8 @@
     "Planner",
     "CFP",
     "CFA"
-   ]
+   ],
+   "priority": 79
   },
   {
    "company": "Mercor",
@@ -14812,7 +15356,8 @@
     "Support",
     "Success",
     "Domain"
-   ]
+   ],
+   "priority": 89
   },
   {
    "company": "Mercor",
@@ -14837,7 +15382,8 @@
     "Mechanical",
     "Engineer",
     "Reviewer"
-   ]
+   ],
+   "priority": 74
   },
   {
    "company": "Mercor",
@@ -14865,7 +15411,8 @@
     "Attorney",
     "Prosecution",
     "Litigation"
-   ]
+   ],
+   "priority": 82
   },
   {
    "company": "Mercor",
@@ -14888,7 +15435,8 @@
    "years": 1,
    "keywords": [
     "Finance"
-   ]
+   ],
+   "priority": 80
   },
   {
    "company": "Mercor",
@@ -14914,7 +15462,8 @@
     "R&D",
     "ADC",
     "Bispecifics"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "Mercor",
@@ -14940,7 +15489,8 @@
     "Production",
     "German"
    ],
-   "languageReq": "German"
+   "languageReq": "German",
+   "priority": 69
   },
   {
    "company": "Mercor",
@@ -14971,7 +15521,8 @@
     "English",
     "Accent"
    ],
-   "languageReq": "Fiji English Accent"
+   "languageReq": "Fiji English Accent",
+   "priority": 66
   },
   {
    "company": "Mercor",
@@ -14999,7 +15550,8 @@
     "Care",
     "Physician",
     "Canada"
-   ]
+   ],
+   "priority": 82
   },
   {
    "company": "Mercor",
@@ -15027,7 +15579,8 @@
    "keywords": [
     "Marketing",
     "APAC"
-   ]
+   ],
+   "priority": 90
   },
   {
    "company": "Mercor",
@@ -15057,7 +15610,8 @@
    "keywords": [
     "Marketing",
     "EMEA"
-   ]
+   ],
+   "priority": 90
   },
   {
    "company": "Mercor",
@@ -15086,7 +15640,8 @@
     "Finance",
     "FP&A",
     "APAC"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -15117,7 +15672,8 @@
     "Finance",
     "FP&A",
     "EMEA"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -15147,7 +15703,8 @@
     "Paid",
     "Research",
     "Interview"
-   ]
+   ],
+   "priority": 69
   },
   {
    "company": "Mercor",
@@ -15173,7 +15730,8 @@
     "Engineer",
     "Years",
     "Experience"
-   ]
+   ],
+   "priority": 69
   },
   {
    "company": "Mercor",
@@ -15201,7 +15759,8 @@
     "Methodology",
     "Physician",
     "PhD"
-   ]
+   ],
+   "priority": 84
   },
   {
    "company": "Mercor",
@@ -15230,7 +15789,8 @@
     "Safety",
     "Model",
     "Evaluation"
-   ]
+   ],
+   "priority": 88
   },
   {
    "company": "Mercor",
@@ -15255,7 +15815,8 @@
     "Systems",
     "Integration",
     "Engineering"
-   ]
+   ],
+   "priority": 77
   },
   {
    "company": "Mercor",
@@ -15279,7 +15840,8 @@
    "keywords": [
     "Mechanical",
     "Engineering"
-   ]
+   ],
+   "priority": 77
   },
   {
    "company": "Mercor",
@@ -15312,7 +15874,8 @@
     "African",
     "English"
    ],
-   "languageReq": "South African English"
+   "languageReq": "South African English",
+   "priority": 75
   },
   {
    "company": "Mercor",
@@ -15351,7 +15914,8 @@
     "USA",
     "Germany",
     "France"
-   ]
+   ],
+   "priority": 81
   },
   {
    "company": "Mercor",
@@ -15383,7 +15947,8 @@
     "Clinical",
     "Documentation",
     "Evaluation"
-   ]
+   ],
+   "priority": 69
   },
   {
    "company": "Mercor",
@@ -15412,7 +15977,8 @@
     "M&A",
     "Finance",
     "Domain"
-   ]
+   ],
+   "priority": 95
   },
   {
    "company": "Mercor",
@@ -15441,7 +16007,8 @@
     "Counsel",
     "Legal",
     "Domain"
-   ]
+   ],
+   "priority": 95
   },
   {
    "company": "Mercor",
@@ -15471,7 +16038,8 @@
     "Capital",
     "Finance",
     "Domain"
-   ]
+   ],
+   "priority": 95
   },
   {
    "company": "Mercor",
@@ -15499,7 +16067,8 @@
     "Counsel",
     "Legal",
     "Domain"
-   ]
+   ],
+   "priority": 94
   },
   {
    "company": "Mercor",
@@ -15528,7 +16097,8 @@
     "Trial",
     "Endpoints",
     "Prescribing"
-   ]
+   ],
+   "priority": 85
   },
   {
    "company": "Mercor",
@@ -15557,7 +16127,8 @@
     "Forecasting",
     "Launch",
     "Curves"
-   ]
+   ],
+   "priority": 84
   },
   {
    "company": "Mercor",
@@ -15587,7 +16158,8 @@
     "Gross-to-Net",
     "Formulary",
     "Strategy"
-   ]
+   ],
+   "priority": 89
   },
   {
    "company": "Mercor",
@@ -15615,7 +16187,8 @@
     "Patient",
     "Population",
     "Sizing"
-   ]
+   ],
+   "priority": 87
   },
   {
    "company": "Mercor",
@@ -15646,7 +16219,8 @@
     "Asset",
     "Company",
     "Assessment"
-   ]
+   ],
+   "priority": 84
   },
   {
    "company": "Mercor",
@@ -15673,7 +16247,8 @@
     "Enterprise",
     "Marketing",
     "Domain"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "Mercor",
@@ -15702,7 +16277,8 @@
     "Urgent",
     "Care",
     "Physician"
-   ]
+   ],
+   "priority": 83
   },
   {
    "company": "Mercor",
@@ -15727,7 +16303,8 @@
     "Software",
     "Firmware",
     "Engineering"
-   ]
+   ],
+   "priority": 77
   },
   {
    "company": "Mercor",
@@ -15753,7 +16330,8 @@
     "Research",
     "Consumer",
     "Insights"
-   ]
+   ],
+   "priority": 77
   },
   {
    "company": "Mercor",
@@ -15781,7 +16359,8 @@
     "TTS",
     "Audio",
     "French"
-   ]
+   ],
+   "priority": 70
   },
   {
    "company": "Mercor",
@@ -15807,7 +16386,8 @@
     "Mineral",
     "Exploration",
     "Geophysicist"
-   ]
+   ],
+   "priority": 77
   },
   {
    "company": "Mercor",
@@ -15837,7 +16417,8 @@
     "Quality",
     "Strategic",
     "Insights"
-   ]
+   ],
+   "priority": 82
   },
   {
    "company": "Mercor",
@@ -15868,7 +16449,8 @@
     "Quality",
     "Insights",
     "Evaluation"
-   ]
+   ],
+   "priority": 81
   },
   {
    "company": "Mercor",
@@ -15895,7 +16477,8 @@
     "Excel",
     "Private",
     "Equity"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -15922,7 +16505,8 @@
     "Excel",
     "Investment",
     "Banking"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -15949,7 +16533,8 @@
     "Excel",
     "Asset",
     "Management"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -15976,7 +16561,8 @@
     "Excel",
     "Commercial",
     "Banking"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -16003,7 +16589,8 @@
     "Excel",
     "Wealth",
     "Management"
-   ]
+   ],
+   "priority": 92
   },
   {
    "company": "Mercor",
@@ -16028,7 +16615,8 @@
     "Civil",
     "Engineer",
     "Reviewer"
-   ]
+   ],
+   "priority": 74
   },
   {
    "company": "Mercor",
@@ -16058,7 +16646,8 @@
     "Clinical",
     "Documentation",
     "Evaluation"
-   ]
+   ],
+   "priority": 83
   },
   {
    "company": "Mercor",
@@ -16083,7 +16672,8 @@
     "Electrical",
     "Hardware",
     "Engineering"
-   ]
+   ],
+   "priority": 77
   },
   {
    "company": "Mercor",
@@ -16109,7 +16699,8 @@
     "Chinese",
     "Generalist",
     "Safety"
-   ]
+   ],
+   "priority": 67
   },
   {
    "company": "Mercor",
@@ -16137,7 +16728,8 @@
     "Trace",
     "Task",
     "Auditor"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "Mercor",
@@ -16164,7 +16756,8 @@
     "SWE-Bench",
     "Task",
     "Auditor"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "Mercor",
@@ -16191,7 +16784,8 @@
     "Challenge",
     "Task",
     "Auditor"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "Mercor",
@@ -16220,7 +16814,8 @@
     "Infrastructure-as-Code",
     "Task",
     "Auditor"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "Mercor",
@@ -16247,7 +16842,8 @@
     "Kubernetes",
     "Task",
     "Auditor"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "Mercor",
@@ -16274,7 +16870,8 @@
     "Trainium",
     "NKI",
     "Kernel"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "Mercor",
@@ -16300,7 +16897,8 @@
    "keywords": [
     "GPU",
     "Kernel"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "Mercor",
@@ -16326,7 +16924,8 @@
    "keywords": [
     "CVE",
     "Vulnerability"
-   ]
+   ],
+   "priority": 91
   },
   {
    "company": "Mercor",
@@ -16354,7 +16953,8 @@
     "Materials",
     "Semiconductor",
     "Superconductor"
-   ]
+   ],
+   "priority": 73
   },
   {
    "company": "Mercor",
@@ -16382,7 +16982,8 @@
     "Tax",
     "Professional",
     "CPA"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "Mercor",
@@ -16407,7 +17008,8 @@
     "Electrical",
     "Engineer",
     "Reviewer"
-   ]
+   ],
+   "priority": 74
   },
   {
    "company": "Mercor",
@@ -16435,7 +17037,8 @@
     "Attorney",
     "Federal",
     "Litigation"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "Mercor",
@@ -16462,7 +17065,8 @@
     "Colorist",
     "Finishing",
     "Editor"
-   ]
+   ],
+   "priority": 93
   },
   {
    "company": "Mercor",
@@ -16489,7 +17093,8 @@
     "VFX",
     "Compositing",
     "Supervisor"
-   ]
+   ],
+   "priority": 93
   },
   {
    "company": "Mercor",
@@ -16516,7 +17121,8 @@
     "Performance",
     "Directing",
     "Supervisor"
-   ]
+   ],
+   "priority": 93
   },
   {
    "company": "Mercor",
@@ -16541,7 +17147,8 @@
    "years": 7,
    "keywords": [
     "Cinematographer"
-   ]
+   ],
+   "priority": 93
   },
   {
    "company": "Mercor",
@@ -16567,7 +17174,8 @@
     "Hindi",
     "Generalist",
     "Safety"
-   ]
+   ],
+   "priority": 56
   },
   {
    "company": "Mercor",
@@ -16592,7 +17200,8 @@
    "years": null,
    "keywords": [
     "Interviewer"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "Mercor",
@@ -16622,7 +17231,8 @@
     "Professional",
     "Senior",
     "Associate"
-   ]
+   ],
+   "priority": 80
   },
   {
    "company": "Mercor",
@@ -16647,7 +17257,8 @@
     "Business",
     "Strategy",
     "Decision-Making"
-   ]
+   ],
+   "priority": 84
   },
   {
    "company": "Mercor",
@@ -16679,7 +17290,8 @@
     "Lead",
     "Paid",
     "Research"
-   ]
+   ],
+   "priority": 69
   },
   {
    "company": "Mercor",
@@ -16711,7 +17323,8 @@
     "Lead",
     "Paid",
     "Research"
-   ]
+   ],
+   "priority": 69
   },
   {
    "company": "Mercor",
@@ -16743,7 +17356,8 @@
     "Paid",
     "Research",
     "Interview"
-   ]
+   ],
+   "priority": 69
   },
   {
    "company": "Mercor",
@@ -16768,7 +17382,8 @@
    "years": null,
    "keywords": [
     "Pediatrician"
-   ]
+   ],
+   "priority": 81
   },
   {
    "company": "Mercor",
@@ -16794,7 +17409,8 @@
     "Spanish",
     "Generalist",
     "Safety"
-   ]
+   ],
+   "priority": 66
   },
   {
    "company": "Mercor",
@@ -16820,7 +17436,8 @@
     "German",
     "Generalist",
     "Safety"
-   ]
+   ],
+   "priority": 67
   },
   {
    "company": "Mercor",
@@ -16844,7 +17461,8 @@
    "keywords": [
     "Agent",
     "Engineer"
-   ]
+   ],
+   "priority": 69
   },
   {
    "company": "Mercor",
@@ -16868,7 +17486,8 @@
    "keywords": [
     "Project",
     "Manager"
-   ]
+   ],
+   "priority": 69
   },
   {
    "company": "Mercor",
@@ -16898,7 +17517,8 @@
     "Survey",
     "Minutes",
     "Paid"
-   ]
+   ],
+   "priority": 77
   },
   {
    "company": "Mercor",
@@ -16923,7 +17543,8 @@
     "Swahili",
     "Linguistic"
    ],
-   "languageReq": "Swahili"
+   "languageReq": "Swahili",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -16948,7 +17569,8 @@
     "Greek",
     "Linguistic"
    ],
-   "languageReq": "Greek"
+   "languageReq": "Greek",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -16973,7 +17595,8 @@
     "Hebrew",
     "Linguistic"
    ],
-   "languageReq": "Hebrew"
+   "languageReq": "Hebrew",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -16998,7 +17621,8 @@
     "Thai",
     "Linguistic"
    ],
-   "languageReq": "Thai"
+   "languageReq": "Thai",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17023,7 +17647,8 @@
     "Indonesian",
     "Linguistic"
    ],
-   "languageReq": "Indonesian"
+   "languageReq": "Indonesian",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17048,7 +17673,8 @@
     "Bangla",
     "Linguistic"
    ],
-   "languageReq": "Bangla"
+   "languageReq": "Bangla",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17073,7 +17699,8 @@
     "Hindi",
     "Linguistic"
    ],
-   "languageReq": "Hindi"
+   "languageReq": "Hindi",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17098,7 +17725,8 @@
     "Arabic",
     "Linguistic"
    ],
-   "languageReq": "Arabic"
+   "languageReq": "Arabic",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17124,7 +17752,8 @@
     "Chinese",
     "Linguistic"
    ],
-   "languageReq": "Traditional Chinese"
+   "languageReq": "Traditional Chinese",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17150,7 +17779,8 @@
     "Chinese",
     "Linguistic"
    ],
-   "languageReq": "Simplified Chinese"
+   "languageReq": "Simplified Chinese",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17175,7 +17805,8 @@
     "Korean",
     "Linguistic"
    ],
-   "languageReq": "Korean"
+   "languageReq": "Korean",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17202,7 +17833,8 @@
     "Spanish",
     "Linguistic"
    ],
-   "languageReq": "American Spanish"
+   "languageReq": "American Spanish",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17227,7 +17859,8 @@
     "Spanish",
     "Linguistic"
    ],
-   "languageReq": "Spanish"
+   "languageReq": "Spanish",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17252,7 +17885,8 @@
     "Polish",
     "Linguistic"
    ],
-   "languageReq": "Polish"
+   "languageReq": "Polish",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17278,7 +17912,8 @@
     "Portuguese",
     "Linguistic"
    ],
-   "languageReq": "Brazilian Portuguese"
+   "languageReq": "Brazilian Portuguese",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17304,7 +17939,8 @@
     "Portuguese",
     "Linguistic"
    ],
-   "languageReq": "European Portuguese"
+   "languageReq": "European Portuguese",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17329,7 +17965,8 @@
     "Spanish",
     "Venezuela",
     "Linguistic"
-   ]
+   ],
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17355,7 +17992,8 @@
     "United",
     "States",
     "Linguistic"
-   ]
+   ],
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17380,7 +18018,8 @@
     "Spanish",
     "Peru",
     "Linguistic"
-   ]
+   ],
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17406,7 +18045,8 @@
     "Spanish",
     "Linguistic"
    ],
-   "languageReq": "Mexican Spanish"
+   "languageReq": "Mexican Spanish",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17431,7 +18071,8 @@
     "Spanish",
     "Colombia",
     "Linguistic"
-   ]
+   ],
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17456,7 +18097,8 @@
     "Spanish",
     "Chile",
     "Linguistic"
-   ]
+   ],
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17481,7 +18123,8 @@
     "Spanish",
     "Argentina",
     "Linguistic"
-   ]
+   ],
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17506,7 +18149,8 @@
     "Chinese",
     "Taiwan",
     "Linguistic"
-   ]
+   ],
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17531,7 +18175,8 @@
     "Chinese",
     "Singapore",
     "Linguistic"
-   ]
+   ],
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17559,7 +18204,8 @@
     "SAR",
     "China",
     "Linguistic"
-   ]
+   ],
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17584,7 +18230,8 @@
     "Chinese",
     "China",
     "Linguistic"
-   ]
+   ],
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17609,7 +18256,8 @@
     "German",
     "Linguistic"
    ],
-   "languageReq": "German"
+   "languageReq": "German",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17635,7 +18283,8 @@
     "New",
     "Zealand",
     "Linguistic"
-   ]
+   ],
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17661,7 +18310,8 @@
     "English",
     "Linguistic"
    ],
-   "languageReq": "Canadian English"
+   "languageReq": "Canadian English",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17687,7 +18337,8 @@
     "English",
     "Linguistic"
    ],
-   "languageReq": "Australian English"
+   "languageReq": "Australian English",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17713,7 +18364,8 @@
     "English",
     "Linguistic"
    ],
-   "languageReq": "British English"
+   "languageReq": "British English",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17738,7 +18390,8 @@
     "Ukrainian",
     "Linguistic"
    ],
-   "languageReq": "Ukrainian"
+   "languageReq": "Ukrainian",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17763,7 +18416,8 @@
     "Turkish",
     "Linguistic"
    ],
-   "languageReq": "Turkish"
+   "languageReq": "Turkish",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17788,7 +18442,8 @@
     "Vietnamese",
     "Linguistic"
    ],
-   "languageReq": "Vietnamese"
+   "languageReq": "Vietnamese",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17813,7 +18468,8 @@
     "Russian",
     "Linguistic"
    ],
-   "languageReq": "Russian"
+   "languageReq": "Russian",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17838,7 +18494,8 @@
     "Romanian",
     "Linguistic"
    ],
-   "languageReq": "Romanian"
+   "languageReq": "Romanian",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17863,7 +18520,8 @@
     "Finnish",
     "Linguistic"
    ],
-   "languageReq": "Finnish"
+   "languageReq": "Finnish",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17888,7 +18546,8 @@
     "Dutch",
     "Linguistic"
    ],
-   "languageReq": "Dutch"
+   "languageReq": "Dutch",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17913,7 +18572,8 @@
     "Danish",
     "Linguistic"
    ],
-   "languageReq": "Danish"
+   "languageReq": "Danish",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17938,7 +18598,8 @@
     "Czech",
     "Linguistic"
    ],
-   "languageReq": "Czech"
+   "languageReq": "Czech",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17963,7 +18624,8 @@
     "Armenian",
     "Linguistic"
    ],
-   "languageReq": "Armenian"
+   "languageReq": "Armenian",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -17988,7 +18650,8 @@
     "Japanese",
     "Linguistic"
    ],
-   "languageReq": "Japanese"
+   "languageReq": "Japanese",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -18013,7 +18676,8 @@
     "Italian",
     "Linguistic"
    ],
-   "languageReq": "Italian"
+   "languageReq": "Italian",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -18038,7 +18702,8 @@
     "French",
     "Linguistic"
    ],
-   "languageReq": "French"
+   "languageReq": "French",
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -18063,7 +18728,8 @@
     "Market",
     "Research",
     "Insights"
-   ]
+   ],
+   "priority": 77
   },
   {
    "company": "Mercor",
@@ -18088,7 +18754,8 @@
     "Spanish",
     "Spain",
     "Linguistic"
-   ]
+   ],
+   "priority": 63
   },
   {
    "company": "Mercor",
@@ -18116,7 +18783,8 @@
     "Pharmacy",
     "Technician",
     "CPhT"
-   ]
+   ],
+   "priority": 62
   },
   {
    "company": "Mercor",
@@ -18142,7 +18810,8 @@
    "keywords": [
     "Licensed",
     "Pharmacist"
-   ]
+   ],
+   "priority": 70
   },
   {
    "company": "Mercor",
@@ -18167,7 +18836,8 @@
     "Vietnamese",
     "Linguistic"
    ],
-   "languageReq": "Vietnamese"
+   "languageReq": "Vietnamese",
+   "priority": 60
   },
   {
    "company": "Mercor",
@@ -18192,7 +18862,8 @@
     "Indonesian",
     "Linguistic"
    ],
-   "languageReq": "Indonesian"
+   "languageReq": "Indonesian",
+   "priority": 60
   },
   {
    "company": "Mercor",
@@ -18217,7 +18888,8 @@
     "Malay",
     "Linguistic"
    ],
-   "languageReq": "Malay"
+   "languageReq": "Malay",
+   "priority": 60
   },
   {
    "company": "Mercor",
@@ -18242,7 +18914,8 @@
     "Japanese",
     "Linguistic"
    ],
-   "languageReq": "Japanese"
+   "languageReq": "Japanese",
+   "priority": 66
   },
   {
    "company": "Mercor",
@@ -18267,7 +18940,8 @@
     "Chinese",
     "Linguistic"
    ],
-   "languageReq": "Chinese"
+   "languageReq": "Chinese",
+   "priority": 66
   },
   {
    "company": "Mercor",
@@ -18292,7 +18966,8 @@
     "Telugu",
     "Linguistic"
    ],
-   "languageReq": "Telugu"
+   "languageReq": "Telugu",
+   "priority": 60
   },
   {
    "company": "Mercor",
@@ -18317,7 +18992,8 @@
     "Hindi",
     "Linguistic"
    ],
-   "languageReq": "Hindi"
+   "languageReq": "Hindi",
+   "priority": 60
   },
   {
    "company": "Mercor",
@@ -18342,7 +19018,8 @@
     "Arabic",
     "Linguistic"
    ],
-   "languageReq": "Arabic"
+   "languageReq": "Arabic",
+   "priority": 66
   },
   {
    "company": "Mercor",
@@ -18367,7 +19044,8 @@
     "Turkish",
     "Linguistic"
    ],
-   "languageReq": "Turkish"
+   "languageReq": "Turkish",
+   "priority": 66
   },
   {
    "company": "Mercor",
@@ -18392,7 +19070,8 @@
     "Russian",
     "Linguistic"
    ],
-   "languageReq": "Russian"
+   "languageReq": "Russian",
+   "priority": 66
   },
   {
    "company": "Mercor",
@@ -18417,7 +19096,8 @@
     "German",
     "Linguistic"
    ],
-   "languageReq": "German"
+   "languageReq": "German",
+   "priority": 66
   },
   {
    "company": "Mercor",
@@ -18442,7 +19122,8 @@
     "Portuguese",
     "Linguistic"
    ],
-   "languageReq": "Portuguese"
+   "languageReq": "Portuguese",
+   "priority": 66
   },
   {
    "company": "Mercor",
@@ -18467,7 +19148,8 @@
     "Spanish",
     "Linguistic"
    ],
-   "languageReq": "Spanish"
+   "languageReq": "Spanish",
+   "priority": 66
   },
   {
    "company": "Mercor",
@@ -18492,7 +19174,8 @@
     "French",
     "Linguistic"
    ],
-   "languageReq": "French"
+   "languageReq": "French",
+   "priority": 66
   },
   {
    "company": "Mercor",
@@ -18519,7 +19202,8 @@
     "Contract",
     "Attorney",
     "Litigation"
-   ]
+   ],
+   "priority": 77
   },
   {
    "company": "Mercor",
@@ -18547,7 +19231,8 @@
     "Attorney",
     "In-House",
     "Counsel"
-   ]
+   ],
+   "priority": 77
   },
   {
    "company": "Mercor",
@@ -18574,7 +19259,8 @@
     "Contract",
     "Attorney",
     "Transactional"
-   ]
+   ],
+   "priority": 77
   },
   {
    "company": "Mercor",
@@ -18597,7 +19283,8 @@
    "years": null,
    "keywords": [
     "Generalist"
-   ]
+   ],
+   "priority": 70
   },
   {
    "company": "Mercor",
@@ -18621,7 +19308,8 @@
    "keywords": [
     "Data",
     "Analysis"
-   ]
+   ],
+   "priority": 77
   },
   {
    "company": "Mercor",
@@ -18645,7 +19333,8 @@
    "keywords": [
     "Education",
     "Training"
-   ]
+   ],
+   "priority": 73
   },
   {
    "company": "Mercor",
@@ -18670,7 +19359,8 @@
     "Office",
     "Productivity",
     "Software"
-   ]
+   ],
+   "priority": 70
   },
   {
    "company": "Mercor",
@@ -18693,7 +19383,8 @@
    "years": null,
    "keywords": [
     "Finance"
-   ]
+   ],
+   "priority": 82
   },
   {
    "company": "Mercor",
@@ -18716,7 +19407,8 @@
    "years": null,
    "keywords": [
     "Humanities"
-   ]
+   ],
+   "priority": 69
   },
   {
    "company": "Mercor",
@@ -18740,7 +19432,8 @@
    "keywords": [
     "Arts",
     "Design"
-   ]
+   ],
+   "priority": 72
   },
   {
    "company": "Mercor",
@@ -18763,7 +19456,8 @@
    "years": null,
    "keywords": [
     "Legal"
-   ]
+   ],
+   "priority": 80
   },
   {
    "company": "Mercor",
@@ -18786,7 +19480,8 @@
    "years": null,
    "keywords": [
     "Engineering"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "Mercor",
@@ -18810,7 +19505,8 @@
    "keywords": [
     "Software",
     "Engineering"
-   ]
+   ],
+   "priority": 80
   },
   {
    "company": "Mercor",
@@ -18834,7 +19530,8 @@
    "keywords": [
     "Consumer",
     "Lifestyle"
-   ]
+   ],
+   "priority": 71
   },
   {
    "company": "Mercor",
@@ -18857,7 +19554,8 @@
    "years": null,
    "keywords": [
     "Medical"
-   ]
+   ],
+   "priority": 82
   },
   {
    "company": "Mercor",
@@ -18883,7 +19581,8 @@
     "Physical",
     "Social",
     "Science"
-   ]
+   ],
+   "priority": 77
   },
   {
    "company": "Mercor",
@@ -18907,7 +19606,8 @@
    "keywords": [
     "Business",
     "Operations"
-   ]
+   ],
+   "priority": 77
   },
   {
    "company": "Mercor",
@@ -18931,7 +19631,8 @@
    "keywords": [
     "Language",
     "Audio"
-   ]
+   ],
+   "priority": 66
   },
   {
    "company": "Mercor",
@@ -18955,7 +19656,8 @@
    "keywords": [
     "Electrical",
     "Engineering"
-   ]
+   ],
+   "priority": 77
   },
   {
    "company": "Mercor",
@@ -18979,7 +19681,8 @@
    "keywords": [
     "Mechanical",
     "Engineering"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "Mercor",
@@ -19002,7 +19705,8 @@
    "years": null,
    "keywords": [
     "Mathematics"
-   ]
+   ],
+   "priority": 71
   },
   {
    "company": "Mercor",
@@ -19025,7 +19729,8 @@
    "years": null,
    "keywords": [
     "Physics"
-   ]
+   ],
+   "priority": 75
   },
   {
    "company": "Mercor",
@@ -19049,7 +19754,8 @@
    "keywords": [
     "Materials",
     "Science"
-   ]
+   ],
+   "priority": 77
   },
   {
    "company": "Mercor",
@@ -19072,7 +19778,8 @@
    "years": null,
    "keywords": [
     "Chemistry"
-   ]
+   ],
+   "priority": 75
   },
   {
    "company": "Mercor",
@@ -19095,7 +19802,8 @@
    "years": null,
    "keywords": [
     "Biotechnology"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "Mercor",
@@ -19118,7 +19826,8 @@
    "years": null,
    "keywords": [
     "Biology"
-   ]
+   ],
+   "priority": 75
   },
   {
    "company": "Mercor",
@@ -19142,7 +19851,8 @@
    "keywords": [
     "Machine",
     "Learning"
-   ]
+   ],
+   "priority": 77
   },
   {
    "company": "Mercor",
@@ -19167,7 +19877,8 @@
     "Asset",
     "Wealth",
     "Management"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "Mercor",
@@ -19191,7 +19902,8 @@
    "keywords": [
     "Management",
     "Consulting"
-   ]
+   ],
+   "priority": 77
   },
   {
    "company": "Mercor",
@@ -19215,7 +19927,8 @@
    "keywords": [
     "Legal",
     "J.D./LL.B."
-   ]
+   ],
+   "priority": 80
   },
   {
    "company": "Mercor",
@@ -19239,7 +19952,8 @@
    "keywords": [
     "Medical",
     "M.D./D.O."
-   ]
+   ],
+   "priority": 80
   },
   {
    "company": "Mercor",
@@ -19263,7 +19977,8 @@
    "keywords": [
     "Investment",
     "Banking"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "Mercor",
@@ -19288,7 +20003,8 @@
     "Legacy",
     "Codebase",
     "Migration"
-   ]
+   ],
+   "priority": 84
   },
   {
    "company": "Mercor",
@@ -19316,7 +20032,8 @@
     "Security",
     "Vulnerability",
     "Research"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "Mercor",
@@ -19342,7 +20059,8 @@
     "Risk",
     "Talent",
     "Network"
-   ]
+   ],
+   "priority": 72
   },
   {
    "company": "Mercor",
@@ -19368,7 +20086,8 @@
     "Consultant",
     "Talent",
     "Network"
-   ]
+   ],
+   "priority": 75
   },
   {
    "company": "Mercor",
@@ -19394,7 +20113,8 @@
     "Scientist",
     "Talent",
     "Network"
-   ]
+   ],
+   "priority": 72
   },
   {
    "company": "Mercor",
@@ -19421,7 +20141,8 @@
     "Designer",
     "Talent",
     "Network"
-   ]
+   ],
+   "priority": 72
   },
   {
    "company": "Mercor",
@@ -19446,7 +20167,8 @@
     "Marketing",
     "Talent",
     "Network"
-   ]
+   ],
+   "priority": 72
   },
   {
    "company": "Mercor",
@@ -19471,7 +20193,8 @@
     "Administration",
     "Talent",
     "Network"
-   ]
+   ],
+   "priority": 72
   },
   {
    "company": "Mercor",
@@ -19497,7 +20220,8 @@
     "Analyst",
     "Talent",
     "Network"
-   ]
+   ],
+   "priority": 82
   },
   {
    "company": "Mercor",
@@ -19522,7 +20246,8 @@
     "Chemist",
     "Talent",
     "Network"
-   ]
+   ],
+   "priority": 72
   },
   {
    "company": "Mercor",
@@ -19547,7 +20272,8 @@
     "Biologist",
     "Talent",
     "Network"
-   ]
+   ],
+   "priority": 72
   },
   {
    "company": "Mercor",
@@ -19572,7 +20298,8 @@
     "Mathematician",
     "Talent",
     "Network"
-   ]
+   ],
+   "priority": 72
   },
   {
    "company": "Mercor",
@@ -19597,7 +20324,8 @@
     "Lawyer",
     "Talent",
     "Network"
-   ]
+   ],
+   "priority": 80
   },
   {
    "company": "Mercor",
@@ -19622,7 +20350,8 @@
     "Physicist",
     "Talent",
     "Network"
-   ]
+   ],
+   "priority": 72
   },
   {
    "company": "Mercor",
@@ -19647,7 +20376,8 @@
     "Nursing",
     "Talent",
     "Network"
-   ]
+   ],
+   "priority": 77
   },
   {
    "company": "Mercor",
@@ -19672,7 +20402,8 @@
     "Physician",
     "Talent",
     "Network"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "Mercor",
@@ -19699,7 +20430,8 @@
     "Engineer",
     "Talent",
     "Network"
-   ]
+   ],
+   "priority": 86
   },
   {
    "company": "Mercor",
@@ -19726,7 +20458,8 @@
     "Analyst",
     "Talent",
     "Network"
-   ]
+   ],
+   "priority": 77
   },
   {
    "company": "Mercor",
@@ -19755,7 +20488,8 @@
     "AI-Native",
     "Platform",
     "Integrations"
-   ]
+   ],
+   "priority": 93
   },
   {
    "company": "Mercor",
@@ -19781,7 +20515,8 @@
     "Engineer",
     "Talent",
     "Network"
-   ]
+   ],
+   "priority": 80
   },
   {
    "company": "Mercor",
@@ -19808,7 +20543,8 @@
     "Engineer",
     "Talent",
     "Network"
-   ]
+   ],
+   "priority": 80
   },
   {
    "company": "Mercor",
@@ -19834,7 +20570,8 @@
     "Engineer",
     "Talent",
     "Network"
-   ]
+   ],
+   "priority": 80
   },
   {
    "company": "Mercor",
@@ -19860,7 +20597,8 @@
     "Engineer",
     "Talent",
     "Network"
-   ]
+   ],
+   "priority": 80
   },
   {
    "company": "Mercor",
@@ -19927,7 +20665,8 @@
     "Investigation",
     "Talent",
     "Network"
-   ]
+   ],
+   "priority": 78
   },
   {
    "company": "Mercor",
@@ -19953,7 +20692,8 @@
     "Engineer",
     "Evaluations",
     "Role"
-   ]
+   ],
+   "priority": 80
   }
  ]
 }
