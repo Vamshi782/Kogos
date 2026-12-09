@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:17-06:00",
+ "updated": "2026-12-08T22:22-06:00",
  "jobs": [
   {
    "company": "micro1",
@@ -2020,7 +2020,7 @@
    "role": "Member of Technical Staff, Model Training (post-training research)",
    "category": "engineering",
    "type": "gig",
-   "pay": "$600K–1800K",
+   "pay": "$200K–320K",
    "payPeriod": "year",
    "currency": "USD",
    "where": "Remote (country not stated in posting)",
@@ -2050,7 +2050,7 @@
    "role": "Member of Technical Staff, Model Training (applied research)",
    "category": "engineering",
    "type": "gig",
-   "pay": "$600K–1800K",
+   "pay": "$200K–320K",
    "payPeriod": "year",
    "currency": "USD",
    "where": "Remote (country not stated in posting)",
@@ -2080,7 +2080,7 @@
    "role": "Member of Technical Staff, Model Training (infra & platform)",
    "category": "engineering",
    "type": "gig",
-   "pay": "$600K–1800K",
+   "pay": "$200K–320K",
    "payPeriod": "year",
    "currency": "USD",
    "where": "Remote (country not stated in posting)",
@@ -20954,34 +20954,6 @@
    "priority": 100
   },
   {
-   "company": "Overview",
-   "role": "Application Engineer, Bengaluru",
-   "category": "general",
-   "type": "job",
-   "pay": "$10K–$30K",
-   "payPeriod": "year",
-   "currency": "USD",
-   "where": "Remote (India only)",
-   "whoCanApply": [
-    "India"
-   ],
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "3+ years of experience in automation, ideally with experience across multiple PLC systems Practical experience troubleshooting electrical circuits u",
-   "perk": "Remote · Full-time startup role",
-   "link": "https://standout.work/jobs/application-engineer-bengaluru-at-overview?intro=864DF638",
-   "bounty": true,
-   "checked": "2026-12-08",
-   "posted": "2026-03-23",
-   "years": 3,
-   "keywords": [
-    "application",
-    "engineer",
-    "bengaluru"
-   ],
-   "priority": 100
-  },
-  {
    "company": "Obsidian Therapeutics",
    "role": "Associate Director, Process Data Analytics",
    "category": "data",
@@ -20989,9 +20961,9 @@
    "pay": "$198K–$242K",
    "payPeriod": "year",
    "currency": "USD",
-   "where": "Bedford (MA (HYBRID))",
+   "where": "Bedford (US)",
    "whoCanApply": [
-    "MA (HYBRID)"
+    "US"
    ],
    "visa": "unknown",
    "visaSource": "",
@@ -21277,66 +21249,6 @@
    "priority": 100
   },
   {
-   "company": "Whatnot",
-   "role": "Customer Experience Team Lead (Weekend), International",
-   "category": "general",
-   "type": "job",
-   "pay": "$50K–$70K",
-   "payPeriod": "year",
-   "currency": "USD",
-   "where": "Remote (Ireland only)",
-   "whoCanApply": [
-    "Ireland"
-   ],
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "5+ years of support operations experience managing support KPIs such as CSAT), plus: Experience as a leader with a strong desire and natural ability",
-   "perk": "Remote · Full-time startup role",
-   "link": "https://standout.work/jobs/customer-experience-team-lead-weekend-international-at-whatnot-3?intro=864DF638",
-   "bounty": true,
-   "checked": "2026-12-08",
-   "posted": "2026-12-08",
-   "years": 5,
-   "keywords": [
-    "customer",
-    "experience",
-    "team",
-    "lead",
-    "weekend",
-    "international"
-   ],
-   "priority": 100
-  },
-  {
-   "company": "Anthropic",
-   "role": "Data Center Architect, CSA",
-   "category": "data",
-   "type": "job",
-   "pay": "$115K–$220K",
-   "payPeriod": "year",
-   "currency": "USD",
-   "where": "Sydney (Australia)",
-   "whoCanApply": [
-    "Australia"
-   ],
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "10+ years delivering mission-critical facility infrastructure, with at least 6 years directly in hyperscale or large-scale data center CSA design Dee",
-   "perk": "Full-time startup role",
-   "link": "https://standout.work/jobs/data-center-architect-csa-at-anthropic?intro=864DF638",
-   "bounty": true,
-   "checked": "2026-12-08",
-   "posted": "2026-12-02",
-   "years": 10,
-   "keywords": [
-    "data",
-    "center",
-    "architect",
-    "csa"
-   ],
-   "priority": 100
-  },
-  {
    "company": "IEX",
    "role": "Data Center Engineer",
    "category": "data",
@@ -21389,64 +21301,6 @@
    "keywords": [
     "data",
     "engineer"
-   ],
-   "priority": 100
-  },
-  {
-   "company": "Podium",
-   "role": "Data Engineer",
-   "category": "data",
-   "type": "job",
-   "pay": "$115K–$195K",
-   "payPeriod": "year",
-   "currency": "USD",
-   "where": "Remote (Open to Remote only)",
-   "whoCanApply": [
-    "Open to Remote"
-   ],
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "3-5 years of experience in data engineering or a related field Strong SQL skills and experience with query optimization Proficiency in Python (or a s",
-   "perk": "Remote · Full-time startup role",
-   "link": "https://standout.work/jobs/data-engineer-at-podium?intro=864DF638",
-   "bounty": true,
-   "checked": "2026-12-08",
-   "posted": "2026-12-03",
-   "years": 5,
-   "keywords": [
-    "data",
-    "engineer"
-   ],
-   "priority": 100
-  },
-  {
-   "company": "Mirakl",
-   "role": "Data & People analytics Intern - January 2027",
-   "category": "data",
-   "type": "job",
-   "pay": "$10K–$20K",
-   "payPeriod": "year",
-   "currency": "USD",
-   "where": "Paris (France)",
-   "whoCanApply": [
-    "France"
-   ],
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "See listing",
-   "perk": "Full-time startup role",
-   "link": "https://standout.work/jobs/data-people-analytics-intern-january-2027-at-mirakl?intro=864DF638",
-   "bounty": true,
-   "checked": "2026-12-08",
-   "posted": "2026-10-08",
-   "years": null,
-   "keywords": [
-    "data",
-    "people",
-    "analytics",
-    "intern",
-    "january",
-    "2027"
    ],
    "priority": 100
   },
@@ -22155,34 +22009,6 @@
    "priority": 100
   },
   {
-   "company": "Fleek",
-   "role": "Principal Data Scientist",
-   "category": "data",
-   "type": "job",
-   "pay": "$120K–$150K",
-   "payPeriod": "year",
-   "currency": "USD",
-   "where": "London (UK)",
-   "whoCanApply": [
-    "UK"
-   ],
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "5 years of experience working in data science or data engineering",
-   "perk": "Full-time startup role",
-   "link": "https://standout.work/jobs/head-of-data-at-fleek?intro=864DF638",
-   "bounty": true,
-   "checked": "2026-12-08",
-   "posted": "2026-12-03",
-   "years": 5,
-   "keywords": [
-    "principal",
-    "data",
-    "scientist"
-   ],
-   "priority": 100
-  },
-  {
    "company": "Numen",
    "role": "Healthcare Integrations Engineer",
    "category": "health",
@@ -22337,9 +22163,9 @@
    "pay": "CNY 18K–CNY 25K",
    "payPeriod": "year",
    "currency": "CNY",
-   "where": "Remote (People's Republic of China only)",
+   "where": "Remote (China only)",
    "whoCanApply": [
-    "People's Republic of China"
+    "China"
    ],
    "visa": "unknown",
    "visaSource": "",
@@ -22354,35 +22180,6 @@
     "admin",
     "manager",
     "china"
-   ],
-   "priority": 100
-  },
-  {
-   "company": "Marshmallow",
-   "role": "Junior Pricing Data Scientist",
-   "category": "data",
-   "type": "job",
-   "pay": "$100K–$180K",
-   "payPeriod": "year",
-   "currency": "USD",
-   "where": "Remote (UK only)",
-   "whoCanApply": [
-    "UK"
-   ],
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "10 years we’ll grow exponentially, not only by scaling our existing products, but also by building new ones · No visa sponsorship (stated in posting)",
-   "perk": "Remote · Full-time startup role",
-   "link": "https://standout.work/jobs/junior-pricing-data-scientist-at-marshmallow?intro=864DF638",
-   "bounty": true,
-   "checked": "2026-12-08",
-   "posted": "2026-11-02",
-   "years": 10,
-   "keywords": [
-    "junior",
-    "pricing",
-    "data",
-    "scientist"
    ],
    "priority": 100
   },
@@ -22412,35 +22209,6 @@
     "pharmacist",
     "pharmacy",
     "compliance"
-   ],
-   "priority": 100
-  },
-  {
-   "company": "ACV Auctions",
-   "role": "Machine Learning Engineer IV - AI , Data",
-   "category": "data",
-   "type": "job",
-   "pay": "$80K–$180K",
-   "payPeriod": "year",
-   "currency": "USD",
-   "where": "Toronto (Canada)",
-   "whoCanApply": [
-    "Canada"
-   ],
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "See listing",
-   "perk": "Full-time startup role",
-   "link": "https://standout.work/jobs/machine-learning-engineer-iv-ai-data-at-acv-auctions?intro=864DF638",
-   "bounty": true,
-   "checked": "2026-12-08",
-   "posted": "2026-12-02",
-   "years": null,
-   "keywords": [
-    "machine",
-    "learning",
-    "engineer",
-    "data"
    ],
    "priority": 100
   },
@@ -22590,34 +22358,6 @@
    "priority": 100
   },
   {
-   "company": "Optimizely",
-   "role": "Marketing Analytics Lead",
-   "category": "data",
-   "type": "job",
-   "pay": "$35K–$220K",
-   "payPeriod": "year",
-   "currency": "USD",
-   "where": "London (UK)",
-   "whoCanApply": [
-    "UK"
-   ],
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "5+ Years of professional experience",
-   "perk": "Full-time startup role",
-   "link": "https://standout.work/jobs/marketing-analytics-lead-at-optimizely?intro=864DF638",
-   "bounty": true,
-   "checked": "2026-12-08",
-   "posted": "2026-11-10",
-   "years": 5,
-   "keywords": [
-    "marketing",
-    "analytics",
-    "lead"
-   ],
-   "priority": 100
-  },
-  {
    "company": "Pismo",
    "role": "NA Healthcare Solutioning",
    "category": "health",
@@ -22710,9 +22450,8 @@
    "pay": "$135K–$141K",
    "payPeriod": "year",
    "currency": "USD",
-   "where": "Anamosa, monticello, Dyersville, Gutenberg (Germany, US)",
+   "where": "Anamosa, monticello, Dyersville, Gutenberg (US)",
    "whoCanApply": [
-    "Germany",
     "US"
    ],
    "visa": "unknown",
@@ -22763,9 +22502,8 @@
    "pay": "$125K–$146K",
    "payPeriod": "year",
    "currency": "USD",
-   "where": "Anamosa, monticello, Dyersville, Gutenberg (Germany, US)",
+   "where": "Anamosa, monticello, Dyersville, Gutenberg (US)",
    "whoCanApply": [
-    "Germany",
     "US"
    ],
    "visa": "unknown",
@@ -23063,34 +22801,6 @@
    "priority": 100
   },
   {
-   "company": "Marshmallow",
-   "role": "Pricing Data Scientist",
-   "category": "data",
-   "type": "job",
-   "pay": "$100K–$180K",
-   "payPeriod": "year",
-   "currency": "USD",
-   "where": "Remote (UK only)",
-   "whoCanApply": [
-    "UK"
-   ],
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "10 years we’ll grow exponentially, not only by scaling our existing products, but also by building new ones · No visa sponsorship (stated in posting)",
-   "perk": "Remote · Full-time startup role",
-   "link": "https://standout.work/jobs/pricing-data-scientist-at-marshmallow?intro=864DF638",
-   "bounty": true,
-   "checked": "2026-12-08",
-   "posted": "2026-10-27",
-   "years": 10,
-   "keywords": [
-    "pricing",
-    "data",
-    "scientist"
-   ],
-   "priority": 100
-  },
-  {
    "company": "Tennr",
    "role": "Principal Account Executive, Pharma",
    "category": "pharma",
@@ -23178,35 +22888,6 @@
     "healthcare",
     "and",
     "life"
-   ],
-   "priority": 100
-  },
-  {
-   "company": "Material Depot",
-   "role": "Product Data & Operations Analyst",
-   "category": "data",
-   "type": "job",
-   "pay": "$1000K–$1500K",
-   "payPeriod": "year",
-   "currency": "USD",
-   "where": "Bengaluru (India)",
-   "whoCanApply": [
-    "India"
-   ],
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "See listing",
-   "perk": "Full-time startup role",
-   "link": "https://standout.work/jobs/product-data-operations-analyst-at-material-depot?intro=864DF638",
-   "bounty": true,
-   "checked": "2026-12-08",
-   "posted": "2026-12-05",
-   "years": null,
-   "keywords": [
-    "product",
-    "data",
-    "operations",
-    "analyst"
    ],
    "priority": 100
   },
@@ -23308,9 +22989,9 @@
    "pay": "$22–$28",
    "payPeriod": "year",
    "currency": "USD",
-   "where": "San Francisco (California)",
+   "where": "San Francisco (US)",
    "whoCanApply": [
-    "California"
+    "US"
    ],
    "visa": "unknown",
    "visaSource": "",
@@ -23339,9 +23020,12 @@
    "pay": "$80K–$120K",
    "payPeriod": "year",
    "currency": "USD",
-   "where": "Remote (Germany only)",
+   "where": "Remote (Africa, Europe, Germany, Middle East only)",
    "whoCanApply": [
-    "Germany"
+    "Africa",
+    "Europe",
+    "Germany",
+    "Middle East"
    ],
    "visa": "unknown",
    "visaSource": "",
@@ -23483,9 +23167,8 @@
    "pay": "$167K–$208K",
    "payPeriod": "year",
    "currency": "USD",
-   "where": "Remote (New York, NY, Portland, OR, US only)",
+   "where": "Remote (US only)",
    "whoCanApply": [
-    "New York, NY, Portland, OR",
     "US"
    ],
    "visa": "unknown",
@@ -23502,34 +23185,6 @@
     "analytics",
     "engineer",
     "marketing"
-   ],
-   "priority": 100
-  },
-  {
-   "company": "Carwow",
-   "role": "Senior BI Analytics Engineer",
-   "category": "data",
-   "type": "job",
-   "pay": "$65K–$175K",
-   "payPeriod": "year",
-   "currency": "USD",
-   "where": "Remote (UK only)",
-   "whoCanApply": [
-    "UK"
-   ],
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "See listing",
-   "perk": "Remote · Full-time startup role",
-   "link": "https://standout.work/jobs/senior-bi-analytics-engineer-at-carwow-2?intro=864DF638",
-   "bounty": true,
-   "checked": "2026-12-08",
-   "posted": "2026-10-21",
-   "years": null,
-   "keywords": [
-    "senior",
-    "analytics",
-    "engineer"
    ],
    "priority": 100
   },
@@ -24453,34 +24108,6 @@
    "priority": 100
   },
   {
-   "company": "Wonderful",
-   "role": "Vertical PM - Healthcare",
-   "category": "health",
-   "type": "job",
-   "pay": "$140K–$225K",
-   "payPeriod": "year",
-   "currency": "USD",
-   "where": "Tel Aviv, London (Israel, UK)",
-   "whoCanApply": [
-    "Israel",
-    "UK"
-   ],
-   "visa": "unknown",
-   "visaSource": "",
-   "needs": "5+ years of product management, solutions or strategy experience in B2B or enterprise software",
-   "perk": "Full-time startup role",
-   "link": "https://standout.work/jobs/vertical-pm-healthcare-at-wonderful?intro=864DF638",
-   "bounty": true,
-   "checked": "2026-12-08",
-   "posted": "2026-10-08",
-   "years": 5,
-   "keywords": [
-    "vertical",
-    "healthcare"
-   ],
-   "priority": 100
-  },
-  {
    "company": "Recursion",
    "role": "Vice President, Clinical Pharmacology & Pharmacometrics",
    "category": "pharma",
@@ -24488,9 +24115,9 @@
    "pay": "$354K–$443K",
    "payPeriod": "year",
    "currency": "USD",
-   "where": "Remote (New York only)",
+   "where": "Remote (US only)",
    "whoCanApply": [
-    "New York"
+    "US"
    ],
    "visa": "unknown",
    "visaSource": "",
